@@ -57,7 +57,7 @@ PAISES_EN = {
     "nz": "New Zealand", "ni": "Nicaragua", "ng": "Nigeria", "kp": "KP",
     "mk": "North Macedonia", "no": "Norway", "om": "Oman", "pk": "Pakistan", "ps": "Palestine",
     "pa": "Panama", "py": "Paraguay", "pe": "Peru", "ph": "Philippines", "pl": "Poland",
-    "pt": "Portugal", "pr": "Cuba", "qa": "Qatar", "ro": "Romania", "ru": "Russia",
+    "pt": "Portugal - TV", "pr": "Cuba", "qa": "Qatar", "ro": "Romania", "ru": "Russia",
     "sa": "Saudi Arabia", "sn": "Senegal", "rs": "Serbia", "sg": "Singapore", "sk": "Slovakia",
     "si": "Slovenia", "za": "South Africa", "kr": "KR", "es": "Spain", "lk": "Sri Lanka",
     "se": "Sweden", "ch": "Switzerland", "sy": "Syria", "tw": "Taiwan", "th": "Thailand",
@@ -115,13 +115,14 @@ for tag_fonte, url_lista in FONTES:
             tvg_id = m_id.group(1) if m_id else ""
 
             if tag_fonte == "PT":
+                eh_episodio = bool(re.search(r'\b(s\d+e\d+|t\d+e\d+|ep\.?\s*\d+)\b', nome_canal)) or "programas" in grp_orig.lower() or "séries" in grp_orig.lower() or "series" in grp_orig.lower()
                 if "drm test" in grp_orig.lower() or "fallback" in grp_orig.lower():
                     novo_grupo = "Portugal - DRM test"
                 elif "rádio" in grp_orig.lower() or "radio" in grp_orig.lower() or 'radio="true"' in linha.lower():
                     novo_grupo = "Portugal - Radios"
                 elif "beachcam" in grp_orig.lower():
                     novo_grupo = "Portugal - Beachcam"
-                elif " - " in grp_orig and not grp_orig.lower().endswith("tv"):
+                elif eh_episodio:
                     novo_grupo = "Portugal"
                 else:
                     novo_grupo = "Portugal - TV"
