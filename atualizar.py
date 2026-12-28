@@ -115,19 +115,15 @@ for tag_fonte, url_lista in FONTES:
             tvg_id = m_id.group(1) if m_id else ""
 
             if tag_fonte == "PT":
-                if "fallback" in grp_orig.lower():
-                    continue
-                if "drm test" in grp_orig.lower():
+                if "drm test" in grp_orig.lower() or "fallback" in grp_orig.lower():
                     novo_grupo = "Portugal - DRM test"
                 elif "rádio" in grp_orig.lower() or "radio" in grp_orig.lower() or 'radio="true"' in linha.lower():
                     novo_grupo = "Portugal - Radios"
                 elif "beachcam" in grp_orig.lower():
                     novo_grupo = "Portugal - Beachcam"
                 elif " - " in grp_orig and not grp_orig.lower().endswith("tv"):
-                    # Todos os episódios/séries vão para a pasta principal "Portugal" (com bandeira)
                     novo_grupo = "Portugal"
                 else:
-                    # Todos os canais de TV vão para "Portugal - TV"
                     novo_grupo = "Portugal - TV"
             else:
                 if "[geo-blocked]" in linha.lower():
