@@ -1,347 +1,4 @@
 #EXTM3U url-tvg="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/EPG/epg-m3upt.xml.xz,https://raw.githubusercontent.com/LITUATUI/M3UPT/main/EPG/epg-locomotion.xml.xz"
-#EXTINF:-1 media="true" group-title="Portugal" tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/Eixo_do_Mal.png",Eixo do Mal S06E272 - 17/12/2026
-#EXTVLCOPT:http-user-agent="Mozilla/5.0 (X11; Linux x86_64; rv:162.0) Gecko/20100101 Firefox/162.0"
-#EXTVLCOPT:http-referrer=https://opto.sic.pt/
-#KODIPROP:inputstream.adaptive.drm_legacy=org.w3.clearkey|86c73aab5a5a7f81543fd21e609d0e92:d493cfb2c6467b56fbb3b01059547840
-https://cfvod.kaltura.com/edash/p/4526593/sp/452659300/serveFlavor/entryId/1_tks8xsu1/v/1/ev/7/flavorId/1_,yjm5v9g1,pknc2zow,jjxzzmen,zspkc3te,ihjgxq8g,uuc5jvei,/forceproxy/true/name/a.mp4.urlset/manifest.mpd
-#EXTINF:-1 media="true" group-title="Portugal" tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/Eixo_do_Mal.png",Eixo do Mal S06E271 - 10/12/2026
-#EXTVLCOPT:http-user-agent="Mozilla/5.0 (X11; Linux x86_64; rv:162.0) Gecko/20100101 Firefox/162.0"
-#EXTVLCOPT:http-referrer=https://opto.sic.pt/
-#KODIPROP:inputstream.adaptive.drm_legacy=org.w3.clearkey|6d5c003d6d82a78d9b0d38daedcb6be2:a3880db8e64f8bc94d9921a72c656582
-https://cfvod.kaltura.com/edash/p/4526593/sp/452659300/serveFlavor/entryId/1_yr0vx91u/v/1/ev/7/flavorId/1_,igjjt8n5,u53yiudx,77gpype0,6w31lbtf,d05gkc1v,lixzxalx,/forceproxy/true/name/a.mp4.urlset/manifest.mpd
-#EXTINF:-1 media="true" group-title="Portugal" tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/Eixo_do_Mal.png",Eixo do Mal S06E270 - 3/12/2026
-#EXTVLCOPT:http-user-agent="Mozilla/5.0 (X11; Linux x86_64; rv:162.0) Gecko/20100101 Firefox/162.0"
-#EXTVLCOPT:http-referrer=https://opto.sic.pt/
-#KODIPROP:inputstream.adaptive.drm_legacy=org.w3.clearkey|dc78992f529ef533b63045b77abf254a:962844021d2ddce1250f7fee4b33ea36
-https://cfvod.kaltura.com/edash/p/4526593/sp/452659300/serveFlavor/entryId/1_sxriyso4/v/1/ev/7/flavorId/1_,gkf495uf,he0fr7hi,n8f3568j,l05apgx1,a07fxyzd,dz18j7v8,/forceproxy/true/name/a.mp4.urlset/manifest.mpd
-#EXTINF:-1 media="true" group-title="Portugal" tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/PCNELID.png",PCNELID S06E256 - 18/12/2026
-#EXTVLCOPT:http-user-agent="Mozilla/5.0 (X11; Linux x86_64; rv:162.0) Gecko/20100101 Firefox/162.0"
-#EXTVLCOPT:http-referrer=https://opto.sic.pt/
-#KODIPROP:inputstream.adaptive.drm_legacy=org.w3.clearkey|c36c8293bb71d0121fc6be9a58b47ccd:b28348bab784fcea5f8cbc2b3a03f967
-https://cfvod.kaltura.com/edash/p/4526593/sp/452659300/serveFlavor/entryId/1_3ndgicai/v/1/ev/7/flavorId/1_,43uwnzgt,731o6ee7,fbccve03,7sq2sa9k,pd2g8kz7,jfj67axq,/forceproxy/true/name/a.mp4.urlset/manifest.mpd
-#EXTINF:-1 media="true" group-title="Portugal" tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/PCNELID.png",PCNELID S06E255 - 11/12/2026
-#EXTVLCOPT:http-user-agent="Mozilla/5.0 (X11; Linux x86_64; rv:162.0) Gecko/20100101 Firefox/162.0"
-#EXTVLCOPT:http-referrer=https://opto.sic.pt/
-#KODIPROP:inputstream.adaptive.drm_legacy=org.w3.clearkey|07ca5008919632f1f79fd1641dfa76f5:68205a5bef9dd6482c1d1bdb7567fa89
-https://cfvod.kaltura.com/edash/p/4526593/sp/452659300/serveFlavor/entryId/1_uvns52kf/v/1/ev/7/flavorId/1_,ujapp6y8,03ok2j2k,e3xdcfpu,zl4nloan,ev4g4042,66pr8wzs,/forceproxy/true/name/a.mp4.urlset/manifest.mpd
-#EXTINF:-1 media="true" group-title="Portugal" tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/PCNELID.png",PCNELID S06E254 - 4/12/2026
-#EXTVLCOPT:http-user-agent="Mozilla/5.0 (X11; Linux x86_64; rv:162.0) Gecko/20100101 Firefox/162.0"
-#EXTVLCOPT:http-referrer=https://opto.sic.pt/
-#KODIPROP:inputstream.adaptive.drm_legacy=org.w3.clearkey|01614c5ceb9a413196674df8f9564375:8f331f89bbaaf31beb518429552b4e4d
-https://cfvod.kaltura.com/edash/p/4526593/sp/452659300/serveFlavor/entryId/1_s1wpplv5/v/1/ev/7/flavorId/1_,yraix9a1,ehthfjcu,087eeva2,vtjzggej,mf99rdz3,9a79ftxt,/forceproxy/true/name/a.mp4.urlset/manifest.mpd
-#EXTINF:-1 media="true" group-title="Portugal" tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/IEGCQT.png",IEGCQT S14E15 13-12-2026
-#EXTVLCOPT:http-user-agent="Mozilla/5.0 (X11; Linux x86_64; rv:162.0) Gecko/20100101 Firefox/162.0"
-#EXTVLCOPT:http-referrer=https://opto.sic.pt/
-#KODIPROP:inputstream.adaptive.drm_legacy=org.w3.clearkey|566c9b55636ac5faf8f2f43f0734e34f:5bde87e7a9648fa8a64e8241c3114476
-https://cfvod.kaltura.com/edash/p/4526593/sp/452659300/serveFlavor/entryId/1_a9yjml10/v/11/ev/14/flavorId/1_,f3l623bd,yyrd4llp,qv211lrm,z0qiqsyi,wh2el2yj,hmkchzve,/forceproxy/true/name/a.mp4.urlset/manifest.mpd
-#EXTINF:-1 media="true" group-title="Portugal" tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/IEGCQT.png",IEGCQT S14E14 6-12-2026
-#EXTVLCOPT:http-user-agent="Mozilla/5.0 (X11; Linux x86_64; rv:162.0) Gecko/20100101 Firefox/162.0"
-#EXTVLCOPT:http-referrer=https://opto.sic.pt/
-#KODIPROP:inputstream.adaptive.drm_legacy=org.w3.clearkey|76e602b6dc32122d48c362ac0b1d4bdc:4bc1ea148886b8a13c1535c4e1d7b4d5
-https://cfvod.kaltura.com/edash/p/4526593/sp/452659300/serveFlavor/entryId/1_dkbeqi8e/v/1/ev/7/flavorId/1_,dojk3ff7,1t97h6sd,3nhcqas7,mxvxpoc4,b5fp1qyh,cvte0nwu,/forceproxy/true/name/a.mp4.urlset/manifest.mpd
-#EXTINF:-1 media="true" group-title="Portugal" tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/IEGCQT.png",IEGCQT S14E13 29-11-2026
-#EXTVLCOPT:http-user-agent="Mozilla/5.0 (X11; Linux x86_64; rv:162.0) Gecko/20100101 Firefox/162.0"
-#EXTVLCOPT:http-referrer=https://opto.sic.pt/
-#KODIPROP:inputstream.adaptive.drm_legacy=org.w3.clearkey|c3215a2098aa326562c6bbc1cb5c2c30:66c93ba34457eef30b9e095d524201cb
-https://cfvod.kaltura.com/edash/p/4526593/sp/452659300/serveFlavor/entryId/1_w3zic9pb/v/1/ev/7/flavorId/1_,05s596r2,u346rr92,msb3sgaj,t1ib1wnk,1k25pnvz,c6zzkucv,/forceproxy/true/name/a.mp4.urlset/manifest.mpd
-#EXTINF:-1 media="true" group-title="Portugal" tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/IEGCQT.png",IEGCQT S14E12 22-11-2026
-#EXTVLCOPT:http-user-agent="Mozilla/5.0 (X11; Linux x86_64; rv:162.0) Gecko/20100101 Firefox/162.0"
-#EXTVLCOPT:http-referrer=https://opto.sic.pt/
-#KODIPROP:inputstream.adaptive.drm_legacy=org.w3.clearkey|9cb4ff0c6b151be45ea5810c785e0182:e5e19518519e3f297007773311165b21
-https://cfvod.kaltura.com/edash/p/4526593/sp/452659300/serveFlavor/entryId/1_hbjg0j1v/v/11/ev/14/flavorId/1_,1lhat51h,doew1c86,t5w2pj4s,4n9vcbb0,28l66wdn,4w1ugydh,/forceproxy/true/name/a.mp4.urlset/manifest.mpd
-#EXTINF:-1 media="true" group-title="Portugal" tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/IEGCQT.png",IEGCQT S14E11 15-11-2026
-#EXTVLCOPT:http-user-agent="Mozilla/5.0 (X11; Linux x86_64; rv:162.0) Gecko/20100101 Firefox/162.0"
-#EXTVLCOPT:http-referrer=https://opto.sic.pt/
-#KODIPROP:inputstream.adaptive.drm_legacy=org.w3.clearkey|ce6ac392e8a2070ec53e215b2c5ca725:ce436b7d9a3e3191fb419d350027701f
-https://cfvod.kaltura.com/edash/p/4526593/sp/452659300/serveFlavor/entryId/1_16y0rijs/v/1/ev/7/flavorId/1_,cwkmjk3h,04ixb7e4,4jr7yqqm,kly63b88,ynh7mxr0,kk3i9oe6,/forceproxy/true/name/a.mp4.urlset/manifest.mpd
-#EXTINF:-1 media="true" group-title="Portugal" tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/IEGCQT.png",IEGCQT S14E10 8-11-2026
-#EXTVLCOPT:http-user-agent="Mozilla/5.0 (X11; Linux x86_64; rv:162.0) Gecko/20100101 Firefox/162.0"
-#EXTVLCOPT:http-referrer=https://opto.sic.pt/
-#KODIPROP:inputstream.adaptive.drm_legacy=org.w3.clearkey|1739c4418d5b3efc139ea2de6110dd4e:05b838ffb859155421a264108c96ed0f
-https://cfvod.kaltura.com/edash/p/4526593/sp/452659300/serveFlavor/entryId/1_sw4doore/v/1/ev/7/flavorId/1_,k1bbyz8d,7qxwk6s4,xeuybsyz,400vuxzi,fh9degsm,8nvb9pkm,/forceproxy/true/name/a.mp4.urlset/manifest.mpd
-#EXTINF:-1 media="true" group-title="Portugal" tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/IEGCQT.png",IEGCQT S14E09 1-11-2026
-#EXTVLCOPT:http-user-agent="Mozilla/5.0 (X11; Linux x86_64; rv:162.0) Gecko/20100101 Firefox/162.0"
-#EXTVLCOPT:http-referrer=https://opto.sic.pt/
-#KODIPROP:inputstream.adaptive.drm_legacy=org.w3.clearkey|b32830b5f9df008ae14613376aef7a15:87b86bff8e1121d932f595442b0a593f
-https://cfvod.kaltura.com/edash/p/4526593/sp/452659300/serveFlavor/entryId/1_zte8785m/v/11/ev/13/flavorId/1_,ejvsdm90,fkrab3tg,ftsvfhy2,can1ku5j,r599cn1e,n26n4emx,/forceproxy/true/name/a.mp4.urlset/manifest.mpd
-#EXTINF:-1 media="true" group-title="Portugal" tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/IEGCQT.png",IEGCQT S14E08 25-10-2026
-#EXTVLCOPT:http-user-agent="Mozilla/5.0 (X11; Linux x86_64; rv:162.0) Gecko/20100101 Firefox/162.0"
-#EXTVLCOPT:http-referrer=https://opto.sic.pt/
-#KODIPROP:inputstream.adaptive.drm_legacy=org.w3.clearkey|233609d639b0d0741cac46dc310c809d:c9b840d7f06eb3a563ae91784091415b
-https://cfvod.kaltura.com/edash/p/4526593/sp/452659300/serveFlavor/entryId/1_9rdr6uvs/v/11/ev/13/flavorId/1_,otqrm80h,dvvpq2ni,8a1p2hqb,ipd6cc84,g9jgti7k,wgo1jbe2,/forceproxy/true/name/a.mp4.urlset/manifest.mpd
-#EXTINF:-1 media="true" group-title="Portugal" tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/IEGCQT.png",IEGCQT S14E07 18-10-2026
-#EXTVLCOPT:http-user-agent="Mozilla/5.0 (X11; Linux x86_64; rv:162.0) Gecko/20100101 Firefox/162.0"
-#EXTVLCOPT:http-referrer=https://opto.sic.pt/
-#KODIPROP:inputstream.adaptive.drm_legacy=org.w3.clearkey|9bdf62127a7cd623b12332e396c66007:7d58a436a047b52e3a4a4de14cbf8017
-https://cfvod.kaltura.com/edash/p/4526593/sp/452659300/serveFlavor/entryId/1_3ahnevp2/v/1/ev/7/flavorId/1_,jeqne3kn,27gsdz8t,gogacpr9,qi12d381,oa6p9666,8u5cabpy,/forceproxy/true/name/a.mp4.urlset/manifest.mpd
-#EXTINF:-1 media="true" group-title="Portugal" tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/IEGCQT.png",IEGCQT S14E06 11-10-2026
-#EXTVLCOPT:http-user-agent="Mozilla/5.0 (X11; Linux x86_64; rv:162.0) Gecko/20100101 Firefox/162.0"
-#EXTVLCOPT:http-referrer=https://opto.sic.pt/
-#KODIPROP:inputstream.adaptive.drm_legacy=org.w3.clearkey|0fdb10c5cd9ec5067aa3d8355f370ccd:8e7fdf2509bfcdab731ef5cafb8c34af
-https://cfvod.kaltura.com/edash/p/4526593/sp/452659300/serveFlavor/entryId/1_wwc3czyu/v/1/ev/7/flavorId/1_,95z19v3o,ubzfiqwm,2wcxuwaj,3arguqom,ywrqon3q,h3j282y1,/forceproxy/true/name/a.mp4.urlset/manifest.mpd
-#EXTINF:-1 media="true" group-title="Portugal" tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/IEGCQT.png",IEGCQT S14E05 4-10-2026
-#EXTVLCOPT:http-user-agent="Mozilla/5.0 (X11; Linux x86_64; rv:162.0) Gecko/20100101 Firefox/162.0"
-#EXTVLCOPT:http-referrer=https://opto.sic.pt/
-#KODIPROP:inputstream.adaptive.drm_legacy=org.w3.clearkey|41ca3bd57352f406e56b103ad57b3f4d:b6f2fd987718cebc598c5561fe5bfd60
-https://cfvod.kaltura.com/edash/p/4526593/sp/452659300/serveFlavor/entryId/1_skdmb7v5/v/1/ev/7/flavorId/1_,eyf8fp1p,t8dyrh76,hu7hgw6b,tb26xw8j,wwc2662l,a505ggl9,/forceproxy/true/name/a.mp4.urlset/manifest.mpd
-#EXTINF:-1 media="true" group-title="Portugal" tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/IEGCQT.png",IEGCQT S14E04 27-9-2026
-#EXTVLCOPT:http-user-agent="Mozilla/5.0 (X11; Linux x86_64; rv:162.0) Gecko/20100101 Firefox/162.0"
-#EXTVLCOPT:http-referrer=https://opto.sic.pt/
-#KODIPROP:inputstream.adaptive.drm_legacy=org.w3.clearkey|6e65168aae251e8b7a3747e6c5be1053:333350156f37e87c14e893d79f7b646b
-https://cfvod.kaltura.com/edash/p/4526593/sp/452659300/serveFlavor/entryId/1_mj2twzgw/v/1/ev/7/flavorId/1_,1zwu4a3u,expl6iv1,s7g40gny,wm67he50,qq9aqfoe,1vnj84ik,/forceproxy/true/name/a.mp4.urlset/manifest.mpd
-#EXTINF:-1 media="true" group-title="Portugal" tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/IEGCQT.png",IEGCQT S14E03 20-9-2026
-#EXTVLCOPT:http-user-agent="Mozilla/5.0 (X11; Linux x86_64; rv:162.0) Gecko/20100101 Firefox/162.0"
-#EXTVLCOPT:http-referrer=https://opto.sic.pt/
-#KODIPROP:inputstream.adaptive.drm_legacy=org.w3.clearkey|af73fd52f473f2a49cef69f199a52887:88a4ebb2535f5196ccaafd41039510af
-https://cfvod.kaltura.com/edash/p/4526593/sp/452659300/serveFlavor/entryId/1_bvxiy5z0/v/1/ev/7/flavorId/1_,agllqlcv,drhydkg2,uej1m7m0,t3kt98fy,zeored3b,2147dirn,/forceproxy/true/name/a.mp4.urlset/manifest.mpd
-#EXTINF:-1 media="true" group-title="Portugal" tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/IEGCQT.png",IEGCQT S14E02 13-9-2026
-#EXTVLCOPT:http-user-agent="Mozilla/5.0 (X11; Linux x86_64; rv:162.0) Gecko/20100101 Firefox/162.0"
-#EXTVLCOPT:http-referrer=https://opto.sic.pt/
-#KODIPROP:inputstream.adaptive.drm_legacy=org.w3.clearkey|1fc45832c540cf137348588ebf3526d2:2f0b92df9b9318863f8472f832633a6b
-https://cfvod.kaltura.com/edash/p/4526593/sp/452659300/serveFlavor/entryId/1_11a8p0e6/v/1/ev/7/flavorId/1_,9vo2rrb4,g8dozbek,ce2kp3bo,yw9whgl3,0a51rg2a,ywckz8o3,/forceproxy/true/name/a.mp4.urlset/manifest.mpd
-#EXTINF:-1 media="true" group-title="Portugal" tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/IEGCQT.png",IEGCQT S14E01 6-9-2026
-#EXTVLCOPT:http-user-agent="Mozilla/5.0 (X11; Linux x86_64; rv:162.0) Gecko/20100101 Firefox/162.0"
-#EXTVLCOPT:http-referrer=https://opto.sic.pt/
-#KODIPROP:inputstream.adaptive.drm_legacy=org.w3.clearkey|08cf6f02695017fdc1a548d56ed8e6c7:1801f480e9c739802f00676730fccbe2
-https://cfvod.kaltura.com/edash/p/4526593/sp/452659300/serveFlavor/entryId/1_ifn1b1px/v/1/ev/7/flavorId/1_,xl7dj427,40mw1sn8,lijskwif,f3hz2s38,xxniphph,32uc3sx1,/forceproxy/true/name/a.mp4.urlset/manifest.mpd
-#EXTINF:-1 media="true" group-title="Portugal" tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/IEGCQT.png",IEGCQT S13E19 31-5-2026
-#EXTVLCOPT:http-user-agent="Mozilla/5.0 (X11; Linux x86_64; rv:162.0) Gecko/20100101 Firefox/162.0"
-#EXTVLCOPT:http-referrer=https://opto.sic.pt/
-#KODIPROP:inputstream.adaptive.drm_legacy=org.w3.clearkey|45dc9fcf4327f30ee9bce3571860df61:09ebc1b668bf9d7d50a4af14f2fa0300
-https://cfvod.kaltura.com/edash/p/4526593/sp/452659300/serveFlavor/entryId/1_zg3ni5ov/v/11/ev/14/flavorId/1_,7i8rds9b,rzjqsjvc,bbj2uovw,k81qelbh,n3zaq5ue,il5pcpbs,/forceproxy/true/name/a.mp4.urlset/manifest.mpd
-#EXTINF:-1 media="true" group-title="Portugal" tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/IEGCQT.png",IEGCQT S13E18 24-5-2026
-#EXTVLCOPT:http-user-agent="Mozilla/5.0 (X11; Linux x86_64; rv:162.0) Gecko/20100101 Firefox/162.0"
-#EXTVLCOPT:http-referrer=https://opto.sic.pt/
-#KODIPROP:inputstream.adaptive.drm_legacy=org.w3.clearkey|d8d4de2019c2b1398f43bf51e0561795:89334f826f49fb254b0e77512889f823
-https://cfvod.kaltura.com/edash/p/4526593/sp/452659300/serveFlavor/entryId/1_tljoa803/v/11/ev/11/flavorId/1_,ysrdalim,a7hx76bx,xq9cxdea,rilwdqxx,7g9smwgb,/forceproxy/true/name/a.mp4.urlset/manifest.mpd
-#EXTINF:-1 media="true" group-title="Portugal" tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/IEGCQT.png",IEGCQT S13E17 17-5-2026
-#EXTVLCOPT:http-user-agent="Mozilla/5.0 (X11; Linux x86_64; rv:162.0) Gecko/20100101 Firefox/162.0"
-#EXTVLCOPT:http-referrer=https://opto.sic.pt/
-#KODIPROP:inputstream.adaptive.drm_legacy=org.w3.clearkey|19b4a21305568acba4f5907166f474ca:b7bf900b9d55232fbc83e92fd3e067ad
-https://cfvod.kaltura.com/edash/p/4526593/sp/452659300/serveFlavor/entryId/1_cbeugy13/v/1/ev/7/flavorId/1_,9cbuoho4,s2wj8169,29lbqnox,f5wbsi7n,za6czhcw,6l0gzgqh,/forceproxy/true/name/a.mp4.urlset/manifest.mpd
-#EXTINF:-1 media="true" group-title="Portugal" tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/IEGCQT.png",IEGCQT S13E16 10-5-2026
-#EXTVLCOPT:http-user-agent="Mozilla/5.0 (X11; Linux x86_64; rv:162.0) Gecko/20100101 Firefox/162.0"
-#EXTVLCOPT:http-referrer=https://opto.sic.pt/
-#KODIPROP:inputstream.adaptive.drm_legacy=org.w3.clearkey|b87fb46d26510b2fc863b6a8d135fc18:ee31c1d6e4ef7783d5b2c0d35665c7b9
-https://cfvod.kaltura.com/edash/p/4526593/sp/452659300/serveFlavor/entryId/1_xz5gtxg0/v/11/ev/14/flavorId/1_,icpcdz4a,c51y4a5q,ywcwvw5b,u0lj8vn4,n8yn06rt,044gvjdo,/forceproxy/true/name/a.mp4.urlset/manifest.mpd
-#EXTINF:-1 media="true" group-title="Portugal" tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/IEGCQT.png",IEGCQT S13E15 3-5-2026
-#EXTVLCOPT:http-user-agent="Mozilla/5.0 (X11; Linux x86_64; rv:162.0) Gecko/20100101 Firefox/162.0"
-#EXTVLCOPT:http-referrer=https://opto.sic.pt/
-#KODIPROP:inputstream.adaptive.drm_legacy=org.w3.clearkey|8d8ba0d225aa77e1cea52ab6cd3a56bc:6a118f85383143f63dd3f38ad8d4c14a
-https://cfvod.kaltura.com/edash/p/4526593/sp/452659300/serveFlavor/entryId/1_wznhe8p9/v/11/ev/13/flavorId/1_,vmcka1bl,zamw6hzk,nbf15mck,s0q7rs7z,38pv0o56,eglg97ow,/forceproxy/true/name/a.mp4.urlset/manifest.mpd
-#EXTINF:-1 media="true" group-title="Portugal" tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/IEGCQT.png",IEGCQT S13E14 26-4-2026
-#EXTVLCOPT:http-user-agent="Mozilla/5.0 (X11; Linux x86_64; rv:162.0) Gecko/20100101 Firefox/162.0"
-#EXTVLCOPT:http-referrer=https://opto.sic.pt/
-#KODIPROP:inputstream.adaptive.drm_legacy=org.w3.clearkey|690e23ab0a339de4d0a3e3c154e3321f:4b0c309a2abf40142239baf17238e604
-https://cfvod.kaltura.com/edash/p/4526593/sp/452659300/serveFlavor/entryId/1_q3nuggiz/v/1/ev/7/flavorId/1_,i674ezdl,lw6zqalx,hn7c38jp,uz0sbv0f,27ip7w5k,4r5s2rdd,/forceproxy/true/name/a.mp4.urlset/manifest.mpd
-#EXTINF:-1 media="true" group-title="Portugal" tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/IEGCQT.png",IEGCQT S13E13 19-4-2026
-#EXTVLCOPT:http-user-agent="Mozilla/5.0 (X11; Linux x86_64; rv:162.0) Gecko/20100101 Firefox/162.0"
-#EXTVLCOPT:http-referrer=https://opto.sic.pt/
-#KODIPROP:inputstream.adaptive.drm_legacy=org.w3.clearkey|0fff853dfa2614822ecac7dac33cf57e:b3f3cc0e1839df6a37c73d02e0cddb24
-https://cfvod.kaltura.com/edash/p/4526593/sp/452659300/serveFlavor/entryId/1_tb2pmrcn/v/11/ev/14/flavorId/1_,kbhm91vr,kwg995jp,7m4j06rz,ll197k8o,2odpdqwe,uiclrflf,/forceproxy/true/name/a.mp4.urlset/manifest.mpd
-#EXTINF:-1 media="true" group-title="Portugal" tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/IEGCQT.png",IEGCQT S13E12 12-4-2026
-#EXTVLCOPT:http-user-agent="Mozilla/5.0 (X11; Linux x86_64; rv:162.0) Gecko/20100101 Firefox/162.0"
-#EXTVLCOPT:http-referrer=https://opto.sic.pt/
-#KODIPROP:inputstream.adaptive.drm_legacy=org.w3.clearkey|b735d3d9cbb892a03697d9aedb4d1fb4:290173f932d96a8d78609de1d71867dc
-https://cfvod.kaltura.com/edash/p/4526593/sp/452659300/serveFlavor/entryId/1_qvzrncv9/v/1/ev/7/flavorId/1_,sn0csjk2,qnszdz0k,nmylolad,cw9lcn2k,m64095f5,1yih6hbd,/forceproxy/true/name/a.mp4.urlset/manifest.mpd
-#EXTINF:-1 media="true" group-title="Portugal" tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/IEGCQT.png",IEGCQT S13E11 29-3-2026
-#EXTVLCOPT:http-user-agent="Mozilla/5.0 (X11; Linux x86_64; rv:162.0) Gecko/20100101 Firefox/162.0"
-#EXTVLCOPT:http-referrer=https://opto.sic.pt/
-#KODIPROP:inputstream.adaptive.drm_legacy=org.w3.clearkey|7fb66c6ce6bc7910bdff5b0ace612c94:7a5064dbce7edac55b48a16164178ac0
-https://cfvod.kaltura.com/edash/p/4526593/sp/452659300/serveFlavor/entryId/1_p5ul8ngb/v/11/ev/14/flavorId/1_,omfh1qdl,tjunpfud,pdv9q250,239d30ic,uwnfp6pm,3cs657d5,/forceproxy/true/name/a.mp4.urlset/manifest.mpd
-#EXTINF:-1 media="true" group-title="Portugal" tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/IEGCQT.png",IEGCQT S13E10 22-3-2026
-#EXTVLCOPT:http-user-agent="Mozilla/5.0 (X11; Linux x86_64; rv:162.0) Gecko/20100101 Firefox/162.0"
-#EXTVLCOPT:http-referrer=https://opto.sic.pt/
-#KODIPROP:inputstream.adaptive.drm_legacy=org.w3.clearkey|43352e40edd9019a6d7cc2f89d4c2350:9b7bc768e5583a024b01961b801b7e5e
-https://cfvod.kaltura.com/edash/p/4526593/sp/452659300/serveFlavor/entryId/1_bed4qvw9/v/11/ev/14/flavorId/1_,o5wgu7sy,nge0amja,1iwlg1oe,etb4y1wc,gf86jddz,0y65su8n,/forceproxy/true/name/a.mp4.urlset/manifest.mpd
-#EXTINF:-1 media="true" group-title="Portugal" tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/IEGCQT.png",IEGCQT S13E09 15-3-2026
-#EXTVLCOPT:http-user-agent="Mozilla/5.0 (X11; Linux x86_64; rv:162.0) Gecko/20100101 Firefox/162.0"
-#EXTVLCOPT:http-referrer=https://opto.sic.pt/
-#KODIPROP:inputstream.adaptive.drm_legacy=org.w3.clearkey|1c46303db8c04044ec5fbcbb38530695:89f1e3e74c4db263b042fd22eecbcae9
-https://cfvod.kaltura.com/edash/p/4526593/sp/452659300/serveFlavor/entryId/1_kze2icxe/v/11/ev/14/flavorId/1_,8rqth76h,yt7db9q4,v2pvh2gr,lhtxfgi1,0rbbe3q9,75eziz26,/forceproxy/true/name/a.mp4.urlset/manifest.mpd
-#EXTINF:-1 media="true" group-title="Portugal" tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/IEGCQT.png",IEGCQT S13E08 8-3-2026
-#EXTVLCOPT:http-user-agent="Mozilla/5.0 (X11; Linux x86_64; rv:162.0) Gecko/20100101 Firefox/162.0"
-#EXTVLCOPT:http-referrer=https://opto.sic.pt/
-#KODIPROP:inputstream.adaptive.drm_legacy=org.w3.clearkey|8538fc9169d1120f9d643f30b09499bd:c61929176383a41b4927996917540c3c
-https://cfvod.kaltura.com/edash/p/4526593/sp/452659300/serveFlavor/entryId/1_7cayc0ol/v/11/ev/14/flavorId/1_,isvvgcrq,oj6iye0u,3t6t6896,d276w3dn,75zznyto,c684davo,/forceproxy/true/name/a.mp4.urlset/manifest.mpd
-#EXTINF:-1 media="true" group-title="Portugal" tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/IEGCQT.png",IEGCQT S13E07 1-3-2026
-#EXTVLCOPT:http-user-agent="Mozilla/5.0 (X11; Linux x86_64; rv:162.0) Gecko/20100101 Firefox/162.0"
-#EXTVLCOPT:http-referrer=https://opto.sic.pt/
-#KODIPROP:inputstream.adaptive.drm_legacy=org.w3.clearkey|e2e093921b1544d6d95bd42a0af23e3a:d744afa5a9326fee0da3bb1b09af7b09
-https://cfvod.kaltura.com/edash/p/4526593/sp/452659300/serveFlavor/entryId/1_c90nt6co/v/11/ev/13/flavorId/1_,eiizcwt7,f85663tf,td01rwfr,qgw8yit2,m6a74151,ss5ofutp,/forceproxy/true/name/a.mp4.urlset/manifest.mpd
-#EXTINF:-1 media="true" group-title="Portugal" tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/IEGCQT.png",IEGCQT S13E06 22-2-2026
-#EXTVLCOPT:http-user-agent="Mozilla/5.0 (X11; Linux x86_64; rv:162.0) Gecko/20100101 Firefox/162.0"
-#EXTVLCOPT:http-referrer=https://opto.sic.pt/
-#KODIPROP:inputstream.adaptive.drm_legacy=org.w3.clearkey|aed150fd3146418e16ab342daae5011e:40f848ee880b1f82ceb346baa1bb318b
-https://cfvod.kaltura.com/edash/p/4526593/sp/452659300/serveFlavor/entryId/1_udv6bsb2/v/11/ev/14/flavorId/1_,0gktpz1w,yyhqpfln,jd60vc5d,122r24uw,ssdpgnzw,1pnrmg6p,/forceproxy/true/name/a.mp4.urlset/manifest.mpd
-#EXTINF:-1 media="true" group-title="Portugal" tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/IEGCQT.png",IEGCQT S13E05 15-2-2026
-#EXTVLCOPT:http-user-agent="Mozilla/5.0 (X11; Linux x86_64; rv:162.0) Gecko/20100101 Firefox/162.0"
-#EXTVLCOPT:http-referrer=https://opto.sic.pt/
-#KODIPROP:inputstream.adaptive.drm_legacy=org.w3.clearkey|eec11313eddcc954a571d86a302f55eb:38ab68a684db37cea20d55a0e6211e6f
-https://cfvod.kaltura.com/edash/p/4526593/sp/452659300/serveFlavor/entryId/1_s1yr2k2o/v/1/ev/7/flavorId/1_,maf9jz2s,frhf96yd,8d03tpcx,9g93haw0,e7ymmm6p,04vice9p,/forceproxy/true/name/a.mp4.urlset/manifest.mpd
-#EXTINF:-1 media="true" group-title="Portugal" tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/IEGCQT.png",IEGCQT S13E04 1-2-2026
-#EXTVLCOPT:http-user-agent="Mozilla/5.0 (X11; Linux x86_64; rv:162.0) Gecko/20100101 Firefox/162.0"
-#EXTVLCOPT:http-referrer=https://opto.sic.pt/
-#KODIPROP:inputstream.adaptive.drm_legacy=org.w3.clearkey|2f854621745fece448721386724f91f8:e0710f56fa1553a132de4503725ca890
-https://cfvod.kaltura.com/edash/p/4526593/sp/452659300/serveFlavor/entryId/1_171ofhmy/v/11/ev/13/flavorId/1_,nemvgqeu,dkdo6vbk,st03d3ez,uga8tsyv,j884kbq1,jute3b8m,/forceproxy/true/name/a.mp4.urlset/manifest.mpd
-#EXTINF:-1 media="true" group-title="Portugal" tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/IEGCQT.png",IEGCQT S13E03 25-1-2026
-#EXTVLCOPT:http-user-agent="Mozilla/5.0 (X11; Linux x86_64; rv:162.0) Gecko/20100101 Firefox/162.0"
-#EXTVLCOPT:http-referrer=https://opto.sic.pt/
-#KODIPROP:inputstream.adaptive.drm_legacy=org.w3.clearkey|82822207652b7e1c4314f9980741faab:04ab06fc952256f25538bc42a794fcda
-https://cfvod.kaltura.com/edash/p/4526593/sp/452659300/serveFlavor/entryId/1_3okkvzwr/v/11/ev/14/flavorId/1_,a7z7as7m,zmsneh6t,ab7wbrer,hzkfum26,9he4c5hn,ba50d8rp,/forceproxy/true/name/a.mp4.urlset/manifest.mpd
-#EXTINF:-1 media="true" group-title="Portugal" tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/IEGCQT.png",IEGCQT S13E02 11-1-2026
-#EXTVLCOPT:http-user-agent="Mozilla/5.0 (X11; Linux x86_64; rv:162.0) Gecko/20100101 Firefox/162.0"
-#EXTVLCOPT:http-referrer=https://opto.sic.pt/
-#KODIPROP:inputstream.adaptive.drm_legacy=org.w3.clearkey|1413020081eea7b12978557c0c600042:ea1e9f1defe45e225b423f27924be246
-https://cfvod.kaltura.com/edash/p/4526593/sp/452659300/serveFlavor/entryId/1_f6bff0lj/v/31/ev/26/flavorId/1_,v7buam0k,ow8owuaf,ff47yqvr,3hyv8j65,xk3r413u,12nra5ff,/forceproxy/true/name/a.mp4.urlset/manifest.mpd
-#EXTINF:-1 media="true" group-title="Portugal" tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/IEGCQT.png",IEGCQT S13E01 4-1-2026
-#EXTVLCOPT:http-user-agent="Mozilla/5.0 (X11; Linux x86_64; rv:162.0) Gecko/20100101 Firefox/162.0"
-#EXTVLCOPT:http-referrer=https://opto.sic.pt/
-#KODIPROP:inputstream.adaptive.drm_legacy=org.w3.clearkey|ba8228f7911253f30c6800230866a35b:17aadac94b81aede9b18b8eda97939f6
-https://cfvod.kaltura.com/edash/p/4526593/sp/452659300/serveFlavor/entryId/1_w5b38of7/v/11/ev/13/flavorId/1_,ph3kwv28,35pu5ga7,477sgf86,nsxmee00,e4ht0cf8,5yyjybdi,/forceproxy/true/name/a.mp4.urlset/manifest.mpd
-#EXTINF:-1 media="true" group-title="Portugal" tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/IEGCQT.png",IEGCQT S12E13 14-12-2025
-#EXTVLCOPT:http-user-agent="Mozilla/5.0 (X11; Linux x86_64; rv:162.0) Gecko/20100101 Firefox/162.0"
-#EXTVLCOPT:http-referrer=https://opto.sic.pt/
-#KODIPROP:inputstream.adaptive.drm_legacy=org.w3.clearkey|8771f4d53766e19d495b41d3ac926ffc:9e5bc2ab7646fc7c232a4c718a7ba28f
-https://cfvod.kaltura.com/edash/p/4526593/sp/452659300/serveFlavor/entryId/1_m0wbbuop/v/1/ev/7/flavorId/1_,9cxle0ug,y36rr50y,ww6pqp85,8thvsl1a,gk1mlgvq,t8x58sy2,/forceproxy/true/name/a.mp4.urlset/manifest.mpd
-#EXTINF:-1 media="true" group-title="Portugal" tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/IEGCQT.png",IEGCQT S12E12 07-12-2025
-#EXTVLCOPT:http-user-agent="Mozilla/5.0 (X11; Linux x86_64; rv:162.0) Gecko/20100101 Firefox/162.0"
-#EXTVLCOPT:http-referrer=https://opto.sic.pt/
-#KODIPROP:inputstream.adaptive.drm_legacy=org.w3.clearkey|9b7a861a00295b332a443e056bc56b63:7f1f3236bcfe95855ad2694a5ebec351
-https://cfvod.kaltura.com/edash/p/4526593/sp/452659300/serveFlavor/entryId/1_id2m2fkc/v/1/ev/7/flavorId/1_,sa1z8rsl,gg7gjrdr,h2kfx2t0,fngq1kg0,9eaknuiq,py4hfxai,/forceproxy/true/name/a.mp4.urlset/manifest.mpd
-#EXTINF:-1 media="true" group-title="Portugal" tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/IEGCQT.png",IEGCQT S12E11 30-11-2025
-#EXTVLCOPT:http-user-agent="Mozilla/5.0 (X11; Linux x86_64; rv:162.0) Gecko/20100101 Firefox/162.0"
-#EXTVLCOPT:http-referrer=https://opto.sic.pt/
-#KODIPROP:inputstream.adaptive.drm_legacy=org.w3.clearkey|f62456857990114c97abcbabe99fde72:17716571fa201c2fa51ac9627b7231a1
-https://cfvod.kaltura.com/edash/p/4526593/sp/452659300/serveFlavor/entryId/1_u2o68n1f/v/1/ev/7/flavorId/1_,6zg7roui,f4goi1wu,3xyv4rx8,bsnisdbp,jvb9y4a9,a5bd8vz7,/forceproxy/true/name/a.mp4.urlset/manifest.mpd
-#EXTINF:-1 media="true" group-title="Portugal" tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/IEGCQT.png",IEGCQT S12E10 23-11-2025
-#EXTVLCOPT:http-user-agent="Mozilla/5.0 (X11; Linux x86_64; rv:162.0) Gecko/20100101 Firefox/162.0"
-#EXTVLCOPT:http-referrer=https://opto.sic.pt/
-#KODIPROP:inputstream.adaptive.drm_legacy=org.w3.clearkey|acad65607cb28a5a0014c898266716bf:61a54887189855181ddd75894cb7bfd2
-https://cfvod.kaltura.com/edash/p/4526593/sp/452659300/serveFlavor/entryId/1_22u3mfd7/v/1/ev/7/flavorId/1_,ru2uv7xs,4em5d4hc,ipa25dji,witmv73s,d3peereb,4b6ybj7m,/forceproxy/true/name/a.mp4.urlset/manifest.mpd
-#EXTINF:-1 media="true" group-title="Portugal" tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/IEGCQT.png",IEGCQT S12E09 16-11-2025
-#EXTVLCOPT:http-user-agent="Mozilla/5.0 (X11; Linux x86_64; rv:162.0) Gecko/20100101 Firefox/162.0"
-#EXTVLCOPT:http-referrer=https://opto.sic.pt/
-#KODIPROP:inputstream.adaptive.drm_legacy=org.w3.clearkey|a0d5fbfbb928d5826952759ba1720864:fbf4f67d7fcca7f48daafdf1202b00ce
-https://cfvod.kaltura.com/edash/p/4526593/sp/452659300/serveFlavor/entryId/1_my88lrse/v/11/ev/14/flavorId/1_,mvy1fgdu,xv0udc5l,fxq6fb4w,2jxrg4be,88hfqz0g,d3enz20g,/forceproxy/true/name/a.mp4.urlset/manifest.mpd
-#EXTINF:-1 media="true" group-title="Portugal" tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/IEGCQT.png",IEGCQT S12E08 09-11-2025
-#EXTVLCOPT:http-user-agent="Mozilla/5.0 (X11; Linux x86_64; rv:162.0) Gecko/20100101 Firefox/162.0"
-#EXTVLCOPT:http-referrer=https://opto.sic.pt/
-#KODIPROP:inputstream.adaptive.drm_legacy=org.w3.clearkey|23b51f4a44667af7866ee591cc6cbea6:8eb32aae897419a5ddbfaba27c341132
-https://cfvod.kaltura.com/edash/p/4526593/sp/452659300/serveFlavor/entryId/1_kgt4vfln/v/11/ev/14/flavorId/1_,dkps5x70,ia8frapk,c4gf10zn,4lr7so3s,gvocmlos,6nclf593,/forceproxy/true/name/a.mp4.urlset/manifest.mpd
-#EXTINF:-1 media="true" group-title="Portugal" tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/IEGCQT.png",IEGCQT S12E07 02-11-2025
-#EXTVLCOPT:http-user-agent="Mozilla/5.0 (X11; Linux x86_64; rv:162.0) Gecko/20100101 Firefox/162.0"
-#EXTVLCOPT:http-referrer=https://opto.sic.pt/
-#KODIPROP:inputstream.adaptive.drm_legacy=org.w3.clearkey|d40638daa9e3a55357ca626766c2c344:ab15600d033088698529a9fddd1abf8a
-https://cfvod.kaltura.com/edash/p/4526593/sp/452659300/serveFlavor/entryId/1_talrji96/v/11/ev/13/flavorId/1_,bszvlvk0,9wyafjj5,r1pr77dy,92wvlhic,1roznwlf,pu5tm9c8,/forceproxy/true/name/a.mp4.urlset/manifest.mpd
-#EXTINF:-1 media="true" group-title="Portugal" tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/IEGCQT.png",IEGCQT S12E06 26-10-2025
-#KODIPROP:inputstream.adaptive.drm_legacy=org.w3.clearkey|e6765890802dec363e6e570e8c54a2df:96dfd34d56f653eaeef4fabdf0ac087e
-https://cfvod.kaltura.com/edash/p/4526593/sp/452659300/serveFlavor/entryId/1_dn0adfwe/v/1/ev/7/flavorId/1_,i75od018,ix40pgm9,3h9v5ich,rnqy0qva,qpzo4ufg,ddde120h,/forceproxy/true/name/a.mp4.urlset/manifest.mpd
-#EXTINF:-1 media="true" group-title="Portugal" tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/IEGCQT.png",IEGCQT S12E05 19-10-2025
-#KODIPROP:inputstream.adaptive.drm_legacy=org.w3.clearkey|941d093e4547b8a7e3eac453ada7b2bd:b0b04dbd2fa237fe48de3c6687bd5465
-https://cfvod.kaltura.com/edash/p/4526593/sp/452659300/serveFlavor/entryId/1_qkspi573/v/1/ev/2/flavorId/1_3hg23no1/forceproxy/true/name/a.mp4/manifest.mpd
-#EXTINF:-1 media="true" group-title="Portugal" tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/IEGCQT.png",IEGCQT S12E04 05-10-2025
-#KODIPROP:inputstream.adaptive.drm_legacy=org.w3.clearkey|132f24400c43a1414f59bf58361b8757:28d27e8898baceb0e057799aa69951ea
-https://cfvod.kaltura.com/edash/p/4526593/sp/452659300/serveFlavor/entryId/1_xp0a1vmx/v/1/ev/7/flavorId/1_,d7ixkg9q,hk32xyb4,kcttso1r,y2kjbefi,s7xnqwup,3x8ii3ir,/forceproxy/true/name/a.mp4.urlset/manifest.mpd
-#EXTINF:-1 media="true" group-title="Portugal" tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/IEGCQT.png",IEGCQT S12E03 21-09-2025
-#KODIPROP:inputstream.adaptive.drm_legacy=org.w3.clearkey|49071609752132e703ddf05205d71b89:64092715a0066e562e5befb4473734de
-https://cfvod.kaltura.com/edash/p/4526593/sp/452659300/serveFlavor/entryId/1_n8v68pj6/v/1/ev/7/flavorId/1_,2cu4er5i,wqiw9q06,8tkpvb4o,elevxzfz,i9zpqi8z,9465pv16,/forceproxy/true/name/a.mp4.urlset/manifest.mpd
-#EXTINF:-1 media="true" group-title="Portugal" tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/IEGCQT.png",IEGCQT S12E02 14-09-2025
-#KODIPROP:inputstream.adaptive.drm_legacy=org.w3.clearkey|88b0d024ce29fa87b162ce0520f5a66c:1bbdc7acf5b18a9ff9479a58d37642f7
-https://cfvod.kaltura.com/edash/p/4526593/sp/452659300/serveFlavor/entryId/1_hjso5unx/v/1/ev/7/flavorId/1_,s34xoolz,49uq6yhe,7g823qez,az2cghib,plzd2b9o,w7lp9eyg,/forceproxy/true/name/a.mp4.urlset/manifest.mpd
-#EXTINF:-1 media="true" group-title="Portugal" tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/IEGCQT.png",IEGCQT S12E01 07-09-2025
-#KODIPROP:inputstream.adaptive.drm_legacy=org.w3.clearkey|af24f1e6fa32ee71998d8299408ca171:77eff917828e3b8128470aacadf3a3c2
-https://cfvod.kaltura.com/edash/p/4526593/sp/452659300/serveFlavor/entryId/1_02je3cd2/v/1/ev/7/flavorId/1_,mycu1tdz,k0hof6o6,4uzlnu6g,x1t3m9qf,a0em2x66,kotspe4j,/forceproxy/true/name/a.mp4.urlset/manifest.mpd
-#EXTINF:-1 media="true" group-title="Portugal" tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/IEGCQT.png",IEGCQT S11E29 25-05-2025
-#KODIPROP:inputstream.adaptive.drm_legacy=org.w3.clearkey|5065852fcfe12731ad2cfa0334950d22:ce352b6bae928318aaeeba3eb573f0a8
-https://cfvod.kaltura.com/edash/p/4526593/sp/452659300/serveFlavor/entryId/1_dari4vmm/v/11/ev/14/flavorId/1_,564sf8jr,q4d1n3z0,tn3ntlll,misq9kfw,28h0b4rd,tvvcvivf,/forceproxy/true/name/a.mp4.urlset/manifest.mpd
-#EXTINF:-1 media="true" group-title="Portugal" tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/IEGCQT.png",IEGCQT S11E28 16-05-2025
-#KODIPROP:inputstream.adaptive.drm_legacy=org.w3.clearkey|a08372b8e8a52762113fe57e1cb2fe3b:c41ffdd6a2224b178b4e2ce67e0007ef
-https://cfvod.kaltura.com/edash/p/4526593/sp/452659300/serveFlavor/entryId/1_3k78cks5/v/11/ev/14/flavorId/1_,qjeecn14,5rorz47p,e3fizcil,pch58j7m,fnsi1qq5,icrp38z3,/forceproxy/true/name/a.mp4.urlset/manifest.mpd
-#EXTINF:-1 media="true" group-title="Portugal" tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/IEGCQT.png",IEGCQT S11E27 15-05-2025
-#KODIPROP:inputstream.adaptive.drm_legacy=org.w3.clearkey|1ddd66355cc62b454ff36632f1e7375b:ab6c86dcec92df769e889c37a3a6b90c
-https://cfvod.kaltura.com/edash/p/4526593/sp/452659300/serveFlavor/entryId/1_z4vwgmve/v/11/ev/14/flavorId/1_,4zp7hsdj,85dm1xtw,ircffabk,v5vlpxuy,igc0vmca,djdxv8ui,/forceproxy/true/name/a.mp4.urlset/manifest.mpd
-#EXTINF:-1 media="true" group-title="Portugal" tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/IEGCQT.png",IEGCQT S11E26 14-05-2025
-#KODIPROP:inputstream.adaptive.drm_legacy=org.w3.clearkey|5a6b547247d993b5fc1025a634d65954:ec004d997005357181d6d178de047040
-https://cfvod.kaltura.com/edash/p/4526593/sp/452659300/serveFlavor/entryId/1_hep5367y/v/11/ev/14/flavorId/1_,dejl7ifo,rkdd0ndc,v0jqt21k,hphznwaa,qw8ammoc,hhvfonbl,/forceproxy/true/name/a.mp4.urlset/manifest.mpd
-#EXTINF:-1 media="true" group-title="Portugal" tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/IEGCQT.png",IEGCQT S11E25 13-05-2025
-#KODIPROP:inputstream.adaptive.drm_legacy=org.w3.clearkey|40cb08d48a21d4414f0cfda69a9ea1f7:568b0b634abf61dbb37d27ab3815cd3b
-https://cfvod.kaltura.com/edash/p/4526593/sp/452659300/serveFlavor/entryId/1_nx0klilm/v/11/ev/14/flavorId/1_,kxwdvc1f,skm9ftg8,of6gbzca,0xgdk3hu,jrikfbz0,te42kz4i,/forceproxy/true/name/a.mp4.urlset/manifest.mpd
-#EXTINF:-1 media="true" group-title="Portugal" tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/IEGCQT.png",IEGCQT S11E24 12-05-2025
-#KODIPROP:inputstream.adaptive.drm_legacy=org.w3.clearkey|92dd20459bebad9a686504d6ca7e53a5:9e32bd988799df1d29364f88e720ebee
-https://cfvod.kaltura.com/edash/p/4526593/sp/452659300/serveFlavor/entryId/1_bd12ukqb/v/11/ev/14/flavorId/1_,cpmtlw58,tclflota,5cp8c9yf,39d1zl1o,8ju4dx0i,u7fd5rdq,/forceproxy/true/name/a.mp4.urlset/manifest.mpd
-#EXTINF:-1 media="true" group-title="Portugal" tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/IEGCQT.png",IEGCQT S11E23 11-05-2025
-#KODIPROP:inputstream.adaptive.drm_legacy=org.w3.clearkey|0a7bac95bb3fec122acaaa1c29226475:718ed32ff5dbde4ba9d4a04a093f4190
-https://cfvod.kaltura.com/edash/p/4526593/sp/452659300/serveFlavor/entryId/1_lihkwfz8/v/1/ev/7/flavorId/1_,9v4pwwip,ith7dwog,bpi96rvc,468agx8u,er8m7u75,k8r67nwo,/forceproxy/true/name/a.mp4.urlset/manifest.mpd
-#EXTINF:-1 media="true" group-title="Portugal" tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/IEGCQT.png",IEGCQT S11E22 09-05-2025
-#KODIPROP:inputstream.adaptive.drm_legacy=org.w3.clearkey|e1a271998071cc3c1ce54ef4a3943273:cd02f696671d70d4891d1710c664763e
-https://cfvod.kaltura.com/edash/p/4526593/sp/452659300/serveFlavor/entryId/1_4m1h4elg/v/1/ev/7/flavorId/1_,0lcbt283,vl9qifw5,8r4g0uuk,9ltuyqo1,27i51c2e,fkp0x24y,/forceproxy/true/name/a.mp4.urlset/manifest.mpd
-#EXTINF:-1 media="true" group-title="Portugal" tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/IEGCQT.png",IEGCQT S11E21 08-05-2025
-#KODIPROP:inputstream.adaptive.drm_legacy=org.w3.clearkey|1a05b700fa43b64f933d39fd06a46092:02ccc9caa984884ac62c81762da007af
-https://cfvod.kaltura.com/edash/p/4526593/sp/452659300/serveFlavor/entryId/1_pkynspra/v/1/ev/7/flavorId/1_,30ek3aqz,s9ips9ii,ugaj6d9e,5zkrzq13,dof1yybn,g7kur4b7,/forceproxy/true/name/a.mp4.urlset/manifest.mpd
-#EXTINF:-1 media="true" group-title="Portugal" tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/IEGCQT.png",IEGCQT S11E20 07-05-2025
-#KODIPROP:inputstream.adaptive.drm_legacy=org.w3.clearkey|943d884c956fc3a6aaa89b37d8a727e2:88f13c78fad86324d807b29dcc200f7c
-https://cfvod.kaltura.com/edash/p/4526593/sp/452659300/serveFlavor/entryId/1_1vn5rrl1/v/11/ev/14/flavorId/1_,m8sa22cp,3ik0ac99,jsojlhzc,z06tgg3s,jtq2rjav,6yxfko1i,/forceproxy/true/name/a.mp4.urlset/manifest.mpd
-#EXTINF:-1 media="true" group-title="Portugal" tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/IEGCQT.png",IEGCQT S11E19 06-05-2025
-#KODIPROP:inputstream.adaptive.drm_legacy=org.w3.clearkey|b0192aa67b49e09c12c667e234e77175:98e2d544c8c99471871819a949cc9d3c
-https://cfvod.kaltura.com/edash/p/4526593/sp/452659300/serveFlavor/entryId/1_xu2676h8/v/11/ev/14/flavorId/1_,nf8bks5i,8lqkxu39,9crhiqa3,9p91mqg4,5jat4iyj,igu3sfvc,/forceproxy/true/name/a.mp4.urlset/manifest.mpd
-#EXTINF:-1 media="true" group-title="Portugal" tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/IEGCQT.png",IEGCQT S11E18 05-05-2025
-#KODIPROP:inputstream.adaptive.drm_legacy=org.w3.clearkey|39623d297616d819a1443ae6bd7c1f8c:0a4567dcda9f0d4a17a0ba5a2c0a45ad
-https://cfvod.kaltura.com/edash/p/4526593/sp/452659300/serveFlavor/entryId/1_827l94w5/v/11/ev/14/flavorId/1_,mjqf10bs,zqp5hy1u,7foleqvu,rmla47j1,sge3ua0j,hmz1t81g,/forceproxy/true/name/a.mp4.urlset/manifest.mpd
-#EXTINF:-1 media="true" group-title="Portugal" tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/IEGCQT.png",IEGCQT S11E17 04-05-2025
-#KODIPROP:inputstream.adaptive.drm_legacy=org.w3.clearkey|18b897a4feeca36616ae888abea3fcd0:cb05b3366b50094862b4604c3fb3bd72
-https://cfvod.kaltura.com/edash/p/4526593/sp/452659300/serveFlavor/entryId/1_c4ygkcxo/v/11/ev/13/flavorId/1_,vmq912nl,1i2lcdl1,zjiwh55b,qkeswq2z,uucscz73,x6tr4i8b,/forceproxy/true/name/a.mp4.urlset/manifest.mpd
-#EXTINF:-1 media="true" group-title="Portugal" tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/IEGCQT.png",IEGCQT S11E16 27-04-2025
-#KODIPROP:inputstream.adaptive.drm_legacy=org.w3.clearkey|51d4aa45e0cf6802522f1428b9f40135:823b4e98964b189ad109c3173e6d574c
-https://cfvod.kaltura.com/edash/p/4526593/sp/452659300/serveFlavor/entryId/1_ceea2ubc/v/1/ev/7/flavorId/1_,ktljd44j,jayhh225,ih6jkgqj,a0n6fhf7,fcleen9e,o09fxz5m,/forceproxy/true/name/a.mp4.urlset/manifest.mpd
-#EXTINF:-1 media="true" group-title="Portugal" tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/IEGCQT.png",IEGCQT S11E15 13-04-2025
-#KODIPROP:inputstream.adaptive.drm_legacy=org.w3.clearkey|f9b1c8cca31b6c6b507a542e4ae6a6fc:8bd382192b7b4bddac580671049c734d
-https://cfvod.kaltura.com/edash/p/4526593/sp/452659300/serveFlavor/entryId/1_cgav0m5k/v/11/ev/14/flavorId/1_,7islhxh6,4bjurmf5,32mjoydd,d4xihvtg,1adz6vl0,untxnfwc,/forceproxy/true/name/a.mp4.urlset/manifest.mpd
-#EXTINF:-1 media="true" group-title="Portugal" tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/IEGCQT.png",IEGCQT S11E14 06-04-2025
-#KODIPROP:inputstream.adaptive.drm_legacy=org.w3.clearkey|470da075e9a9359a2ddd5bdcdf4b906c:561f579550d903c36af126cac82b4306
-https://cfvod.kaltura.com/edash/p/4526593/sp/452659300/serveFlavor/entryId/1_wswoyrg7/v/11/ev/14/flavorId/1_,5ue499v6,ia5ver6v,inmjlxvs,kzm0uwy5,ccer1n7s,sgyihhud,/forceproxy/true/name/a.mp4.urlset/manifest.mpd
-#EXTINF:-1 media="true" group-title="Portugal" tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/IEGCQT.png",IEGCQT S11E13 30-03-2025
-#KODIPROP:inputstream.adaptive.drm_legacy=org.w3.clearkey|cd5506c34e70321cf31042cfd268cb81:3bf03fa25f512411d4ce48d63e8a8a1f
-https://cfvod.kaltura.com/edash/p/4526593/sp/452659300/serveFlavor/entryId/1_vp0l1txp/v/11/ev/14/flavorId/1_,764revv9,johyrm2i,mh7ini7k,59txmoh9,yty7a0tv,n0uvl8el,/forceproxy/true/name/a.mp4.urlset/manifest.mpd
-#EXTINF:-1 media="true" group-title="Portugal" tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/100_ou_Mais.png",100 ou Mais - S01E01
-#EXTVLCOPT:http-user-agent="Mozilla/5.0 (X11; Linux x86_64; rv:162.0) Gecko/20100101 Firefox/162.0"
-#EXTVLCOPT:http-origin=https://www.rtp.pt
-#KODIPROP:inputstream.adaptive.drm_legacy=org.w3.clearkey|b57fd50083e83bfd85bbc31a32cf47e1:3d5f6bcf52c213ac76f5b896ee95be4e
-https://streaming-vod.rtp.pt/drm-dash/nas2.share,/h264/512x384/p12607/p12607_1_20231226161005e001t6542d_lo.mp4,/h264/512x384/p12607/p12607_1_20231226161005e001t6542d.mp4,.urlset/manifest.mpd
-#EXTINF:-1 media="true" group-title="Portugal" tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/100_ou_Mais.png",100 ou Mais - S01E02
-#EXTVLCOPT:http-user-agent="Mozilla/5.0 (X11; Linux x86_64; rv:162.0) Gecko/20100101 Firefox/162.0"
-#EXTVLCOPT:http-origin=https://www.rtp.pt
-#KODIPROP:inputstream.adaptive.drm_legacy=org.w3.clearkey|b57fd50083e83bfd85bbc31a32cf47e1:3d5f6bcf52c213ac76f5b896ee95be4e
-https://streaming-vod.rtp.pt/drm-dash/nas2.share,/h264/512x384/p12607/p12607_1_20231227161006e002t8470d_lo.mp4,/h264/512x384/p12607/p12607_1_20231227161006e002t8470d.mp4,.urlset/manifest.mpd
-#EXTINF:-1 media="true" group-title="Portugal" tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/100_ou_Mais.png",100 ou Mais - S01E03
-#EXTVLCOPT:http-user-agent="Mozilla/5.0 (X11; Linux x86_64; rv:162.0) Gecko/20100101 Firefox/162.0"
-#EXTVLCOPT:http-origin=https://www.rtp.pt
-#KODIPROP:inputstream.adaptive.drm_legacy=org.w3.clearkey|b57fd50083e83bfd85bbc31a32cf47e1:3d5f6bcf52c213ac76f5b896ee95be4e
-https://streaming-vod.rtp.pt/drm-dash/nas2.share,/h264/512x384/p12607/p12607_1_20231228161006e003t8102d_lo.mp4,/h264/512x384/p12607/p12607_1_20231228161006e003t8102d.mp4,.urlset/manifest.mpd
-#EXTINF:-1 media="true" group-title="Portugal" tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/O_Planeta_Vivo.png",O Planeta Vivo - S01E01
-#EXTVLCOPT:http-user-agent="Mozilla/5.0 (X11; Linux x86_64; rv:162.0) Gecko/20100101 Firefox/162.0"
-#EXTVLCOPT:http-origin=https://www.rtp.pt
-https://streaming-vod.rtp.pt/hls/nas2.share,/pt/h264/512x384/p13613/p13613_20240703090016e001t9267.mp4,.urlset/index-v1-a1.m3u8
-#EXTINF:-1 media="true" group-title="Portugal" tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/O_Planeta_Vivo.png",O Planeta Vivo - S01E02
-#EXTVLCOPT:http-user-agent="Mozilla/5.0 (X11; Linux x86_64; rv:162.0) Gecko/20100101 Firefox/162.0"
-#EXTVLCOPT:http-origin=https://www.rtp.pt
-https://streaming-vod.rtp.pt/hls/nas2.share,/pt/h264/512x384/p13613/p13613_1_20240710161003e002t6658d_hi.mp4,/pt/h264/512x384/p13613/p13613_1_20240710161003e002t6658d_lo.mp4,/pt/h264/512x384/p13613/p13613_1_20240710161003e002t6658d.mp4,.urlset/index-f3-v1-a1.m3u8
-#EXTINF:-1 media="true" group-title="Portugal" tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/O_Planeta_Vivo.png",O Planeta Vivo - S01E03
-#EXTVLCOPT:http-user-agent="Mozilla/5.0 (X11; Linux x86_64; rv:162.0) Gecko/20100101 Firefox/162.0"
-#EXTVLCOPT:http-origin=https://www.rtp.pt
-https://streaming-vod.rtp.pt/hls/nas2.share,/pt/h264/512x384/p13613/p13613_1_20240717161005e003t1334d_hi.mp4,/pt/h264/512x384/p13613/p13613_1_20240717161005e003t1334d_lo.mp4,/pt/h264/512x384/p13613/p13613_1_20240717161005e003t1334d.mp4,.urlset/index-f3-v1-a1.m3u8
-#EXTINF:-1 media="true" group-title="Portugal" tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/O_Planeta_Vivo.png",O Planeta Vivo - S01E04
-#EXTVLCOPT:http-user-agent="Mozilla/5.0 (X11; Linux x86_64; rv:162.0) Gecko/20100101 Firefox/162.0"
-#EXTVLCOPT:http-origin=https://www.rtp.pt
-https://streaming-vod.rtp.pt/hls/nas2.share,/pt/h264/512x384/p13613/p13613_1_20240724161004e004t5563d_hi.mp4,/pt/h264/512x384/p13613/p13613_1_20240724161004e004t5563d_lo.mp4,/pt/h264/512x384/p13613/p13613_1_20240724161004e004t5563d.mp4,.urlset/index-f3-v1-a1.m3u8
-#EXTINF:-1 media="true" group-title="Portugal" tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/O_Planeta_Vivo.png",O Planeta Vivo - S01E05
-#EXTVLCOPT:http-user-agent="Mozilla/5.0 (X11; Linux x86_64; rv:162.0) Gecko/20100101 Firefox/162.0"
-#EXTVLCOPT:http-origin=https://www.rtp.pt
-https://streaming-vod.rtp.pt/hls/nas2.share,/pt/h264/512x384/p13613/p13613_1_20240731161003e005t4181d_hi.mp4,/pt/h264/512x384/p13613/p13613_1_20240731161003e005t4181d_lo.mp4,/pt/h264/512x384/p13613/p13613_1_20240731161003e005t4181d.mp4,.urlset/index-f3-v1-a1.m3u8
-#EXTINF:-1 media="true" group-title="Portugal" tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/O_Planeta_Vivo.png",O Planeta Vivo - S01E06
-#EXTVLCOPT:http-user-agent="Mozilla/5.0 (X11; Linux x86_64; rv:162.0) Gecko/20100101 Firefox/162.0"
-#EXTVLCOPT:http-origin=https://www.rtp.pt
-https://streaming-vod.rtp.pt/hls/nas2.share,/pt/h264/512x384/p13613/p13613_1_20240807161003e006t0948d_hi.mp4,/pt/h264/512x384/p13613/p13613_1_20240807161003e006t0948d_lo.mp4,/pt/h264/512x384/p13613/p13613_1_20240807161003e006t0948d.mp4,.urlset/index-f3-v1-a1.m3u8
 #EXTINF:-1 group-title="Portugal - TV" tvg-id="RTP1.pt" tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/RTP1.pt.png",RTP 1
 #EXTVLCOPT:http-user-agent="Mozilla/5.0 (X11; Linux x86_64; rv:162.0) Gecko/20100101 Firefox/162.0"
 #EXTVLCOPT:http-origin=https://www.rtp.pt
@@ -1695,6 +1352,349 @@ https://raw.githubusercontent.com/thomraider12/canaistvpt/main/m3u8s/tvificcao.m
 https://raw.githubusercontent.com/thomraider12/canaistvpt/main/m3u8s/tvireality.m3u8
 #EXTINF:-1 tvg-id="VPlusTVI.pt@SD" tvg-logo="https://i.imgur.com/HHHCHCT.png" group-title="Portugal - DRM test",V+ TVI (720p)
 https://raw.githubusercontent.com/thomraider12/canaistvpt/main/m3u8s/vmaistvi.m3u8
+#EXTINF:-1 media="true" group-title="Portugal" tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/Eixo_do_Mal.png",Eixo do Mal S06E272 - 17/12/2026
+#EXTVLCOPT:http-user-agent="Mozilla/5.0 (X11; Linux x86_64; rv:162.0) Gecko/20100101 Firefox/162.0"
+#EXTVLCOPT:http-referrer=https://opto.sic.pt/
+#KODIPROP:inputstream.adaptive.drm_legacy=org.w3.clearkey|86c73aab5a5a7f81543fd21e609d0e92:d493cfb2c6467b56fbb3b01059547840
+https://cfvod.kaltura.com/edash/p/4526593/sp/452659300/serveFlavor/entryId/1_tks8xsu1/v/1/ev/7/flavorId/1_,yjm5v9g1,pknc2zow,jjxzzmen,zspkc3te,ihjgxq8g,uuc5jvei,/forceproxy/true/name/a.mp4.urlset/manifest.mpd
+#EXTINF:-1 media="true" group-title="Portugal" tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/Eixo_do_Mal.png",Eixo do Mal S06E271 - 10/12/2026
+#EXTVLCOPT:http-user-agent="Mozilla/5.0 (X11; Linux x86_64; rv:162.0) Gecko/20100101 Firefox/162.0"
+#EXTVLCOPT:http-referrer=https://opto.sic.pt/
+#KODIPROP:inputstream.adaptive.drm_legacy=org.w3.clearkey|6d5c003d6d82a78d9b0d38daedcb6be2:a3880db8e64f8bc94d9921a72c656582
+https://cfvod.kaltura.com/edash/p/4526593/sp/452659300/serveFlavor/entryId/1_yr0vx91u/v/1/ev/7/flavorId/1_,igjjt8n5,u53yiudx,77gpype0,6w31lbtf,d05gkc1v,lixzxalx,/forceproxy/true/name/a.mp4.urlset/manifest.mpd
+#EXTINF:-1 media="true" group-title="Portugal" tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/Eixo_do_Mal.png",Eixo do Mal S06E270 - 3/12/2026
+#EXTVLCOPT:http-user-agent="Mozilla/5.0 (X11; Linux x86_64; rv:162.0) Gecko/20100101 Firefox/162.0"
+#EXTVLCOPT:http-referrer=https://opto.sic.pt/
+#KODIPROP:inputstream.adaptive.drm_legacy=org.w3.clearkey|dc78992f529ef533b63045b77abf254a:962844021d2ddce1250f7fee4b33ea36
+https://cfvod.kaltura.com/edash/p/4526593/sp/452659300/serveFlavor/entryId/1_sxriyso4/v/1/ev/7/flavorId/1_,gkf495uf,he0fr7hi,n8f3568j,l05apgx1,a07fxyzd,dz18j7v8,/forceproxy/true/name/a.mp4.urlset/manifest.mpd
+#EXTINF:-1 media="true" group-title="Portugal" tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/PCNELID.png",PCNELID S06E256 - 18/12/2026
+#EXTVLCOPT:http-user-agent="Mozilla/5.0 (X11; Linux x86_64; rv:162.0) Gecko/20100101 Firefox/162.0"
+#EXTVLCOPT:http-referrer=https://opto.sic.pt/
+#KODIPROP:inputstream.adaptive.drm_legacy=org.w3.clearkey|c36c8293bb71d0121fc6be9a58b47ccd:b28348bab784fcea5f8cbc2b3a03f967
+https://cfvod.kaltura.com/edash/p/4526593/sp/452659300/serveFlavor/entryId/1_3ndgicai/v/1/ev/7/flavorId/1_,43uwnzgt,731o6ee7,fbccve03,7sq2sa9k,pd2g8kz7,jfj67axq,/forceproxy/true/name/a.mp4.urlset/manifest.mpd
+#EXTINF:-1 media="true" group-title="Portugal" tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/PCNELID.png",PCNELID S06E255 - 11/12/2026
+#EXTVLCOPT:http-user-agent="Mozilla/5.0 (X11; Linux x86_64; rv:162.0) Gecko/20100101 Firefox/162.0"
+#EXTVLCOPT:http-referrer=https://opto.sic.pt/
+#KODIPROP:inputstream.adaptive.drm_legacy=org.w3.clearkey|07ca5008919632f1f79fd1641dfa76f5:68205a5bef9dd6482c1d1bdb7567fa89
+https://cfvod.kaltura.com/edash/p/4526593/sp/452659300/serveFlavor/entryId/1_uvns52kf/v/1/ev/7/flavorId/1_,ujapp6y8,03ok2j2k,e3xdcfpu,zl4nloan,ev4g4042,66pr8wzs,/forceproxy/true/name/a.mp4.urlset/manifest.mpd
+#EXTINF:-1 media="true" group-title="Portugal" tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/PCNELID.png",PCNELID S06E254 - 4/12/2026
+#EXTVLCOPT:http-user-agent="Mozilla/5.0 (X11; Linux x86_64; rv:162.0) Gecko/20100101 Firefox/162.0"
+#EXTVLCOPT:http-referrer=https://opto.sic.pt/
+#KODIPROP:inputstream.adaptive.drm_legacy=org.w3.clearkey|01614c5ceb9a413196674df8f9564375:8f331f89bbaaf31beb518429552b4e4d
+https://cfvod.kaltura.com/edash/p/4526593/sp/452659300/serveFlavor/entryId/1_s1wpplv5/v/1/ev/7/flavorId/1_,yraix9a1,ehthfjcu,087eeva2,vtjzggej,mf99rdz3,9a79ftxt,/forceproxy/true/name/a.mp4.urlset/manifest.mpd
+#EXTINF:-1 media="true" group-title="Portugal" tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/IEGCQT.png",IEGCQT S14E15 13-12-2026
+#EXTVLCOPT:http-user-agent="Mozilla/5.0 (X11; Linux x86_64; rv:162.0) Gecko/20100101 Firefox/162.0"
+#EXTVLCOPT:http-referrer=https://opto.sic.pt/
+#KODIPROP:inputstream.adaptive.drm_legacy=org.w3.clearkey|566c9b55636ac5faf8f2f43f0734e34f:5bde87e7a9648fa8a64e8241c3114476
+https://cfvod.kaltura.com/edash/p/4526593/sp/452659300/serveFlavor/entryId/1_a9yjml10/v/11/ev/14/flavorId/1_,f3l623bd,yyrd4llp,qv211lrm,z0qiqsyi,wh2el2yj,hmkchzve,/forceproxy/true/name/a.mp4.urlset/manifest.mpd
+#EXTINF:-1 media="true" group-title="Portugal" tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/IEGCQT.png",IEGCQT S14E14 6-12-2026
+#EXTVLCOPT:http-user-agent="Mozilla/5.0 (X11; Linux x86_64; rv:162.0) Gecko/20100101 Firefox/162.0"
+#EXTVLCOPT:http-referrer=https://opto.sic.pt/
+#KODIPROP:inputstream.adaptive.drm_legacy=org.w3.clearkey|76e602b6dc32122d48c362ac0b1d4bdc:4bc1ea148886b8a13c1535c4e1d7b4d5
+https://cfvod.kaltura.com/edash/p/4526593/sp/452659300/serveFlavor/entryId/1_dkbeqi8e/v/1/ev/7/flavorId/1_,dojk3ff7,1t97h6sd,3nhcqas7,mxvxpoc4,b5fp1qyh,cvte0nwu,/forceproxy/true/name/a.mp4.urlset/manifest.mpd
+#EXTINF:-1 media="true" group-title="Portugal" tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/IEGCQT.png",IEGCQT S14E13 29-11-2026
+#EXTVLCOPT:http-user-agent="Mozilla/5.0 (X11; Linux x86_64; rv:162.0) Gecko/20100101 Firefox/162.0"
+#EXTVLCOPT:http-referrer=https://opto.sic.pt/
+#KODIPROP:inputstream.adaptive.drm_legacy=org.w3.clearkey|c3215a2098aa326562c6bbc1cb5c2c30:66c93ba34457eef30b9e095d524201cb
+https://cfvod.kaltura.com/edash/p/4526593/sp/452659300/serveFlavor/entryId/1_w3zic9pb/v/1/ev/7/flavorId/1_,05s596r2,u346rr92,msb3sgaj,t1ib1wnk,1k25pnvz,c6zzkucv,/forceproxy/true/name/a.mp4.urlset/manifest.mpd
+#EXTINF:-1 media="true" group-title="Portugal" tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/IEGCQT.png",IEGCQT S14E12 22-11-2026
+#EXTVLCOPT:http-user-agent="Mozilla/5.0 (X11; Linux x86_64; rv:162.0) Gecko/20100101 Firefox/162.0"
+#EXTVLCOPT:http-referrer=https://opto.sic.pt/
+#KODIPROP:inputstream.adaptive.drm_legacy=org.w3.clearkey|9cb4ff0c6b151be45ea5810c785e0182:e5e19518519e3f297007773311165b21
+https://cfvod.kaltura.com/edash/p/4526593/sp/452659300/serveFlavor/entryId/1_hbjg0j1v/v/11/ev/14/flavorId/1_,1lhat51h,doew1c86,t5w2pj4s,4n9vcbb0,28l66wdn,4w1ugydh,/forceproxy/true/name/a.mp4.urlset/manifest.mpd
+#EXTINF:-1 media="true" group-title="Portugal" tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/IEGCQT.png",IEGCQT S14E11 15-11-2026
+#EXTVLCOPT:http-user-agent="Mozilla/5.0 (X11; Linux x86_64; rv:162.0) Gecko/20100101 Firefox/162.0"
+#EXTVLCOPT:http-referrer=https://opto.sic.pt/
+#KODIPROP:inputstream.adaptive.drm_legacy=org.w3.clearkey|ce6ac392e8a2070ec53e215b2c5ca725:ce436b7d9a3e3191fb419d350027701f
+https://cfvod.kaltura.com/edash/p/4526593/sp/452659300/serveFlavor/entryId/1_16y0rijs/v/1/ev/7/flavorId/1_,cwkmjk3h,04ixb7e4,4jr7yqqm,kly63b88,ynh7mxr0,kk3i9oe6,/forceproxy/true/name/a.mp4.urlset/manifest.mpd
+#EXTINF:-1 media="true" group-title="Portugal" tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/IEGCQT.png",IEGCQT S14E10 8-11-2026
+#EXTVLCOPT:http-user-agent="Mozilla/5.0 (X11; Linux x86_64; rv:162.0) Gecko/20100101 Firefox/162.0"
+#EXTVLCOPT:http-referrer=https://opto.sic.pt/
+#KODIPROP:inputstream.adaptive.drm_legacy=org.w3.clearkey|1739c4418d5b3efc139ea2de6110dd4e:05b838ffb859155421a264108c96ed0f
+https://cfvod.kaltura.com/edash/p/4526593/sp/452659300/serveFlavor/entryId/1_sw4doore/v/1/ev/7/flavorId/1_,k1bbyz8d,7qxwk6s4,xeuybsyz,400vuxzi,fh9degsm,8nvb9pkm,/forceproxy/true/name/a.mp4.urlset/manifest.mpd
+#EXTINF:-1 media="true" group-title="Portugal" tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/IEGCQT.png",IEGCQT S14E09 1-11-2026
+#EXTVLCOPT:http-user-agent="Mozilla/5.0 (X11; Linux x86_64; rv:162.0) Gecko/20100101 Firefox/162.0"
+#EXTVLCOPT:http-referrer=https://opto.sic.pt/
+#KODIPROP:inputstream.adaptive.drm_legacy=org.w3.clearkey|b32830b5f9df008ae14613376aef7a15:87b86bff8e1121d932f595442b0a593f
+https://cfvod.kaltura.com/edash/p/4526593/sp/452659300/serveFlavor/entryId/1_zte8785m/v/11/ev/13/flavorId/1_,ejvsdm90,fkrab3tg,ftsvfhy2,can1ku5j,r599cn1e,n26n4emx,/forceproxy/true/name/a.mp4.urlset/manifest.mpd
+#EXTINF:-1 media="true" group-title="Portugal" tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/IEGCQT.png",IEGCQT S14E08 25-10-2026
+#EXTVLCOPT:http-user-agent="Mozilla/5.0 (X11; Linux x86_64; rv:162.0) Gecko/20100101 Firefox/162.0"
+#EXTVLCOPT:http-referrer=https://opto.sic.pt/
+#KODIPROP:inputstream.adaptive.drm_legacy=org.w3.clearkey|233609d639b0d0741cac46dc310c809d:c9b840d7f06eb3a563ae91784091415b
+https://cfvod.kaltura.com/edash/p/4526593/sp/452659300/serveFlavor/entryId/1_9rdr6uvs/v/11/ev/13/flavorId/1_,otqrm80h,dvvpq2ni,8a1p2hqb,ipd6cc84,g9jgti7k,wgo1jbe2,/forceproxy/true/name/a.mp4.urlset/manifest.mpd
+#EXTINF:-1 media="true" group-title="Portugal" tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/IEGCQT.png",IEGCQT S14E07 18-10-2026
+#EXTVLCOPT:http-user-agent="Mozilla/5.0 (X11; Linux x86_64; rv:162.0) Gecko/20100101 Firefox/162.0"
+#EXTVLCOPT:http-referrer=https://opto.sic.pt/
+#KODIPROP:inputstream.adaptive.drm_legacy=org.w3.clearkey|9bdf62127a7cd623b12332e396c66007:7d58a436a047b52e3a4a4de14cbf8017
+https://cfvod.kaltura.com/edash/p/4526593/sp/452659300/serveFlavor/entryId/1_3ahnevp2/v/1/ev/7/flavorId/1_,jeqne3kn,27gsdz8t,gogacpr9,qi12d381,oa6p9666,8u5cabpy,/forceproxy/true/name/a.mp4.urlset/manifest.mpd
+#EXTINF:-1 media="true" group-title="Portugal" tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/IEGCQT.png",IEGCQT S14E06 11-10-2026
+#EXTVLCOPT:http-user-agent="Mozilla/5.0 (X11; Linux x86_64; rv:162.0) Gecko/20100101 Firefox/162.0"
+#EXTVLCOPT:http-referrer=https://opto.sic.pt/
+#KODIPROP:inputstream.adaptive.drm_legacy=org.w3.clearkey|0fdb10c5cd9ec5067aa3d8355f370ccd:8e7fdf2509bfcdab731ef5cafb8c34af
+https://cfvod.kaltura.com/edash/p/4526593/sp/452659300/serveFlavor/entryId/1_wwc3czyu/v/1/ev/7/flavorId/1_,95z19v3o,ubzfiqwm,2wcxuwaj,3arguqom,ywrqon3q,h3j282y1,/forceproxy/true/name/a.mp4.urlset/manifest.mpd
+#EXTINF:-1 media="true" group-title="Portugal" tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/IEGCQT.png",IEGCQT S14E05 4-10-2026
+#EXTVLCOPT:http-user-agent="Mozilla/5.0 (X11; Linux x86_64; rv:162.0) Gecko/20100101 Firefox/162.0"
+#EXTVLCOPT:http-referrer=https://opto.sic.pt/
+#KODIPROP:inputstream.adaptive.drm_legacy=org.w3.clearkey|41ca3bd57352f406e56b103ad57b3f4d:b6f2fd987718cebc598c5561fe5bfd60
+https://cfvod.kaltura.com/edash/p/4526593/sp/452659300/serveFlavor/entryId/1_skdmb7v5/v/1/ev/7/flavorId/1_,eyf8fp1p,t8dyrh76,hu7hgw6b,tb26xw8j,wwc2662l,a505ggl9,/forceproxy/true/name/a.mp4.urlset/manifest.mpd
+#EXTINF:-1 media="true" group-title="Portugal" tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/IEGCQT.png",IEGCQT S14E04 27-9-2026
+#EXTVLCOPT:http-user-agent="Mozilla/5.0 (X11; Linux x86_64; rv:162.0) Gecko/20100101 Firefox/162.0"
+#EXTVLCOPT:http-referrer=https://opto.sic.pt/
+#KODIPROP:inputstream.adaptive.drm_legacy=org.w3.clearkey|6e65168aae251e8b7a3747e6c5be1053:333350156f37e87c14e893d79f7b646b
+https://cfvod.kaltura.com/edash/p/4526593/sp/452659300/serveFlavor/entryId/1_mj2twzgw/v/1/ev/7/flavorId/1_,1zwu4a3u,expl6iv1,s7g40gny,wm67he50,qq9aqfoe,1vnj84ik,/forceproxy/true/name/a.mp4.urlset/manifest.mpd
+#EXTINF:-1 media="true" group-title="Portugal" tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/IEGCQT.png",IEGCQT S14E03 20-9-2026
+#EXTVLCOPT:http-user-agent="Mozilla/5.0 (X11; Linux x86_64; rv:162.0) Gecko/20100101 Firefox/162.0"
+#EXTVLCOPT:http-referrer=https://opto.sic.pt/
+#KODIPROP:inputstream.adaptive.drm_legacy=org.w3.clearkey|af73fd52f473f2a49cef69f199a52887:88a4ebb2535f5196ccaafd41039510af
+https://cfvod.kaltura.com/edash/p/4526593/sp/452659300/serveFlavor/entryId/1_bvxiy5z0/v/1/ev/7/flavorId/1_,agllqlcv,drhydkg2,uej1m7m0,t3kt98fy,zeored3b,2147dirn,/forceproxy/true/name/a.mp4.urlset/manifest.mpd
+#EXTINF:-1 media="true" group-title="Portugal" tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/IEGCQT.png",IEGCQT S14E02 13-9-2026
+#EXTVLCOPT:http-user-agent="Mozilla/5.0 (X11; Linux x86_64; rv:162.0) Gecko/20100101 Firefox/162.0"
+#EXTVLCOPT:http-referrer=https://opto.sic.pt/
+#KODIPROP:inputstream.adaptive.drm_legacy=org.w3.clearkey|1fc45832c540cf137348588ebf3526d2:2f0b92df9b9318863f8472f832633a6b
+https://cfvod.kaltura.com/edash/p/4526593/sp/452659300/serveFlavor/entryId/1_11a8p0e6/v/1/ev/7/flavorId/1_,9vo2rrb4,g8dozbek,ce2kp3bo,yw9whgl3,0a51rg2a,ywckz8o3,/forceproxy/true/name/a.mp4.urlset/manifest.mpd
+#EXTINF:-1 media="true" group-title="Portugal" tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/IEGCQT.png",IEGCQT S14E01 6-9-2026
+#EXTVLCOPT:http-user-agent="Mozilla/5.0 (X11; Linux x86_64; rv:162.0) Gecko/20100101 Firefox/162.0"
+#EXTVLCOPT:http-referrer=https://opto.sic.pt/
+#KODIPROP:inputstream.adaptive.drm_legacy=org.w3.clearkey|08cf6f02695017fdc1a548d56ed8e6c7:1801f480e9c739802f00676730fccbe2
+https://cfvod.kaltura.com/edash/p/4526593/sp/452659300/serveFlavor/entryId/1_ifn1b1px/v/1/ev/7/flavorId/1_,xl7dj427,40mw1sn8,lijskwif,f3hz2s38,xxniphph,32uc3sx1,/forceproxy/true/name/a.mp4.urlset/manifest.mpd
+#EXTINF:-1 media="true" group-title="Portugal" tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/IEGCQT.png",IEGCQT S13E19 31-5-2026
+#EXTVLCOPT:http-user-agent="Mozilla/5.0 (X11; Linux x86_64; rv:162.0) Gecko/20100101 Firefox/162.0"
+#EXTVLCOPT:http-referrer=https://opto.sic.pt/
+#KODIPROP:inputstream.adaptive.drm_legacy=org.w3.clearkey|45dc9fcf4327f30ee9bce3571860df61:09ebc1b668bf9d7d50a4af14f2fa0300
+https://cfvod.kaltura.com/edash/p/4526593/sp/452659300/serveFlavor/entryId/1_zg3ni5ov/v/11/ev/14/flavorId/1_,7i8rds9b,rzjqsjvc,bbj2uovw,k81qelbh,n3zaq5ue,il5pcpbs,/forceproxy/true/name/a.mp4.urlset/manifest.mpd
+#EXTINF:-1 media="true" group-title="Portugal" tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/IEGCQT.png",IEGCQT S13E18 24-5-2026
+#EXTVLCOPT:http-user-agent="Mozilla/5.0 (X11; Linux x86_64; rv:162.0) Gecko/20100101 Firefox/162.0"
+#EXTVLCOPT:http-referrer=https://opto.sic.pt/
+#KODIPROP:inputstream.adaptive.drm_legacy=org.w3.clearkey|d8d4de2019c2b1398f43bf51e0561795:89334f826f49fb254b0e77512889f823
+https://cfvod.kaltura.com/edash/p/4526593/sp/452659300/serveFlavor/entryId/1_tljoa803/v/11/ev/11/flavorId/1_,ysrdalim,a7hx76bx,xq9cxdea,rilwdqxx,7g9smwgb,/forceproxy/true/name/a.mp4.urlset/manifest.mpd
+#EXTINF:-1 media="true" group-title="Portugal" tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/IEGCQT.png",IEGCQT S13E17 17-5-2026
+#EXTVLCOPT:http-user-agent="Mozilla/5.0 (X11; Linux x86_64; rv:162.0) Gecko/20100101 Firefox/162.0"
+#EXTVLCOPT:http-referrer=https://opto.sic.pt/
+#KODIPROP:inputstream.adaptive.drm_legacy=org.w3.clearkey|19b4a21305568acba4f5907166f474ca:b7bf900b9d55232fbc83e92fd3e067ad
+https://cfvod.kaltura.com/edash/p/4526593/sp/452659300/serveFlavor/entryId/1_cbeugy13/v/1/ev/7/flavorId/1_,9cbuoho4,s2wj8169,29lbqnox,f5wbsi7n,za6czhcw,6l0gzgqh,/forceproxy/true/name/a.mp4.urlset/manifest.mpd
+#EXTINF:-1 media="true" group-title="Portugal" tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/IEGCQT.png",IEGCQT S13E16 10-5-2026
+#EXTVLCOPT:http-user-agent="Mozilla/5.0 (X11; Linux x86_64; rv:162.0) Gecko/20100101 Firefox/162.0"
+#EXTVLCOPT:http-referrer=https://opto.sic.pt/
+#KODIPROP:inputstream.adaptive.drm_legacy=org.w3.clearkey|b87fb46d26510b2fc863b6a8d135fc18:ee31c1d6e4ef7783d5b2c0d35665c7b9
+https://cfvod.kaltura.com/edash/p/4526593/sp/452659300/serveFlavor/entryId/1_xz5gtxg0/v/11/ev/14/flavorId/1_,icpcdz4a,c51y4a5q,ywcwvw5b,u0lj8vn4,n8yn06rt,044gvjdo,/forceproxy/true/name/a.mp4.urlset/manifest.mpd
+#EXTINF:-1 media="true" group-title="Portugal" tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/IEGCQT.png",IEGCQT S13E15 3-5-2026
+#EXTVLCOPT:http-user-agent="Mozilla/5.0 (X11; Linux x86_64; rv:162.0) Gecko/20100101 Firefox/162.0"
+#EXTVLCOPT:http-referrer=https://opto.sic.pt/
+#KODIPROP:inputstream.adaptive.drm_legacy=org.w3.clearkey|8d8ba0d225aa77e1cea52ab6cd3a56bc:6a118f85383143f63dd3f38ad8d4c14a
+https://cfvod.kaltura.com/edash/p/4526593/sp/452659300/serveFlavor/entryId/1_wznhe8p9/v/11/ev/13/flavorId/1_,vmcka1bl,zamw6hzk,nbf15mck,s0q7rs7z,38pv0o56,eglg97ow,/forceproxy/true/name/a.mp4.urlset/manifest.mpd
+#EXTINF:-1 media="true" group-title="Portugal" tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/IEGCQT.png",IEGCQT S13E14 26-4-2026
+#EXTVLCOPT:http-user-agent="Mozilla/5.0 (X11; Linux x86_64; rv:162.0) Gecko/20100101 Firefox/162.0"
+#EXTVLCOPT:http-referrer=https://opto.sic.pt/
+#KODIPROP:inputstream.adaptive.drm_legacy=org.w3.clearkey|690e23ab0a339de4d0a3e3c154e3321f:4b0c309a2abf40142239baf17238e604
+https://cfvod.kaltura.com/edash/p/4526593/sp/452659300/serveFlavor/entryId/1_q3nuggiz/v/1/ev/7/flavorId/1_,i674ezdl,lw6zqalx,hn7c38jp,uz0sbv0f,27ip7w5k,4r5s2rdd,/forceproxy/true/name/a.mp4.urlset/manifest.mpd
+#EXTINF:-1 media="true" group-title="Portugal" tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/IEGCQT.png",IEGCQT S13E13 19-4-2026
+#EXTVLCOPT:http-user-agent="Mozilla/5.0 (X11; Linux x86_64; rv:162.0) Gecko/20100101 Firefox/162.0"
+#EXTVLCOPT:http-referrer=https://opto.sic.pt/
+#KODIPROP:inputstream.adaptive.drm_legacy=org.w3.clearkey|0fff853dfa2614822ecac7dac33cf57e:b3f3cc0e1839df6a37c73d02e0cddb24
+https://cfvod.kaltura.com/edash/p/4526593/sp/452659300/serveFlavor/entryId/1_tb2pmrcn/v/11/ev/14/flavorId/1_,kbhm91vr,kwg995jp,7m4j06rz,ll197k8o,2odpdqwe,uiclrflf,/forceproxy/true/name/a.mp4.urlset/manifest.mpd
+#EXTINF:-1 media="true" group-title="Portugal" tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/IEGCQT.png",IEGCQT S13E12 12-4-2026
+#EXTVLCOPT:http-user-agent="Mozilla/5.0 (X11; Linux x86_64; rv:162.0) Gecko/20100101 Firefox/162.0"
+#EXTVLCOPT:http-referrer=https://opto.sic.pt/
+#KODIPROP:inputstream.adaptive.drm_legacy=org.w3.clearkey|b735d3d9cbb892a03697d9aedb4d1fb4:290173f932d96a8d78609de1d71867dc
+https://cfvod.kaltura.com/edash/p/4526593/sp/452659300/serveFlavor/entryId/1_qvzrncv9/v/1/ev/7/flavorId/1_,sn0csjk2,qnszdz0k,nmylolad,cw9lcn2k,m64095f5,1yih6hbd,/forceproxy/true/name/a.mp4.urlset/manifest.mpd
+#EXTINF:-1 media="true" group-title="Portugal" tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/IEGCQT.png",IEGCQT S13E11 29-3-2026
+#EXTVLCOPT:http-user-agent="Mozilla/5.0 (X11; Linux x86_64; rv:162.0) Gecko/20100101 Firefox/162.0"
+#EXTVLCOPT:http-referrer=https://opto.sic.pt/
+#KODIPROP:inputstream.adaptive.drm_legacy=org.w3.clearkey|7fb66c6ce6bc7910bdff5b0ace612c94:7a5064dbce7edac55b48a16164178ac0
+https://cfvod.kaltura.com/edash/p/4526593/sp/452659300/serveFlavor/entryId/1_p5ul8ngb/v/11/ev/14/flavorId/1_,omfh1qdl,tjunpfud,pdv9q250,239d30ic,uwnfp6pm,3cs657d5,/forceproxy/true/name/a.mp4.urlset/manifest.mpd
+#EXTINF:-1 media="true" group-title="Portugal" tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/IEGCQT.png",IEGCQT S13E10 22-3-2026
+#EXTVLCOPT:http-user-agent="Mozilla/5.0 (X11; Linux x86_64; rv:162.0) Gecko/20100101 Firefox/162.0"
+#EXTVLCOPT:http-referrer=https://opto.sic.pt/
+#KODIPROP:inputstream.adaptive.drm_legacy=org.w3.clearkey|43352e40edd9019a6d7cc2f89d4c2350:9b7bc768e5583a024b01961b801b7e5e
+https://cfvod.kaltura.com/edash/p/4526593/sp/452659300/serveFlavor/entryId/1_bed4qvw9/v/11/ev/14/flavorId/1_,o5wgu7sy,nge0amja,1iwlg1oe,etb4y1wc,gf86jddz,0y65su8n,/forceproxy/true/name/a.mp4.urlset/manifest.mpd
+#EXTINF:-1 media="true" group-title="Portugal" tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/IEGCQT.png",IEGCQT S13E09 15-3-2026
+#EXTVLCOPT:http-user-agent="Mozilla/5.0 (X11; Linux x86_64; rv:162.0) Gecko/20100101 Firefox/162.0"
+#EXTVLCOPT:http-referrer=https://opto.sic.pt/
+#KODIPROP:inputstream.adaptive.drm_legacy=org.w3.clearkey|1c46303db8c04044ec5fbcbb38530695:89f1e3e74c4db263b042fd22eecbcae9
+https://cfvod.kaltura.com/edash/p/4526593/sp/452659300/serveFlavor/entryId/1_kze2icxe/v/11/ev/14/flavorId/1_,8rqth76h,yt7db9q4,v2pvh2gr,lhtxfgi1,0rbbe3q9,75eziz26,/forceproxy/true/name/a.mp4.urlset/manifest.mpd
+#EXTINF:-1 media="true" group-title="Portugal" tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/IEGCQT.png",IEGCQT S13E08 8-3-2026
+#EXTVLCOPT:http-user-agent="Mozilla/5.0 (X11; Linux x86_64; rv:162.0) Gecko/20100101 Firefox/162.0"
+#EXTVLCOPT:http-referrer=https://opto.sic.pt/
+#KODIPROP:inputstream.adaptive.drm_legacy=org.w3.clearkey|8538fc9169d1120f9d643f30b09499bd:c61929176383a41b4927996917540c3c
+https://cfvod.kaltura.com/edash/p/4526593/sp/452659300/serveFlavor/entryId/1_7cayc0ol/v/11/ev/14/flavorId/1_,isvvgcrq,oj6iye0u,3t6t6896,d276w3dn,75zznyto,c684davo,/forceproxy/true/name/a.mp4.urlset/manifest.mpd
+#EXTINF:-1 media="true" group-title="Portugal" tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/IEGCQT.png",IEGCQT S13E07 1-3-2026
+#EXTVLCOPT:http-user-agent="Mozilla/5.0 (X11; Linux x86_64; rv:162.0) Gecko/20100101 Firefox/162.0"
+#EXTVLCOPT:http-referrer=https://opto.sic.pt/
+#KODIPROP:inputstream.adaptive.drm_legacy=org.w3.clearkey|e2e093921b1544d6d95bd42a0af23e3a:d744afa5a9326fee0da3bb1b09af7b09
+https://cfvod.kaltura.com/edash/p/4526593/sp/452659300/serveFlavor/entryId/1_c90nt6co/v/11/ev/13/flavorId/1_,eiizcwt7,f85663tf,td01rwfr,qgw8yit2,m6a74151,ss5ofutp,/forceproxy/true/name/a.mp4.urlset/manifest.mpd
+#EXTINF:-1 media="true" group-title="Portugal" tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/IEGCQT.png",IEGCQT S13E06 22-2-2026
+#EXTVLCOPT:http-user-agent="Mozilla/5.0 (X11; Linux x86_64; rv:162.0) Gecko/20100101 Firefox/162.0"
+#EXTVLCOPT:http-referrer=https://opto.sic.pt/
+#KODIPROP:inputstream.adaptive.drm_legacy=org.w3.clearkey|aed150fd3146418e16ab342daae5011e:40f848ee880b1f82ceb346baa1bb318b
+https://cfvod.kaltura.com/edash/p/4526593/sp/452659300/serveFlavor/entryId/1_udv6bsb2/v/11/ev/14/flavorId/1_,0gktpz1w,yyhqpfln,jd60vc5d,122r24uw,ssdpgnzw,1pnrmg6p,/forceproxy/true/name/a.mp4.urlset/manifest.mpd
+#EXTINF:-1 media="true" group-title="Portugal" tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/IEGCQT.png",IEGCQT S13E05 15-2-2026
+#EXTVLCOPT:http-user-agent="Mozilla/5.0 (X11; Linux x86_64; rv:162.0) Gecko/20100101 Firefox/162.0"
+#EXTVLCOPT:http-referrer=https://opto.sic.pt/
+#KODIPROP:inputstream.adaptive.drm_legacy=org.w3.clearkey|eec11313eddcc954a571d86a302f55eb:38ab68a684db37cea20d55a0e6211e6f
+https://cfvod.kaltura.com/edash/p/4526593/sp/452659300/serveFlavor/entryId/1_s1yr2k2o/v/1/ev/7/flavorId/1_,maf9jz2s,frhf96yd,8d03tpcx,9g93haw0,e7ymmm6p,04vice9p,/forceproxy/true/name/a.mp4.urlset/manifest.mpd
+#EXTINF:-1 media="true" group-title="Portugal" tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/IEGCQT.png",IEGCQT S13E04 1-2-2026
+#EXTVLCOPT:http-user-agent="Mozilla/5.0 (X11; Linux x86_64; rv:162.0) Gecko/20100101 Firefox/162.0"
+#EXTVLCOPT:http-referrer=https://opto.sic.pt/
+#KODIPROP:inputstream.adaptive.drm_legacy=org.w3.clearkey|2f854621745fece448721386724f91f8:e0710f56fa1553a132de4503725ca890
+https://cfvod.kaltura.com/edash/p/4526593/sp/452659300/serveFlavor/entryId/1_171ofhmy/v/11/ev/13/flavorId/1_,nemvgqeu,dkdo6vbk,st03d3ez,uga8tsyv,j884kbq1,jute3b8m,/forceproxy/true/name/a.mp4.urlset/manifest.mpd
+#EXTINF:-1 media="true" group-title="Portugal" tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/IEGCQT.png",IEGCQT S13E03 25-1-2026
+#EXTVLCOPT:http-user-agent="Mozilla/5.0 (X11; Linux x86_64; rv:162.0) Gecko/20100101 Firefox/162.0"
+#EXTVLCOPT:http-referrer=https://opto.sic.pt/
+#KODIPROP:inputstream.adaptive.drm_legacy=org.w3.clearkey|82822207652b7e1c4314f9980741faab:04ab06fc952256f25538bc42a794fcda
+https://cfvod.kaltura.com/edash/p/4526593/sp/452659300/serveFlavor/entryId/1_3okkvzwr/v/11/ev/14/flavorId/1_,a7z7as7m,zmsneh6t,ab7wbrer,hzkfum26,9he4c5hn,ba50d8rp,/forceproxy/true/name/a.mp4.urlset/manifest.mpd
+#EXTINF:-1 media="true" group-title="Portugal" tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/IEGCQT.png",IEGCQT S13E02 11-1-2026
+#EXTVLCOPT:http-user-agent="Mozilla/5.0 (X11; Linux x86_64; rv:162.0) Gecko/20100101 Firefox/162.0"
+#EXTVLCOPT:http-referrer=https://opto.sic.pt/
+#KODIPROP:inputstream.adaptive.drm_legacy=org.w3.clearkey|1413020081eea7b12978557c0c600042:ea1e9f1defe45e225b423f27924be246
+https://cfvod.kaltura.com/edash/p/4526593/sp/452659300/serveFlavor/entryId/1_f6bff0lj/v/31/ev/26/flavorId/1_,v7buam0k,ow8owuaf,ff47yqvr,3hyv8j65,xk3r413u,12nra5ff,/forceproxy/true/name/a.mp4.urlset/manifest.mpd
+#EXTINF:-1 media="true" group-title="Portugal" tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/IEGCQT.png",IEGCQT S13E01 4-1-2026
+#EXTVLCOPT:http-user-agent="Mozilla/5.0 (X11; Linux x86_64; rv:162.0) Gecko/20100101 Firefox/162.0"
+#EXTVLCOPT:http-referrer=https://opto.sic.pt/
+#KODIPROP:inputstream.adaptive.drm_legacy=org.w3.clearkey|ba8228f7911253f30c6800230866a35b:17aadac94b81aede9b18b8eda97939f6
+https://cfvod.kaltura.com/edash/p/4526593/sp/452659300/serveFlavor/entryId/1_w5b38of7/v/11/ev/13/flavorId/1_,ph3kwv28,35pu5ga7,477sgf86,nsxmee00,e4ht0cf8,5yyjybdi,/forceproxy/true/name/a.mp4.urlset/manifest.mpd
+#EXTINF:-1 media="true" group-title="Portugal" tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/IEGCQT.png",IEGCQT S12E13 14-12-2025
+#EXTVLCOPT:http-user-agent="Mozilla/5.0 (X11; Linux x86_64; rv:162.0) Gecko/20100101 Firefox/162.0"
+#EXTVLCOPT:http-referrer=https://opto.sic.pt/
+#KODIPROP:inputstream.adaptive.drm_legacy=org.w3.clearkey|8771f4d53766e19d495b41d3ac926ffc:9e5bc2ab7646fc7c232a4c718a7ba28f
+https://cfvod.kaltura.com/edash/p/4526593/sp/452659300/serveFlavor/entryId/1_m0wbbuop/v/1/ev/7/flavorId/1_,9cxle0ug,y36rr50y,ww6pqp85,8thvsl1a,gk1mlgvq,t8x58sy2,/forceproxy/true/name/a.mp4.urlset/manifest.mpd
+#EXTINF:-1 media="true" group-title="Portugal" tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/IEGCQT.png",IEGCQT S12E12 07-12-2025
+#EXTVLCOPT:http-user-agent="Mozilla/5.0 (X11; Linux x86_64; rv:162.0) Gecko/20100101 Firefox/162.0"
+#EXTVLCOPT:http-referrer=https://opto.sic.pt/
+#KODIPROP:inputstream.adaptive.drm_legacy=org.w3.clearkey|9b7a861a00295b332a443e056bc56b63:7f1f3236bcfe95855ad2694a5ebec351
+https://cfvod.kaltura.com/edash/p/4526593/sp/452659300/serveFlavor/entryId/1_id2m2fkc/v/1/ev/7/flavorId/1_,sa1z8rsl,gg7gjrdr,h2kfx2t0,fngq1kg0,9eaknuiq,py4hfxai,/forceproxy/true/name/a.mp4.urlset/manifest.mpd
+#EXTINF:-1 media="true" group-title="Portugal" tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/IEGCQT.png",IEGCQT S12E11 30-11-2025
+#EXTVLCOPT:http-user-agent="Mozilla/5.0 (X11; Linux x86_64; rv:162.0) Gecko/20100101 Firefox/162.0"
+#EXTVLCOPT:http-referrer=https://opto.sic.pt/
+#KODIPROP:inputstream.adaptive.drm_legacy=org.w3.clearkey|f62456857990114c97abcbabe99fde72:17716571fa201c2fa51ac9627b7231a1
+https://cfvod.kaltura.com/edash/p/4526593/sp/452659300/serveFlavor/entryId/1_u2o68n1f/v/1/ev/7/flavorId/1_,6zg7roui,f4goi1wu,3xyv4rx8,bsnisdbp,jvb9y4a9,a5bd8vz7,/forceproxy/true/name/a.mp4.urlset/manifest.mpd
+#EXTINF:-1 media="true" group-title="Portugal" tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/IEGCQT.png",IEGCQT S12E10 23-11-2025
+#EXTVLCOPT:http-user-agent="Mozilla/5.0 (X11; Linux x86_64; rv:162.0) Gecko/20100101 Firefox/162.0"
+#EXTVLCOPT:http-referrer=https://opto.sic.pt/
+#KODIPROP:inputstream.adaptive.drm_legacy=org.w3.clearkey|acad65607cb28a5a0014c898266716bf:61a54887189855181ddd75894cb7bfd2
+https://cfvod.kaltura.com/edash/p/4526593/sp/452659300/serveFlavor/entryId/1_22u3mfd7/v/1/ev/7/flavorId/1_,ru2uv7xs,4em5d4hc,ipa25dji,witmv73s,d3peereb,4b6ybj7m,/forceproxy/true/name/a.mp4.urlset/manifest.mpd
+#EXTINF:-1 media="true" group-title="Portugal" tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/IEGCQT.png",IEGCQT S12E09 16-11-2025
+#EXTVLCOPT:http-user-agent="Mozilla/5.0 (X11; Linux x86_64; rv:162.0) Gecko/20100101 Firefox/162.0"
+#EXTVLCOPT:http-referrer=https://opto.sic.pt/
+#KODIPROP:inputstream.adaptive.drm_legacy=org.w3.clearkey|a0d5fbfbb928d5826952759ba1720864:fbf4f67d7fcca7f48daafdf1202b00ce
+https://cfvod.kaltura.com/edash/p/4526593/sp/452659300/serveFlavor/entryId/1_my88lrse/v/11/ev/14/flavorId/1_,mvy1fgdu,xv0udc5l,fxq6fb4w,2jxrg4be,88hfqz0g,d3enz20g,/forceproxy/true/name/a.mp4.urlset/manifest.mpd
+#EXTINF:-1 media="true" group-title="Portugal" tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/IEGCQT.png",IEGCQT S12E08 09-11-2025
+#EXTVLCOPT:http-user-agent="Mozilla/5.0 (X11; Linux x86_64; rv:162.0) Gecko/20100101 Firefox/162.0"
+#EXTVLCOPT:http-referrer=https://opto.sic.pt/
+#KODIPROP:inputstream.adaptive.drm_legacy=org.w3.clearkey|23b51f4a44667af7866ee591cc6cbea6:8eb32aae897419a5ddbfaba27c341132
+https://cfvod.kaltura.com/edash/p/4526593/sp/452659300/serveFlavor/entryId/1_kgt4vfln/v/11/ev/14/flavorId/1_,dkps5x70,ia8frapk,c4gf10zn,4lr7so3s,gvocmlos,6nclf593,/forceproxy/true/name/a.mp4.urlset/manifest.mpd
+#EXTINF:-1 media="true" group-title="Portugal" tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/IEGCQT.png",IEGCQT S12E07 02-11-2025
+#EXTVLCOPT:http-user-agent="Mozilla/5.0 (X11; Linux x86_64; rv:162.0) Gecko/20100101 Firefox/162.0"
+#EXTVLCOPT:http-referrer=https://opto.sic.pt/
+#KODIPROP:inputstream.adaptive.drm_legacy=org.w3.clearkey|d40638daa9e3a55357ca626766c2c344:ab15600d033088698529a9fddd1abf8a
+https://cfvod.kaltura.com/edash/p/4526593/sp/452659300/serveFlavor/entryId/1_talrji96/v/11/ev/13/flavorId/1_,bszvlvk0,9wyafjj5,r1pr77dy,92wvlhic,1roznwlf,pu5tm9c8,/forceproxy/true/name/a.mp4.urlset/manifest.mpd
+#EXTINF:-1 media="true" group-title="Portugal" tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/IEGCQT.png",IEGCQT S12E06 26-10-2025
+#KODIPROP:inputstream.adaptive.drm_legacy=org.w3.clearkey|e6765890802dec363e6e570e8c54a2df:96dfd34d56f653eaeef4fabdf0ac087e
+https://cfvod.kaltura.com/edash/p/4526593/sp/452659300/serveFlavor/entryId/1_dn0adfwe/v/1/ev/7/flavorId/1_,i75od018,ix40pgm9,3h9v5ich,rnqy0qva,qpzo4ufg,ddde120h,/forceproxy/true/name/a.mp4.urlset/manifest.mpd
+#EXTINF:-1 media="true" group-title="Portugal" tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/IEGCQT.png",IEGCQT S12E05 19-10-2025
+#KODIPROP:inputstream.adaptive.drm_legacy=org.w3.clearkey|941d093e4547b8a7e3eac453ada7b2bd:b0b04dbd2fa237fe48de3c6687bd5465
+https://cfvod.kaltura.com/edash/p/4526593/sp/452659300/serveFlavor/entryId/1_qkspi573/v/1/ev/2/flavorId/1_3hg23no1/forceproxy/true/name/a.mp4/manifest.mpd
+#EXTINF:-1 media="true" group-title="Portugal" tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/IEGCQT.png",IEGCQT S12E04 05-10-2025
+#KODIPROP:inputstream.adaptive.drm_legacy=org.w3.clearkey|132f24400c43a1414f59bf58361b8757:28d27e8898baceb0e057799aa69951ea
+https://cfvod.kaltura.com/edash/p/4526593/sp/452659300/serveFlavor/entryId/1_xp0a1vmx/v/1/ev/7/flavorId/1_,d7ixkg9q,hk32xyb4,kcttso1r,y2kjbefi,s7xnqwup,3x8ii3ir,/forceproxy/true/name/a.mp4.urlset/manifest.mpd
+#EXTINF:-1 media="true" group-title="Portugal" tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/IEGCQT.png",IEGCQT S12E03 21-09-2025
+#KODIPROP:inputstream.adaptive.drm_legacy=org.w3.clearkey|49071609752132e703ddf05205d71b89:64092715a0066e562e5befb4473734de
+https://cfvod.kaltura.com/edash/p/4526593/sp/452659300/serveFlavor/entryId/1_n8v68pj6/v/1/ev/7/flavorId/1_,2cu4er5i,wqiw9q06,8tkpvb4o,elevxzfz,i9zpqi8z,9465pv16,/forceproxy/true/name/a.mp4.urlset/manifest.mpd
+#EXTINF:-1 media="true" group-title="Portugal" tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/IEGCQT.png",IEGCQT S12E02 14-09-2025
+#KODIPROP:inputstream.adaptive.drm_legacy=org.w3.clearkey|88b0d024ce29fa87b162ce0520f5a66c:1bbdc7acf5b18a9ff9479a58d37642f7
+https://cfvod.kaltura.com/edash/p/4526593/sp/452659300/serveFlavor/entryId/1_hjso5unx/v/1/ev/7/flavorId/1_,s34xoolz,49uq6yhe,7g823qez,az2cghib,plzd2b9o,w7lp9eyg,/forceproxy/true/name/a.mp4.urlset/manifest.mpd
+#EXTINF:-1 media="true" group-title="Portugal" tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/IEGCQT.png",IEGCQT S12E01 07-09-2025
+#KODIPROP:inputstream.adaptive.drm_legacy=org.w3.clearkey|af24f1e6fa32ee71998d8299408ca171:77eff917828e3b8128470aacadf3a3c2
+https://cfvod.kaltura.com/edash/p/4526593/sp/452659300/serveFlavor/entryId/1_02je3cd2/v/1/ev/7/flavorId/1_,mycu1tdz,k0hof6o6,4uzlnu6g,x1t3m9qf,a0em2x66,kotspe4j,/forceproxy/true/name/a.mp4.urlset/manifest.mpd
+#EXTINF:-1 media="true" group-title="Portugal" tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/IEGCQT.png",IEGCQT S11E29 25-05-2025
+#KODIPROP:inputstream.adaptive.drm_legacy=org.w3.clearkey|5065852fcfe12731ad2cfa0334950d22:ce352b6bae928318aaeeba3eb573f0a8
+https://cfvod.kaltura.com/edash/p/4526593/sp/452659300/serveFlavor/entryId/1_dari4vmm/v/11/ev/14/flavorId/1_,564sf8jr,q4d1n3z0,tn3ntlll,misq9kfw,28h0b4rd,tvvcvivf,/forceproxy/true/name/a.mp4.urlset/manifest.mpd
+#EXTINF:-1 media="true" group-title="Portugal" tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/IEGCQT.png",IEGCQT S11E28 16-05-2025
+#KODIPROP:inputstream.adaptive.drm_legacy=org.w3.clearkey|a08372b8e8a52762113fe57e1cb2fe3b:c41ffdd6a2224b178b4e2ce67e0007ef
+https://cfvod.kaltura.com/edash/p/4526593/sp/452659300/serveFlavor/entryId/1_3k78cks5/v/11/ev/14/flavorId/1_,qjeecn14,5rorz47p,e3fizcil,pch58j7m,fnsi1qq5,icrp38z3,/forceproxy/true/name/a.mp4.urlset/manifest.mpd
+#EXTINF:-1 media="true" group-title="Portugal" tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/IEGCQT.png",IEGCQT S11E27 15-05-2025
+#KODIPROP:inputstream.adaptive.drm_legacy=org.w3.clearkey|1ddd66355cc62b454ff36632f1e7375b:ab6c86dcec92df769e889c37a3a6b90c
+https://cfvod.kaltura.com/edash/p/4526593/sp/452659300/serveFlavor/entryId/1_z4vwgmve/v/11/ev/14/flavorId/1_,4zp7hsdj,85dm1xtw,ircffabk,v5vlpxuy,igc0vmca,djdxv8ui,/forceproxy/true/name/a.mp4.urlset/manifest.mpd
+#EXTINF:-1 media="true" group-title="Portugal" tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/IEGCQT.png",IEGCQT S11E26 14-05-2025
+#KODIPROP:inputstream.adaptive.drm_legacy=org.w3.clearkey|5a6b547247d993b5fc1025a634d65954:ec004d997005357181d6d178de047040
+https://cfvod.kaltura.com/edash/p/4526593/sp/452659300/serveFlavor/entryId/1_hep5367y/v/11/ev/14/flavorId/1_,dejl7ifo,rkdd0ndc,v0jqt21k,hphznwaa,qw8ammoc,hhvfonbl,/forceproxy/true/name/a.mp4.urlset/manifest.mpd
+#EXTINF:-1 media="true" group-title="Portugal" tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/IEGCQT.png",IEGCQT S11E25 13-05-2025
+#KODIPROP:inputstream.adaptive.drm_legacy=org.w3.clearkey|40cb08d48a21d4414f0cfda69a9ea1f7:568b0b634abf61dbb37d27ab3815cd3b
+https://cfvod.kaltura.com/edash/p/4526593/sp/452659300/serveFlavor/entryId/1_nx0klilm/v/11/ev/14/flavorId/1_,kxwdvc1f,skm9ftg8,of6gbzca,0xgdk3hu,jrikfbz0,te42kz4i,/forceproxy/true/name/a.mp4.urlset/manifest.mpd
+#EXTINF:-1 media="true" group-title="Portugal" tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/IEGCQT.png",IEGCQT S11E24 12-05-2025
+#KODIPROP:inputstream.adaptive.drm_legacy=org.w3.clearkey|92dd20459bebad9a686504d6ca7e53a5:9e32bd988799df1d29364f88e720ebee
+https://cfvod.kaltura.com/edash/p/4526593/sp/452659300/serveFlavor/entryId/1_bd12ukqb/v/11/ev/14/flavorId/1_,cpmtlw58,tclflota,5cp8c9yf,39d1zl1o,8ju4dx0i,u7fd5rdq,/forceproxy/true/name/a.mp4.urlset/manifest.mpd
+#EXTINF:-1 media="true" group-title="Portugal" tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/IEGCQT.png",IEGCQT S11E23 11-05-2025
+#KODIPROP:inputstream.adaptive.drm_legacy=org.w3.clearkey|0a7bac95bb3fec122acaaa1c29226475:718ed32ff5dbde4ba9d4a04a093f4190
+https://cfvod.kaltura.com/edash/p/4526593/sp/452659300/serveFlavor/entryId/1_lihkwfz8/v/1/ev/7/flavorId/1_,9v4pwwip,ith7dwog,bpi96rvc,468agx8u,er8m7u75,k8r67nwo,/forceproxy/true/name/a.mp4.urlset/manifest.mpd
+#EXTINF:-1 media="true" group-title="Portugal" tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/IEGCQT.png",IEGCQT S11E22 09-05-2025
+#KODIPROP:inputstream.adaptive.drm_legacy=org.w3.clearkey|e1a271998071cc3c1ce54ef4a3943273:cd02f696671d70d4891d1710c664763e
+https://cfvod.kaltura.com/edash/p/4526593/sp/452659300/serveFlavor/entryId/1_4m1h4elg/v/1/ev/7/flavorId/1_,0lcbt283,vl9qifw5,8r4g0uuk,9ltuyqo1,27i51c2e,fkp0x24y,/forceproxy/true/name/a.mp4.urlset/manifest.mpd
+#EXTINF:-1 media="true" group-title="Portugal" tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/IEGCQT.png",IEGCQT S11E21 08-05-2025
+#KODIPROP:inputstream.adaptive.drm_legacy=org.w3.clearkey|1a05b700fa43b64f933d39fd06a46092:02ccc9caa984884ac62c81762da007af
+https://cfvod.kaltura.com/edash/p/4526593/sp/452659300/serveFlavor/entryId/1_pkynspra/v/1/ev/7/flavorId/1_,30ek3aqz,s9ips9ii,ugaj6d9e,5zkrzq13,dof1yybn,g7kur4b7,/forceproxy/true/name/a.mp4.urlset/manifest.mpd
+#EXTINF:-1 media="true" group-title="Portugal" tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/IEGCQT.png",IEGCQT S11E20 07-05-2025
+#KODIPROP:inputstream.adaptive.drm_legacy=org.w3.clearkey|943d884c956fc3a6aaa89b37d8a727e2:88f13c78fad86324d807b29dcc200f7c
+https://cfvod.kaltura.com/edash/p/4526593/sp/452659300/serveFlavor/entryId/1_1vn5rrl1/v/11/ev/14/flavorId/1_,m8sa22cp,3ik0ac99,jsojlhzc,z06tgg3s,jtq2rjav,6yxfko1i,/forceproxy/true/name/a.mp4.urlset/manifest.mpd
+#EXTINF:-1 media="true" group-title="Portugal" tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/IEGCQT.png",IEGCQT S11E19 06-05-2025
+#KODIPROP:inputstream.adaptive.drm_legacy=org.w3.clearkey|b0192aa67b49e09c12c667e234e77175:98e2d544c8c99471871819a949cc9d3c
+https://cfvod.kaltura.com/edash/p/4526593/sp/452659300/serveFlavor/entryId/1_xu2676h8/v/11/ev/14/flavorId/1_,nf8bks5i,8lqkxu39,9crhiqa3,9p91mqg4,5jat4iyj,igu3sfvc,/forceproxy/true/name/a.mp4.urlset/manifest.mpd
+#EXTINF:-1 media="true" group-title="Portugal" tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/IEGCQT.png",IEGCQT S11E18 05-05-2025
+#KODIPROP:inputstream.adaptive.drm_legacy=org.w3.clearkey|39623d297616d819a1443ae6bd7c1f8c:0a4567dcda9f0d4a17a0ba5a2c0a45ad
+https://cfvod.kaltura.com/edash/p/4526593/sp/452659300/serveFlavor/entryId/1_827l94w5/v/11/ev/14/flavorId/1_,mjqf10bs,zqp5hy1u,7foleqvu,rmla47j1,sge3ua0j,hmz1t81g,/forceproxy/true/name/a.mp4.urlset/manifest.mpd
+#EXTINF:-1 media="true" group-title="Portugal" tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/IEGCQT.png",IEGCQT S11E17 04-05-2025
+#KODIPROP:inputstream.adaptive.drm_legacy=org.w3.clearkey|18b897a4feeca36616ae888abea3fcd0:cb05b3366b50094862b4604c3fb3bd72
+https://cfvod.kaltura.com/edash/p/4526593/sp/452659300/serveFlavor/entryId/1_c4ygkcxo/v/11/ev/13/flavorId/1_,vmq912nl,1i2lcdl1,zjiwh55b,qkeswq2z,uucscz73,x6tr4i8b,/forceproxy/true/name/a.mp4.urlset/manifest.mpd
+#EXTINF:-1 media="true" group-title="Portugal" tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/IEGCQT.png",IEGCQT S11E16 27-04-2025
+#KODIPROP:inputstream.adaptive.drm_legacy=org.w3.clearkey|51d4aa45e0cf6802522f1428b9f40135:823b4e98964b189ad109c3173e6d574c
+https://cfvod.kaltura.com/edash/p/4526593/sp/452659300/serveFlavor/entryId/1_ceea2ubc/v/1/ev/7/flavorId/1_,ktljd44j,jayhh225,ih6jkgqj,a0n6fhf7,fcleen9e,o09fxz5m,/forceproxy/true/name/a.mp4.urlset/manifest.mpd
+#EXTINF:-1 media="true" group-title="Portugal" tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/IEGCQT.png",IEGCQT S11E15 13-04-2025
+#KODIPROP:inputstream.adaptive.drm_legacy=org.w3.clearkey|f9b1c8cca31b6c6b507a542e4ae6a6fc:8bd382192b7b4bddac580671049c734d
+https://cfvod.kaltura.com/edash/p/4526593/sp/452659300/serveFlavor/entryId/1_cgav0m5k/v/11/ev/14/flavorId/1_,7islhxh6,4bjurmf5,32mjoydd,d4xihvtg,1adz6vl0,untxnfwc,/forceproxy/true/name/a.mp4.urlset/manifest.mpd
+#EXTINF:-1 media="true" group-title="Portugal" tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/IEGCQT.png",IEGCQT S11E14 06-04-2025
+#KODIPROP:inputstream.adaptive.drm_legacy=org.w3.clearkey|470da075e9a9359a2ddd5bdcdf4b906c:561f579550d903c36af126cac82b4306
+https://cfvod.kaltura.com/edash/p/4526593/sp/452659300/serveFlavor/entryId/1_wswoyrg7/v/11/ev/14/flavorId/1_,5ue499v6,ia5ver6v,inmjlxvs,kzm0uwy5,ccer1n7s,sgyihhud,/forceproxy/true/name/a.mp4.urlset/manifest.mpd
+#EXTINF:-1 media="true" group-title="Portugal" tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/IEGCQT.png",IEGCQT S11E13 30-03-2025
+#KODIPROP:inputstream.adaptive.drm_legacy=org.w3.clearkey|cd5506c34e70321cf31042cfd268cb81:3bf03fa25f512411d4ce48d63e8a8a1f
+https://cfvod.kaltura.com/edash/p/4526593/sp/452659300/serveFlavor/entryId/1_vp0l1txp/v/11/ev/14/flavorId/1_,764revv9,johyrm2i,mh7ini7k,59txmoh9,yty7a0tv,n0uvl8el,/forceproxy/true/name/a.mp4.urlset/manifest.mpd
+#EXTINF:-1 media="true" group-title="Portugal" tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/100_ou_Mais.png",100 ou Mais - S01E01
+#EXTVLCOPT:http-user-agent="Mozilla/5.0 (X11; Linux x86_64; rv:162.0) Gecko/20100101 Firefox/162.0"
+#EXTVLCOPT:http-origin=https://www.rtp.pt
+#KODIPROP:inputstream.adaptive.drm_legacy=org.w3.clearkey|b57fd50083e83bfd85bbc31a32cf47e1:3d5f6bcf52c213ac76f5b896ee95be4e
+https://streaming-vod.rtp.pt/drm-dash/nas2.share,/h264/512x384/p12607/p12607_1_20231226161005e001t6542d_lo.mp4,/h264/512x384/p12607/p12607_1_20231226161005e001t6542d.mp4,.urlset/manifest.mpd
+#EXTINF:-1 media="true" group-title="Portugal" tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/100_ou_Mais.png",100 ou Mais - S01E02
+#EXTVLCOPT:http-user-agent="Mozilla/5.0 (X11; Linux x86_64; rv:162.0) Gecko/20100101 Firefox/162.0"
+#EXTVLCOPT:http-origin=https://www.rtp.pt
+#KODIPROP:inputstream.adaptive.drm_legacy=org.w3.clearkey|b57fd50083e83bfd85bbc31a32cf47e1:3d5f6bcf52c213ac76f5b896ee95be4e
+https://streaming-vod.rtp.pt/drm-dash/nas2.share,/h264/512x384/p12607/p12607_1_20231227161006e002t8470d_lo.mp4,/h264/512x384/p12607/p12607_1_20231227161006e002t8470d.mp4,.urlset/manifest.mpd
+#EXTINF:-1 media="true" group-title="Portugal" tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/100_ou_Mais.png",100 ou Mais - S01E03
+#EXTVLCOPT:http-user-agent="Mozilla/5.0 (X11; Linux x86_64; rv:162.0) Gecko/20100101 Firefox/162.0"
+#EXTVLCOPT:http-origin=https://www.rtp.pt
+#KODIPROP:inputstream.adaptive.drm_legacy=org.w3.clearkey|b57fd50083e83bfd85bbc31a32cf47e1:3d5f6bcf52c213ac76f5b896ee95be4e
+https://streaming-vod.rtp.pt/drm-dash/nas2.share,/h264/512x384/p12607/p12607_1_20231228161006e003t8102d_lo.mp4,/h264/512x384/p12607/p12607_1_20231228161006e003t8102d.mp4,.urlset/manifest.mpd
+#EXTINF:-1 media="true" group-title="Portugal" tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/O_Planeta_Vivo.png",O Planeta Vivo - S01E01
+#EXTVLCOPT:http-user-agent="Mozilla/5.0 (X11; Linux x86_64; rv:162.0) Gecko/20100101 Firefox/162.0"
+#EXTVLCOPT:http-origin=https://www.rtp.pt
+https://streaming-vod.rtp.pt/hls/nas2.share,/pt/h264/512x384/p13613/p13613_20240703090016e001t9267.mp4,.urlset/index-v1-a1.m3u8
+#EXTINF:-1 media="true" group-title="Portugal" tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/O_Planeta_Vivo.png",O Planeta Vivo - S01E02
+#EXTVLCOPT:http-user-agent="Mozilla/5.0 (X11; Linux x86_64; rv:162.0) Gecko/20100101 Firefox/162.0"
+#EXTVLCOPT:http-origin=https://www.rtp.pt
+https://streaming-vod.rtp.pt/hls/nas2.share,/pt/h264/512x384/p13613/p13613_1_20240710161003e002t6658d_hi.mp4,/pt/h264/512x384/p13613/p13613_1_20240710161003e002t6658d_lo.mp4,/pt/h264/512x384/p13613/p13613_1_20240710161003e002t6658d.mp4,.urlset/index-f3-v1-a1.m3u8
+#EXTINF:-1 media="true" group-title="Portugal" tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/O_Planeta_Vivo.png",O Planeta Vivo - S01E03
+#EXTVLCOPT:http-user-agent="Mozilla/5.0 (X11; Linux x86_64; rv:162.0) Gecko/20100101 Firefox/162.0"
+#EXTVLCOPT:http-origin=https://www.rtp.pt
+https://streaming-vod.rtp.pt/hls/nas2.share,/pt/h264/512x384/p13613/p13613_1_20240717161005e003t1334d_hi.mp4,/pt/h264/512x384/p13613/p13613_1_20240717161005e003t1334d_lo.mp4,/pt/h264/512x384/p13613/p13613_1_20240717161005e003t1334d.mp4,.urlset/index-f3-v1-a1.m3u8
+#EXTINF:-1 media="true" group-title="Portugal" tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/O_Planeta_Vivo.png",O Planeta Vivo - S01E04
+#EXTVLCOPT:http-user-agent="Mozilla/5.0 (X11; Linux x86_64; rv:162.0) Gecko/20100101 Firefox/162.0"
+#EXTVLCOPT:http-origin=https://www.rtp.pt
+https://streaming-vod.rtp.pt/hls/nas2.share,/pt/h264/512x384/p13613/p13613_1_20240724161004e004t5563d_hi.mp4,/pt/h264/512x384/p13613/p13613_1_20240724161004e004t5563d_lo.mp4,/pt/h264/512x384/p13613/p13613_1_20240724161004e004t5563d.mp4,.urlset/index-f3-v1-a1.m3u8
+#EXTINF:-1 media="true" group-title="Portugal" tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/O_Planeta_Vivo.png",O Planeta Vivo - S01E05
+#EXTVLCOPT:http-user-agent="Mozilla/5.0 (X11; Linux x86_64; rv:162.0) Gecko/20100101 Firefox/162.0"
+#EXTVLCOPT:http-origin=https://www.rtp.pt
+https://streaming-vod.rtp.pt/hls/nas2.share,/pt/h264/512x384/p13613/p13613_1_20240731161003e005t4181d_hi.mp4,/pt/h264/512x384/p13613/p13613_1_20240731161003e005t4181d_lo.mp4,/pt/h264/512x384/p13613/p13613_1_20240731161003e005t4181d.mp4,.urlset/index-f3-v1-a1.m3u8
+#EXTINF:-1 media="true" group-title="Portugal" tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/O_Planeta_Vivo.png",O Planeta Vivo - S01E06
+#EXTVLCOPT:http-user-agent="Mozilla/5.0 (X11; Linux x86_64; rv:162.0) Gecko/20100101 Firefox/162.0"
+#EXTVLCOPT:http-origin=https://www.rtp.pt
+https://streaming-vod.rtp.pt/hls/nas2.share,/pt/h264/512x384/p13613/p13613_1_20240807161003e006t0948d_hi.mp4,/pt/h264/512x384/p13613/p13613_1_20240807161003e006t0948d_lo.mp4,/pt/h264/512x384/p13613/p13613_1_20240807161003e006t0948d.mp4,.urlset/index-f3-v1-a1.m3u8
 #EXTINF:-1 tvg-id="MaawjTV.af@SD" tvg-logo="https://maawj.tv/wp-content/uploads/2025/03/favicon.png" group-title="Afghanistan",Maawj TV (1080p)
 https://maawjhls.wns.live/hls/stream.m3u8
 #EXTINF:-1 tvg-id="A2CNN.al@SD" tvg-logo="https://i.imgur.com/TgO3Lzi.png" group-title="Albania",A2 CNN (1080p)
