@@ -66,6 +66,39 @@ PAISES_EN = {
     "uz": "Uzbekistan", "ve": "Venezuela", "vn": "Vietnam"
 }
 
+CANAIS_PARA_DRM_TEST = {
+    "fora tedio tv",
+    "fora tédio tv",
+    "shemaroo bollywood",
+    "4fun.tv",
+    "red bull tv",
+    "artv (720p) [not 24/7]",
+    "axn (portugal) (1080p)",
+    "cnn portugal (720p)",
+    "disney channel (portugal) (1080p)",
+    "kuriakos cine (1080p)",
+    "kuriakos kids (1080p)",
+    "kuriakos tv (1080p)",
+    "npc radio e tv (720p)",
+    "porto canal (720p)",
+    "rtp 1 (720p) [not 24/7]",
+    "rtp 2 (720p) [not 24/7]",
+    "rtp acores (720p) [not 24/7]",
+    "rtp acores sd (504p) [not 24/7]",
+    "rtp madeira sd (504p) [not 24/7]",
+    "rtp memoria (504p) [not 24/7]",
+    "rtp mundo (576p)",
+    "rtp noticias (720p) [not 24/7]",
+    "rtp noticias sd (504p) [not 24/7]",
+    "sic mulher",
+    "sport tv6",
+    "sport tv7",
+    "tvi (720p)",
+    "tvi ficcao (720p)",
+    "tvi reality (720p) [not 24/7]",
+    "v+ tvi (720p)"
+}
+
 def detetar_pais_id(tvg_id):
     m = re.search(r'\.([a-z]{2})(?:@|$)', tvg_id.lower())
     if m and m.group(1) in PAISES_EN:
@@ -78,6 +111,7 @@ epg1 = GH_RAW + "LITUATUI/M3UPT/main/EPG/epg-m3upt.xml.xz"
 epg2 = GH_RAW + "LITUATUI/M3UPT/main/EPG/epg-locomotion.xml.xz"
 cabecalho = f'#EXTM3U url-tvg="{epg1},{epg2}"'
 ordem_global = 0
+rai_news_pt_visto = False
 
 for tag_fonte, url_lista in FONTES:
     try:
@@ -116,7 +150,7 @@ for tag_fonte, url_lista in FONTES:
 
             if tag_fonte == "PT":
                 eh_episodio = bool(re.search(r'\b(s\d+e\d+|t\d+e\d+|ep\.?\s*\d+)\b', nome_canal)) or "programas" in grp_orig.lower() or "séries" in grp_orig.lower() or "series" in grp_orig.lower()
-                if "drm test" in grp_orig.lower() or "fallback" in grp_orig.lower():
+                if "drm test" in grp_orig.lower() or "fallback" in grp_orig.lower() or nome_canal in {"fora tedio tv", "fora tédio tv", "sport tv6", "sport tv7"}:
                     novo_grupo = "Portugal - DRM test"
                 elif "rádio" in grp_orig.lower() or "radio" in grp_orig.lower() or 'radio="true"' in linha.lower():
                     novo_grupo = "Portugal - Radios"
@@ -145,6 +179,15 @@ for tag_fonte, url_lista in FONTES:
                 else:
                     novo_grupo = pais_detetado if pais_detetado else tag_fonte
 
+                if novo_grupo == "Portugal - TV":
+                    if nome_canal == "rai news 24":
+                        if not rai_news_pt_visto:
+                            rai_news_pt_visto = True
+                        else:
+                            novo_grupo = "Portugal - DRM test"
+                    elif nome_canal in CANAIS_PARA_DRM_TEST:
+                        novo_grupo = "Portugal - DRM test"
+
             urls_vistas.add(stream_url)
             if 'group-title="' in linha:
                 nova_linha = re.sub(r'group-title="[^"]*"', f'group-title="{novo_grupo}"', linha)
@@ -170,17 +213,3 @@ def ordem_pastas(g):
     if g == "Portugal - TV": return (1, g)
     if g == "Portugal - Radios": return (2, g)
     if g == "Portugal - Beachcam": return (3, g)
-    if g == "Portugal - DRM test": return (4, g)
-    if not g.startswith("📺") and g not in ["Music", "Sports"]: return (5, g.lower())
-    if g in ["Music", "Sports"]: return (6, g)
-    return (7, g)
-
-canais_finais.sort(key=lambda x: (ordem_pastas(x[0]), x[1]))
-
-with open("ListaCompletaFinal.m3u", "w", encoding="utf-8") as f:
-    f.write(cabecalho + "\n")
-    for _, _, extinf, extras, url in canais_finais:
-        f.write(extinf + "\n")
-        for ex in extras:
-            f.write(ex + "\n")
-        f.write(url + "\n")
