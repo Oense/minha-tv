@@ -67,36 +67,15 @@ PAISES_EN = {
 }
 
 CANAIS_PARA_DRM_TEST = {
-    "fora tedio tv",
-    "fora tédio tv",
-    "shemaroo bollywood",
-    "4fun.tv",
-    "red bull tv",
-    "artv (720p) [not 24/7]",
-    "axn (portugal) (1080p)",
-    "cnn portugal (720p)",
-    "disney channel (portugal) (1080p)",
-    "kuriakos cine (1080p)",
-    "kuriakos kids (1080p)",
-    "kuriakos tv (1080p)",
-    "npc radio e tv (720p)",
-    "porto canal (720p)",
-    "rtp 1 (720p) [not 24/7]",
-    "rtp 2 (720p) [not 24/7]",
-    "rtp acores (720p) [not 24/7]",
-    "rtp acores sd (504p) [not 24/7]",
-    "rtp madeira sd (504p) [not 24/7]",
-    "rtp memoria (504p) [not 24/7]",
-    "rtp mundo (576p)",
-    "rtp noticias (720p) [not 24/7]",
-    "rtp noticias sd (504p) [not 24/7]",
-    "sic mulher",
-    "sport tv6",
-    "sport tv7",
-    "tvi (720p)",
-    "tvi ficcao (720p)",
-    "tvi reality (720p) [not 24/7]",
-    "v+ tvi (720p)"
+    "fora tedio tv", "fora tédio tv", "shemaroo bollywood", "4fun.tv", "red bull tv",
+    "artv (720p) [not 24/7]", "axn (portugal) (1080p)", "cnn portugal (720p)",
+    "disney channel (portugal) (1080p)", "kuriakos cine (1080p)", "kuriakos kids (1080p)",
+    "kuriakos tv (1080p)", "npc radio e tv (720p)", "porto canal (720p)",
+    "rtp 1 (720p) [not 24/7]", "rtp 2 (720p) [not 24/7]", "rtp acores (720p) [not 24/7]",
+    "rtp acores sd (504p) [not 24/7]", "rtp madeira sd (504p) [not 24/7]",
+    "rtp memoria (504p) [not 24/7]", "rtp mundo (576p)", "rtp noticias (720p) [not 24/7]",
+    "rtp noticias sd (504p) [not 24/7]", "sic mulher", "sport tv6", "sport tv7",
+    "tvi (720p)", "tvi ficcao (720p)", "tvi reality (720p) [not 24/7]", "v+ tvi (720p)"
 }
 
 def detetar_pais_id(tvg_id):
@@ -213,3 +192,17 @@ def ordem_pastas(g):
     if g == "Portugal - TV": return (1, g)
     if g == "Portugal - Radios": return (2, g)
     if g == "Portugal - Beachcam": return (3, g)
+    if g == "Portugal - DRM test": return (4, g)
+    if not g.startswith("📺") and g not in ["Music", "Sports"]: return (5, g.lower())
+    if g in ["Music", "Sports"]: return (6, g)
+    return (7, g)
+
+canais_finais.sort(key=lambda x: (ordem_pastas(x[0]), x[1]))
+
+with open("ListaCompletaFinal.m3u", "w", encoding="utf-8") as f:
+    f.write(cabecalho + "\n")
+    for _, _, extinf, extras, url in canais_finais:
+        f.write(extinf + "\n")
+        for ex in extras:
+            f.write(ex + "\n")
+        f.write(url + "\n")
