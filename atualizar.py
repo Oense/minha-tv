@@ -8,6 +8,8 @@ TDT = "https://www.tdtchannels." + "com/"
 
 FONTES = [
     ("PT", GH_RAW + "LITUATUI/M3UPT/main/M3U/M3UPT.m3u"),
+    ("AUTO", GH_RAW + "Free-TV/IPTV/master/playlist.m3u8"),
+    ("AUTO", IPTV_ORG + "index.country.m3u"),
     ("Spain", TDT + "lists/tv.m3u"),
     ("📺 Rakuten TV", APSAT + "rakuten_es.m3u"),
     ("Italy", IPTV_ORG + "languages/ita.m3u"),
@@ -20,6 +22,7 @@ FONTES = [
     ("United Kingdom", IPTV_ORG + "countries/uk.m3u"),
     ("📺 Rakuten TV", APSAT + "rakuten_uk.m3u"),
     ("United States", IPTV_ORG + "countries/us.m3u"),
+    ("📺 Canela.TV", GH_RAW + "HelmerLuzo/CanelaTV_HL/refs/heads/main/tv/m3u/CanelaTV_tv.m3u"),
     ("📺 Xumo", GH_RAW + "BuddyChewChew/xumo-playlist-generator/refs/heads/main/playlists/xumo_playlist.m3u"),
     ("📺 Roku", GH_RAW + "BuddyChewChew/app-m3u-generator/refs/heads/main/playlists/roku_all.m3u"),
     ("📺 Tubi", GH_RAW + "BuddyChewChew/app-m3u-generator/refs/heads/main/playlists/tubi_all.m3u"),
@@ -38,22 +41,30 @@ FONTES = [
 
 PAISES_EN = {
     "af": "Afghanistan", "al": "Albania", "dz": "Algeria", "ad": "Andorra", "ao": "Angola",
-    "ar": "Argentina", "am": "Armenia", "au": "Australia", "at": "Austria", "az": "Azerbaijan",
-    "bh": "Bahrain", "bd": "Bangladesh", "by": "Belarus", "be": "Belgium", "bo": "Bolivia",
-    "ba": "Bosnia and Herzegovina", "br": "Brazil", "bg": "Bulgaria", "kh": "Cambodia",
-    "cm": "Cameroon", "ca": "Canada", "cv": "Cape Verde", "cl": "Chile", "cn": "China",
-    "co": "Colombia", "cr": "Costa Rica", "hr": "Croatia", "cu": "Cuba", "cy": "Cyprus",
-    "cz": "Czechia", "dk": "Denmark", "do": "Dominican Republic", "ec": "Ecuador",
-    "eg": "Egypt", "sv": "El Salvador", "ee": "Estonia", "et": "Ethiopia", "fi": "Finland",
-    "fr": "France", "ge": "Georgia", "de": "Germany", "gh": "Ghana", "gr": "Greece",
-    "gt": "Guatemala", "hn": "Honduras", "hk": "China", "hu": "Hungary", "is": "Iceland",
-    "in": "India", "id": "Indonesia", "ir": "Iran", "iq": "Iraq", "ie": "Ireland",
-    "il": "Israel", "it": "Italy", "ci": "Ivory Coast", "jm": "Jamaica", "jp": "Japan",
-    "jo": "Jordan", "kz": "Kazakhstan", "ke": "Kenya", "xk": "Albania", "kw": "Kuwait",
-    "kg": "Kyrgyzstan", "la": "Laos", "lv": "Latvia", "lb": "Lebanon", "ly": "Libya",
-    "lt": "Lithuania", "lu": "Luxembourg", "mo": "China", "my": "Malaysia", "mt": "Malta",
-    "mx": "Mexico", "md": "Moldova", "mc": "Monaco", "mn": "Mongolia", "me": "Montenegro",
-    "ma": "Morocco", "mz": "Mozambique", "mm": "Myanmar", "np": "Nepal", "nl": "Netherlands",
+    "ag": "Antigua and Barbuda", "ar": "Argentina", "am": "Armenia", "aw": "Aruba",
+    "au": "Australia", "at": "Austria", "az": "Azerbaijan", "bs": "Bahamas", "bh": "Bahrain",
+    "bd": "Bangladesh", "bb": "Barbados", "by": "Belarus", "be": "Belgium", "bz": "Belize",
+    "bj": "Benin", "bo": "Bolivia", "ba": "Bosnia and Herzegovina", "br": "Brazil",
+    "bn": "Brunei", "bg": "Bulgaria", "bf": "Burkina Faso", "bi": "Burundi", "kh": "Cambodia",
+    "cm": "Cameroon", "ca": "Canada", "cv": "Cape Verde", "td": "Chad", "cl": "Chile",
+    "cn": "China", "co": "Colombia", "km": "Comoros", "cr": "Costa Rica", "hr": "Croatia",
+    "cu": "Cuba", "cw": "Curacao", "cy": "Cyprus", "cz": "Czechia",
+    "cd": "Democratic Republic of the Congo", "dk": "Denmark", "do": "Dominican Republic",
+    "ec": "Ecuador", "eg": "Egypt", "sv": "El Salvador", "gq": "Equatorial Guinea",
+    "er": "Eritrea", "ee": "Estonia", "et": "Ethiopia", "fj": "Fiji", "fi": "Finland",
+    "fr": "France", "gf": "French Guiana", "pf": "French Polynesia", "gm": "Gambia",
+    "ge": "Georgia", "de": "Germany", "gh": "Ghana", "gr": "Greece", "gp": "Guadeloupe",
+    "gu": "Guam", "gt": "Guatemala", "gn": "Guinea", "gy": "Guyana", "ht": "Haiti",
+    "hn": "Honduras", "hk": "China", "hu": "Hungary", "is": "Iceland", "in": "India",
+    "id": "Indonesia", "ir": "Iran", "iq": "Iraq", "ie": "Ireland", "il": "Israel",
+    "it": "Italy", "ci": "Ivory Coast", "jm": "Jamaica", "jp": "Japan", "jo": "Jordan",
+    "kz": "Kazakhstan", "ke": "Kenya", "xk": "Albania", "kw": "Kuwait", "kg": "Kyrgyzstan",
+    "la": "Laos", "lv": "Latvia", "lb": "Lebanon", "ly": "Libya", "li": "Liechtenstein",
+    "lt": "Lithuania", "lu": "Luxembourg", "mo": "China", "mg": "Madagascar", "mw": "Malawi",
+    "my": "Malaysia", "mv": "Maldives", "ml": "Mali", "mt": "Malta", "mq": "Martinique",
+    "mr": "Mauritania", "mu": "Mauritius", "mx": "Mexico", "md": "Moldova", "mc": "Monaco",
+    "mn": "Mongolia", "me": "Montenegro", "ma": "Morocco", "mz": "Mozambique", "mm": "Myanmar",
+    "na": "Namibia", "np": "Nepal", "nl": "Netherlands", "nc": "New Caledonia",
     "nz": "New Zealand", "ni": "Nicaragua", "ng": "Nigeria", "kp": "KP",
     "mk": "North Macedonia", "no": "Norway", "om": "Oman", "pk": "Pakistan", "ps": "Palestine",
     "pa": "Panama", "py": "Paraguay", "pe": "Peru", "ph": "Philippines", "pl": "Poland",
@@ -64,6 +75,17 @@ PAISES_EN = {
     "tn": "Tunisia", "tr": "Turkey", "ua": "Ukraine", "ae": "United Arab Emirates",
     "uk": "United Kingdom", "gb": "United Kingdom", "us": "United States", "uy": "Uruguay",
     "uz": "Uzbekistan", "ve": "Venezuela", "vn": "Vietnam"
+}
+
+NORMALIZAR_GRUPOS = {
+    "Czech Republic": "Czechia",
+    "South Korea": "KR",
+    "North Korea": "KP",
+    "Puerto Rico": "Cuba",
+    "Kosovo": "Albania",
+    "Hong Kong": "China",
+    "Macao": "China",
+    "Portugal": "Portugal - DRM test"
 }
 
 CANAIS_PARA_DRM = [
@@ -113,7 +135,7 @@ for tag_fonte, url_lista in FONTES:
                 continue
 
             m_grp = re.search(r'group-title="([^"]*)"', linha)
-            grp_orig = m_grp.group(1) if m_grp else ""
+            grp_orig = m_grp.group(1).strip() if m_grp else ""
             nome_canal = linha.split(",")[-1].strip().lower()
             m_id = re.search(r'tvg-id="([^"]*)"', linha)
             tvg_id = m_id.group(1) if m_id else ""
@@ -149,6 +171,10 @@ for tag_fonte, url_lista in FONTES:
                 elif tag_fonte == "AUTO":
                     if pais_detetado:
                         novo_grupo = pais_detetado
+                    elif grp_orig in NORMALIZAR_GRUPOS:
+                        novo_grupo = NORMALIZAR_GRUPOS[grp_orig]
+                    elif grp_orig in PAISES_EN.values():
+                        novo_grupo = grp_orig
                     else:
                         continue
                 else:
