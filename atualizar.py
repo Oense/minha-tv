@@ -31,7 +31,7 @@ FONTES = [
     ("📺 Vizio", APSAT + "vizio.m3u"),
     ("📺 Xiaomi TV+", APSAT + "xiaomi.m3u"),
     ("Music", IPTV_ORG + "categories/music.m3u"),
-    ("Korea, Republic of", IPTV_ORG + "countries/kr.m3u"),
+    ("South Korea", IPTV_ORG + "countries/kr.m3u"),
     ("Sports", IPTV_ORG + "categories/sports.m3u"),
     ("📺 DistroTV", APSAT + "distro.m3u")
 ]
@@ -54,12 +54,12 @@ PAISES_EN = {
     "lt": "Lithuania", "lu": "Luxembourg", "mo": "China", "my": "Malaysia", "mt": "Malta",
     "mx": "Mexico", "md": "Moldova", "mc": "Monaco", "mn": "Mongolia", "me": "Montenegro",
     "ma": "Morocco", "mz": "Mozambique", "mm": "Myanmar", "np": "Nepal", "nl": "Netherlands",
-    "nz": "New Zealand", "ni": "Nicaragua", "ng": "Nigeria", "kp": "Korea, Democratic People's Republic of",
+    "nz": "New Zealand", "ni": "Nicaragua", "ng": "Nigeria", "kp": "North Korea",
     "mk": "North Macedonia", "no": "Norway", "om": "Oman", "pk": "Pakistan", "ps": "Palestine",
     "pa": "Panama", "py": "Paraguay", "pe": "Peru", "ph": "Philippines", "pl": "Poland",
     "pt": "Portugal", "pr": "Cuba", "qa": "Qatar", "ro": "Romania", "ru": "Russia",
     "sa": "Saudi Arabia", "sn": "Senegal", "rs": "Serbia", "sg": "Singapore", "sk": "Slovakia",
-    "si": "Slovenia", "za": "South Africa", "kr": "Korea, Republic of", "es": "Spain", "lk": "Sri Lanka",
+    "si": "Slovenia", "za": "South Africa", "kr": "South Korea", "es": "Spain", "lk": "Sri Lanka",
     "se": "Sweden", "ch": "Switzerland", "sy": "Syria", "tw": "Taiwan", "th": "Thailand",
     "tn": "Tunisia", "tr": "Turkey", "ua": "Ukraine", "ae": "United Arab Emirates",
     "uk": "United Kingdom", "gb": "United Kingdom", "us": "United States", "uy": "Uruguay",
@@ -118,8 +118,8 @@ for tag_fonte, url_lista in FONTES:
                     novo_grupo = "Portugal - Radios"
                 elif "beachcam" in grp_orig.lower():
                     novo_grupo = "Portugal - Beachcam"
-                elif ";" in grp_orig and "tv" not in grp_orig.lower().split(";")[1]:
-                    prog = grp_orig.split(";")[-1].strip()
+                elif " - " in grp_orig and not grp_orig.lower().endswith("tv"):
+                    prog = grp_orig.split(" - ", 1)[-1].strip()
                     novo_grupo = f"Portugal - {prog}"
                 else:
                     novo_grupo = "Portugal"
