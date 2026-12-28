@@ -111,27 +111,32 @@ for tag_fonte, url_lista in FONTES:
             m_grp = re.search(r'group-title="([^"]*)"', linha)
             grp_orig = m_grp.group(1) if m_grp else ""
             nome_canal = linha.split(",")[-1].strip().lower()
+            m_id = re.search(r'tvg-id="([^"]*)"', linha)
+            tvg_id = m_id.group(1) if m_id else ""
 
             if tag_fonte == "PT":
-                if "fallback" in grp_orig.lower() or "drm test" in grp_orig.lower():
+                if "fallback" in grp_orig.lower():
                     continue
-                if "rádio" in grp_orig.lower() or "radio" in grp_orig.lower() or 'radio="true"' in linha.lower():
+                if "drm test" in grp_orig.lower():
+                    novo_grupo = "Portugal - DRM test"
+                elif "rádio" in grp_orig.lower() or "radio" in grp_orig.lower() or 'radio="true"' in linha.lower():
                     novo_grupo = "Portugal - Radios"
                 elif "beachcam" in grp_orig.lower():
                     novo_grupo = "Portugal - Beachcam"
                 elif " - " in grp_orig and not grp_orig.lower().endswith("tv"):
-                    prog = grp_orig.split(" - ", 1)[-1].strip()
-                    novo_grupo = f"Portugal - {prog}"
-                else:
+                    # Todos os episódios/séries vão para a pasta principal "Portugal" (com bandeira)
                     novo_grupo = "Portugal"
+                else:
+                    # Todos os canais de TV vão para "Portugal - TV"
+                    novo_grupo = "Portugal - TV"
             else:
                 if "[geo-blocked]" in linha.lower():
                     continue
-                m_id = re.search(r'tvg-id="([^"]*)"', linha)
-                tvg_id = m_id.group(1) if m_id else ""
                 pais_detetado = detetar_pais_id(tvg_id)
 
-                if "hype radio tv" in nome_canal:
+                if ("eurosport 1" in nome_canal or "eurosport 2" in nome_canal) and (".pt" in tvg_id.lower() or "portugal" in nome_canal or "pt" in nome_canal.split()):
+                    novo_grupo = "Portugal - TV"
+                elif "hype radio tv" in nome_canal:
                     novo_grupo = "Music"
                 elif tag_fonte.startswith("📺") or tag_fonte in ["Music", "Sports"]:
                     novo_grupo = tag_fonte
@@ -149,19 +154,29 @@ for tag_fonte, url_lista in FONTES:
             else:
                 nova_linha = linha.replace("#EXTINF:-1", f'#EXTINF:-1 group-title="{novo_grupo}"', 1)
 
-            canais_finais.append((novo_grupo, ordem_global, nova_linha, extras, stream_url))
+            sub_ordem = ordem_global
+            if novo_grupo == "Portugal - TV":
+                if "canal 11" in nome_canal:
+                    sub_ordem = 21.1
+                elif "eurosport 1" in nome_canal:
+                    sub_ordem = 21.2
+                elif "eurosport 2" in nome_canal:
+                    sub_ordem = 21.3
+
+            canais_finais.append((novo_grupo, sub_ordem, nova_linha, extras, stream_url))
             ordem_global += 1
         else:
             i += 1
 
 def ordem_pastas(g):
     if g == "Portugal": return (0, g)
-    if g == "Portugal - Radios": return (1, g)
-    if g == "Portugal - Beachcam": return (2, g)
-    if g.startswith("Portugal"): return (3, g)
-    if not g.startswith("📺") and g not in ["Music", "Sports"]: return (4, g.lower())
-    if g in ["Music", "Sports"]: return (5, g)
-    return (6, g)
+    if g == "Portugal - TV": return (1, g)
+    if g == "Portugal - Radios": return (2, g)
+    if g == "Portugal - Beachcam": return (3, g)
+    if g == "Portugal - DRM test": return (4, g)
+    if not g.startswith("📺") and g not in ["Music", "Sports"]: return (5, g.lower())
+    if g in ["Music", "Sports"]: return (6, g)
+    return (7, g)
 
 canais_finais.sort(key=lambda x: (ordem_pastas(x[0]), x[1]))
 
