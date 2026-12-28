@@ -11,16 +11,13 @@ FONTES = [
     ("AUTO", GH_RAW + "Free-TV/IPTV/master/playlist.m3u8"),
     ("AUTO", IPTV_ORG + "index.country.m3u"),
     ("Spain", TDT + "lists/tv.m3u"),
-    ("📺 Rakuten TV", APSAT + "rakuten_es.m3u"),
     ("Italy", IPTV_ORG + "languages/ita.m3u"),
-    ("📺 Rakuten TV", APSAT + "rakuten_it.m3u"),
     ("AUTO", IPTV_ORG + "regions/eur.m3u"),
     ("Brazil", IPTV_ORG + "countries/br.m3u"),
     ("AUTO", IPTV_ORG + "regions/hispam.m3u"),
     ("AUTO", IPTV_ORG + "languages/spa.m3u"),
     ("Peru", IPTV_ORG + "countries/pe.m3u"),
     ("United Kingdom", IPTV_ORG + "countries/uk.m3u"),
-    ("📺 Rakuten TV", APSAT + "rakuten_uk.m3u"),
     ("United States", IPTV_ORG + "countries/us.m3u"),
     ("📺 Canela.TV", GH_RAW + "HelmerLuzo/CanelaTV_HL/refs/heads/main/tv/m3u/CanelaTV_tv.m3u"),
     ("📺 Xumo", GH_RAW + "BuddyChewChew/xumo-playlist-generator/refs/heads/main/playlists/xumo_playlist.m3u"),
@@ -33,10 +30,19 @@ FONTES = [
     ("📺 LG Channels", APSAT + "lg.m3u"),
     ("📺 Vizio", APSAT + "vizio.m3u"),
     ("📺 Xiaomi TV+", APSAT + "xiaomi.m3u"),
+    ("📺 Distro TV", APSAT + "distro.m3u"),
+    ("📺 Redbox", APSAT + "redbox.m3u"),
+    ("📺 Rakuten TV", APSAT + "rakuten_es.m3u"),
+    ("📺 Rakuten TV", APSAT + "rakuten_uk.m3u"),
+    ("📺 Rakuten TV", APSAT + "rakuten_it.m3u"),
+    ("📺 DistroTV", APSAT + "distro.m3u")
+    ("Documentary", IPTV_ORG + "categories/documentary.m3u"),
+    ("Science", IPTV_ORG + "categories/science.m3u")
+]
     ("Music", IPTV_ORG + "categories/music.m3u"),
     ("KR", IPTV_ORG + "countries/kr.m3u"),
     ("Sports", IPTV_ORG + "categories/sports.m3u"),
-    ("📺 DistroTV", APSAT + "distro.m3u")
+    
 ]
 
 PAISES_EN = {
@@ -207,8 +213,9 @@ def ordem_pastas(g):
     if g == "Portugal - DRM test": return (3, g)
     if g == "Portugal": return (4, g)
     if not g.startswith("📺") and g not in ["Music", "Sports"]: return (5, g.lower())
-    if g in ["Music", "Sports"]: return (6, g)
-    return (7, g)
+    if g in ["Music", "Sports"]: return (6, g)   return (7, g)
+    if not g.startswith("📺") and g not in ["Music", "Sports", "Documentary", "Science"]: return (5, g.lower())
+    if g in ["Music", "Sports", "Documentary", "Science"]: return (6, g)
 
 canais_finais.sort(key=lambda x: (ordem_pastas(x[0]), x[1]))
 
