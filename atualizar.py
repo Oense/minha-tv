@@ -7,6 +7,13 @@ TD = "https://www.tdtchannels." + "com/"
 
 FONTES = [
     ("PT", GH + "LITUATUI/M3UPT/main/M3U/M3UPT.m3u"),
+    ("Music", IO + "categories/music.m3u"),
+    ("Sports", IO + "categories/sports.m3u"),
+    ("Education", IO + "categories/education.m3u"),
+    ("Education", IO + "categories/documentary.m3u"),
+    ("Education", IO + "categories/science.m3u"),
+    ("Education", IO + "categories/culture.m3u"),
+    ("Education", IO + "categories/travel.m3u"),
     ("AUTO", GH + "Free-TV/IPTV/master/playlist.m3u8"),
     ("AUTO", IO + "index.country.m3u"),
     ("Spain", TD + "lists/tv.m3u"),
@@ -30,17 +37,14 @@ FONTES = [
     ("📺 Plex", GH + "BuddyChewChew/app-m3u-generator/refs/heads/main/playlists/plex_all.m3u"),
     ("📺 TCL", AP + "tcl.m3u"), ("📺 LG Channels", AP + "lg.m3u"),
     ("📺 Vizio", AP + "vizio.m3u"), ("📺 Xiaomi TV+", AP + "xiaomi.m3u"),
-    ("📺 DistroTV", AP + "distro.m3u"), ("📺 Redbox", AP + "redbox.m3u"),
-    ("Music", IO + "categories/music.m3u"), ("KR", IO + "countries/kr.m3u"),
-    ("Sports", IO + "categories/sports.m3u"), ("Documentary", IO + "categories/documentary.m3u"),
-    ("Science", IO + "categories/science.m3u")
+    ("📺 DistroTV", AP + "distro.m3u"), ("📺 Redbox", AP + "redbox.m3u")
 ]
 
 PAISES = {
     "af":"Afghanistan","al":"Albania","dz":"Algeria","ad":"Andorra","ao":"Angola","ar":"Argentina",
     "am":"Armenia","au":"Australia","at":"Austria","az":"Azerbaijan","bh":"Bahrain","bd":"Bangladesh",
     "by":"Belarus","be":"Belgium","bo":"Bolivia","ba":"Bosnia and Herzegovina","br":"Brazil","bg":"Bulgaria",
-    "kh":"Cambodia","cm":"Cameroon","ca":"Canada","cv":"Cape Verde","cl":"Chile","cn":"China","co":"Colombia",
+    "kh":"Cambodia","cm":"Cameroon","ca":"Canada","cv":"Angola","cl":"Chile","cn":"China","co":"Colombia",
     "cr":"Costa Rica","hr":"Croatia","cu":"Cuba","cy":"Cyprus","cz":"Czechia","dk":"Denmark",
     "do":"Dominican Republic","ec":"Ecuador","eg":"Egypt","sv":"El Salvador","ee":"Estonia","et":"Ethiopia",
     "fi":"Finland","fr":"France","ge":"Georgia","de":"Germany","gh":"Ghana","gr":"Greece","gt":"Guatemala",
@@ -50,18 +54,18 @@ PAISES = {
     "lb":"Lebanon","ly":"Libya","lt":"Lithuania","lu":"Luxembourg","mo":"China","my":"Malaysia","mt":"Malta",
     "mx":"Mexico","md":"Moldova","mc":"Monaco","mn":"Mongolia","me":"Montenegro","ma":"Morocco","mz":"Mozambique",
     "mm":"Myanmar","np":"Nepal","nl":"Netherlands","nz":"New Zealand","ni":"Nicaragua","ng":"Nigeria",
-    "kp":"KP","mk":"North Macedonia","no":"Norway","om":"Oman","pk":"Pakistan","ps":"Palestine","pa":"Panama",
+    "kp":"Japan","mk":"North Macedonia","no":"Norway","om":"Oman","pk":"Pakistan","ps":"Palestine","pa":"Panama",
     "py":"Paraguay","pe":"Peru","ph":"Philippines","pl":"Poland","pt":"Portugal - DRM test","pr":"Cuba",
     "qa":"Qatar","ro":"Romania","ru":"Russia","sa":"Saudi Arabia","sn":"Senegal","rs":"Serbia",
-    "sg":"Singapore","sk":"Slovakia","si":"Slovenia","za":"South Africa","kr":"KR","es":"Spain",
+    "sg":"Singapore","sk":"Slovakia","si":"Slovenia","za":"South Africa","kr":"Japan","es":"Spain",
     "lk":"Sri Lanka","se":"Sweden","ch":"Switzerland","sy":"Syria","tw":"Taiwan","th":"Thailand",
     "tn":"Tunisia","tr":"Turkey","ua":"Ukraine","ae":"United Arab Emirates","uk":"United Kingdom",
     "gb":"United Kingdom","us":"United States","uy":"Uruguay","uz":"Uzbekistan","ve":"Venezuela","vn":"Vietnam"
 }
 
-NORM = {"Czech Republic":"Czechia","South Korea":"KR","North Korea":"KP","Puerto Rico":"Cuba","Kosovo":"Albania","Hong Kong":"China","Macao":"China","Portugal":"Portugal - DRM test"}
+NORM = {"Cape Verde":"Angola","Cabo Verde":"Angola","Czech Republic":"Czechia","South Korea":"Japan","North Korea":"Japan","Puerto Rico":"Cuba","Kosovo":"Albania","Hong Kong":"China","Macao":"China","Portugal":"Portugal - DRM test"}
 DRM = ["fora tedio", "fora tédio", "shemaroo bollywood", "4fun.tv", "red bull tv"]
-TEMAS = ["Music", "Sports", "Documentary", "Science"]
+TEMAS = ["Music", "Sports", "Education"]
 
 urls, canais, ordem = set(), [], 0
 cab = f'#EXTM3U url-tvg="{GH}LITUATUI/M3UPT/main/EPG/epg-m3upt.xml.xz,{GH}LITUATUI/M3UPT/main/EPG/epg-locomotion.xml.xz"'
