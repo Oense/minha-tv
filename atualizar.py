@@ -31,7 +31,7 @@ FONTES = [
     ("📺 Vizio", APSAT + "vizio.m3u"),
     ("📺 Xiaomi TV+", APSAT + "xiaomi.m3u"),
     ("Music", IPTV_ORG + "categories/music.m3u"),
-    ("South Korea", IPTV_ORG + "countries/kr.m3u"),
+    ("KR", IPTV_ORG + "countries/kr.m3u"),
     ("Sports", IPTV_ORG + "categories/sports.m3u"),
     ("📺 DistroTV", APSAT + "distro.m3u")
 ]
@@ -54,12 +54,12 @@ PAISES_EN = {
     "lt": "Lithuania", "lu": "Luxembourg", "mo": "China", "my": "Malaysia", "mt": "Malta",
     "mx": "Mexico", "md": "Moldova", "mc": "Monaco", "mn": "Mongolia", "me": "Montenegro",
     "ma": "Morocco", "mz": "Mozambique", "mm": "Myanmar", "np": "Nepal", "nl": "Netherlands",
-    "nz": "New Zealand", "ni": "Nicaragua", "ng": "Nigeria", "kp": "North Korea",
+    "nz": "New Zealand", "ni": "Nicaragua", "ng": "Nigeria", "kp": "KP",
     "mk": "North Macedonia", "no": "Norway", "om": "Oman", "pk": "Pakistan", "ps": "Palestine",
     "pa": "Panama", "py": "Paraguay", "pe": "Peru", "ph": "Philippines", "pl": "Poland",
     "pt": "Portugal", "pr": "Cuba", "qa": "Qatar", "ro": "Romania", "ru": "Russia",
     "sa": "Saudi Arabia", "sn": "Senegal", "rs": "Serbia", "sg": "Singapore", "sk": "Slovakia",
-    "si": "Slovenia", "za": "South Africa", "kr": "South Korea", "es": "Spain", "lk": "Sri Lanka",
+    "si": "Slovenia", "za": "South Africa", "kr": "KR", "es": "Spain", "lk": "Sri Lanka",
     "se": "Sweden", "ch": "Switzerland", "sy": "Syria", "tw": "Taiwan", "th": "Thailand",
     "tn": "Tunisia", "tr": "Turkey", "ua": "Ukraine", "ae": "United Arab Emirates",
     "uk": "United Kingdom", "gb": "United Kingdom", "us": "United States", "uy": "Uruguay",
@@ -110,6 +110,7 @@ for tag_fonte, url_lista in FONTES:
 
             m_grp = re.search(r'group-title="([^"]*)"', linha)
             grp_orig = m_grp.group(1) if m_grp else ""
+            nome_canal = linha.split(",")[-1].strip().lower()
 
             if tag_fonte == "PT":
                 if "fallback" in grp_orig.lower() or "drm test" in grp_orig.lower():
@@ -130,10 +131,15 @@ for tag_fonte, url_lista in FONTES:
                 tvg_id = m_id.group(1) if m_id else ""
                 pais_detetado = detetar_pais_id(tvg_id)
 
-                if tag_fonte.startswith("📺") or tag_fonte in ["Music", "Sports"]:
+                if "hype radio tv" in nome_canal:
+                    novo_grupo = "Music"
+                elif tag_fonte.startswith("📺") or tag_fonte in ["Music", "Sports"]:
                     novo_grupo = tag_fonte
                 elif tag_fonte == "AUTO":
-                    novo_grupo = pais_detetado if pais_detetado else "International"
+                    if pais_detetado:
+                        novo_grupo = pais_detetado
+                    else:
+                        continue
                 else:
                     novo_grupo = pais_detetado if pais_detetado else tag_fonte
 
@@ -153,10 +159,9 @@ def ordem_pastas(g):
     if g == "Portugal - Radios": return (1, g)
     if g == "Portugal - Beachcam": return (2, g)
     if g.startswith("Portugal"): return (3, g)
-    if g == "International": return (5, g)
     if not g.startswith("📺") and g not in ["Music", "Sports"]: return (4, g.lower())
-    if g in ["Music", "Sports"]: return (6, g)
-    return (7, g)
+    if g in ["Music", "Sports"]: return (5, g)
+    return (6, g)
 
 canais_finais.sort(key=lambda x: (ordem_pastas(x[0]), x[1]))
 
