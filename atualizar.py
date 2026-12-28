@@ -222,4 +222,3 @@ with open("ListaCompletaFinal.m3u", "w", encoding="utf-8") as f:
         for ex in extras:
             f.write(ex + "\n")
         f.write(url + "\n")
-
