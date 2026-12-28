@@ -188,16 +188,20 @@ for tag_fonte, url_lista in FONTES:
             i += 1
 
 def ordem_pastas(g):
-    if g == "Portugal": return (0, g)
-    if g == "Portugal - TV": return (1, g)
-    if g == "Portugal - Radios": return (2, g)
-    if g == "Portugal - Beachcam": return (3, g)
-    if g == "Portugal - DRM test": return (4, g)
+    if g == "Portugal - TV": return (0, g)
+    if g == "Portugal - Radios": return (1, g)
+    if g == "Portugal - Beachcam": return (2, g)
+    if g == "Portugal - DRM test": return (3, g)
+    if g == "Portugal": return (4, g)
     if not g.startswith("📺") and g not in ["Music", "Sports"]: return (5, g.lower())
     if g in ["Music", "Sports"]: return (6, g)
     return (7, g)
 
-canais_finais.sort(key=lambda x: (ordem_pastas(x[0]), x[1]))
+def chave_ordenacao(item):
+    grupo, sub_ordem, _, _, _ = item
+    return (ordem_pastas(grupo), sub_ordem)
+
+canais_finais.sort(key=chave_ordenacao)
 
 with open("ListaCompletaFinal.m3u", "w", encoding="utf-8") as f:
     f.write(cabecalho + "\n")
