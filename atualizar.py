@@ -68,7 +68,7 @@ PAISES_EN = {
 }
 
 PALAVRAS_DRM_TEST = [
-    "fora tedio", "fora tédio", "shemaroo", "rai news", "4fun", "red bull",
+    "fora tedio", "fora tédio", "shemaroo", "rai news 24 (720p)", "4fun", "red bull",
     "artv (720p)", "axn (portugal)", "cnn portugal (720p)", "disney channel (portugal)",
     "kuriakos cine (1080p)", "kuriakos kids (1080p)", "kuriakos tv (1080p)",
     "npc radio e tv (720p)", "porto canal (720p)", "rtp 1 (720p)", "rtp 2 (720p)",
@@ -149,11 +149,10 @@ for tag_fonte, url_lista in FONTES:
                     continue
                 pais_detetado = detetar_pais_id(tvg_id)
 
-                if ("eurosport 1" in nome_canal or "eurosport 2" in nome_canal) and (".pt" in tvg_id.lower() or "portugal" in nome_canal or "pt" in nome_canal.split()):
+                                if ("eurosport 1" in nome_canal or "eurosport 2" in nome_canal) and (".pt" in tvg_id.lower() or "portugal" in nome_canal or "pt" in nome_canal.split()):
                     novo_grupo = "Portugal - TV"
-                elif "rai news 24" in nome_canal and not rai_news_adicionado:
+                elif nome_canal == "rai news 24":
                     novo_grupo = "Portugal - TV"
-                    rai_news_adicionado = True
                 elif "hype radio tv" in nome_canal:
                     novo_grupo = "Music"
                 elif tag_fonte.startswith("📺") or tag_fonte in ["Music", "Sports"]:
@@ -167,8 +166,7 @@ for tag_fonte, url_lista in FONTES:
                     novo_grupo = pais_detetado if pais_detetado else tag_fonte
 
                 if novo_grupo == "Portugal - TV" and ("sic mulher" == nome_canal or any(p in nome_canal for p in PALAVRAS_DRM_TEST)):
-                    if not ("rai news 24" in nome_canal and rai_news_adicionado and tag_fonte == "Italy"):
-                        novo_grupo = "Portugal - DRM test"
+                    novo_grupo = "Portugal - DRM test"
 
             urls_vistas.add(stream_url)
             if 'group-title="' in linha:
