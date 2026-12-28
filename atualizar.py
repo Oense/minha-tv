@@ -1,4 +1,5 @@
 import re
+import time
 import urllib.request
 
 GH_RAW = "https://raw.githubusercontent." + "com/"
@@ -66,17 +67,15 @@ PAISES_EN = {
     "uz": "Uzbekistan", "ve": "Venezuela", "vn": "Vietnam"
 }
 
-CANAIS_PARA_DRM_TEST = {
-    "fora tedio tv", "fora tédio tv", "shemaroo bollywood", "4fun.tv", "red bull tv",
-    "artv (720p) [not 24/7]", "axn (portugal) (1080p)", "cnn portugal (720p)",
-    "disney channel (portugal) (1080p)", "kuriakos cine (1080p)", "kuriakos kids (1080p)",
-    "kuriakos tv (1080p)", "npc radio e tv (720p)", "porto canal (720p)",
-    "rtp 1 (720p) [not 24/7]", "rtp 2 (720p) [not 24/7]", "rtp acores (720p) [not 24/7]",
-    "rtp acores sd (504p) [not 24/7]", "rtp madeira sd (504p) [not 24/7]",
-    "rtp memoria (504p) [not 24/7]", "rtp mundo (576p)", "rtp noticias (720p) [not 24/7]",
-    "rtp noticias sd (504p) [not 24/7]", "sic mulher", "sport tv6", "sport tv7",
-    "tvi (720p)", "tvi ficcao (720p)", "tvi reality (720p) [not 24/7]", "v+ tvi (720p)"
-}
+PALAVRAS_DRM_TEST = [
+    "fora tedio", "fora tédio", "shemaroo", "rai news", "4fun", "red bull",
+    "artv (720p)", "axn (portugal)", "cnn portugal (720p)", "disney channel (portugal)",
+    "kuriakos cine (1080p)", "kuriakos kids (1080p)", "kuriakos tv (1080p)",
+    "npc radio e tv (720p)", "porto canal (720p)", "rtp 1 (720p)", "rtp 2 (720p)",
+    "rtp acores (720p)", "rtp acores sd", "rtp madeira sd", "rtp memoria (504p)",
+    "rtp mundo (576p)", "rtp noticias (720p)", "rtp noticias sd", "sport tv6", "sport tv7",
+    "tvi (720p)", "tvi ficcao (720p)", "tvi reality (720p)", "v+ tvi (720p)"
+]
 
 def detetar_pais_id(tvg_id):
     m = re.search(r'\.([a-z]{2})(?:@|$)', tvg_id.lower())
@@ -84,19 +83,25 @@ def detetar_pais_id(tvg_id):
         return PAISES_EN[m.group(1)]
     return None
 
+def descarregar_lista(url):
+    for tentativa in range(3):
+        try:
+            req = urllib.request.Request(url, headers={'User-Agent': 'Mozilla/5.0'})
+            return urllib.request.urlopen(req, timeout=45).read().decode('utf-8', errors='ignore').splitlines()
+        except Exception:
+            time.sleep(2)
+    return []
 urls_vistas = set()
 canais_finais = []
 epg1 = GH_RAW + "LITUATUI/M3UPT/main/EPG/epg-m3upt.xml.xz"
 epg2 = GH_RAW + "LITUATUI/M3UPT/main/EPG/epg-locomotion.xml.xz"
 cabecalho = f'#EXTM3U url-tvg="{epg1},{epg2}"'
 ordem_global = 0
-rai_news_pt_visto = False
+rai_news_adicionado = False
 
 for tag_fonte, url_lista in FONTES:
-    try:
-        req = urllib.request.Request(url_lista, headers={'User-Agent': 'Mozilla/5.0'})
-        linhas = urllib.request.urlopen(req, timeout=25).read().decode('utf-8', errors='ignore').splitlines()
-    except Exception:
+    linhas = descarregar_lista(url_lista)
+    if not linhas:
         continue
 
     i = 0
@@ -129,7 +134,7 @@ for tag_fonte, url_lista in FONTES:
 
             if tag_fonte == "PT":
                 eh_episodio = bool(re.search(r'\b(s\d+e\d+|t\d+e\d+|ep\.?\s*\d+)\b', nome_canal)) or "programas" in grp_orig.lower() or "séries" in grp_orig.lower() or "series" in grp_orig.lower()
-                if "drm test" in grp_orig.lower() or "fallback" in grp_orig.lower() or nome_canal in {"fora tedio tv", "fora tédio tv", "sport tv6", "sport tv7"}:
+                if "drm test" in grp_orig.lower() or "fallback" in grp_orig.lower() or any(p in nome_canal for p in PALAVRAS_DRM_TEST):
                     novo_grupo = "Portugal - DRM test"
                 elif "rádio" in grp_orig.lower() or "radio" in grp_orig.lower() or 'radio="true"' in linha.lower():
                     novo_grupo = "Portugal - Radios"
@@ -146,6 +151,9 @@ for tag_fonte, url_lista in FONTES:
 
                 if ("eurosport 1" in nome_canal or "eurosport 2" in nome_canal) and (".pt" in tvg_id.lower() or "portugal" in nome_canal or "pt" in nome_canal.split()):
                     novo_grupo = "Portugal - TV"
+                elif "rai news 24" in nome_canal and not rai_news_adicionado:
+                    novo_grupo = "Portugal - TV"
+                    rai_news_adicionado = True
                 elif "hype radio tv" in nome_canal:
                     novo_grupo = "Music"
                 elif tag_fonte.startswith("📺") or tag_fonte in ["Music", "Sports"]:
@@ -158,13 +166,8 @@ for tag_fonte, url_lista in FONTES:
                 else:
                     novo_grupo = pais_detetado if pais_detetado else tag_fonte
 
-                if novo_grupo == "Portugal - TV":
-                    if nome_canal == "rai news 24":
-                        if not rai_news_pt_visto:
-                            rai_news_pt_visto = True
-                        else:
-                            novo_grupo = "Portugal - DRM test"
-                    elif nome_canal in CANAIS_PARA_DRM_TEST:
+                if novo_grupo == "Portugal - TV" and ("sic mulher" == nome_canal or any(p in nome_canal for p in PALAVRAS_DRM_TEST)):
+                    if not ("rai news 24" in nome_canal and rai_news_adicionado and tag_fonte == "Italy"):
                         novo_grupo = "Portugal - DRM test"
 
             urls_vistas.add(stream_url)
@@ -209,4 +212,4 @@ with open("ListaCompletaFinal.m3u", "w", encoding="utf-8") as f:
         f.write(extinf + "\n")
         for ex in extras:
             f.write(ex + "\n")
-        f.write(url + "\n")
+        f.write(url + "\n")    
