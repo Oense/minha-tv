@@ -7,13 +7,12 @@ TD = "https://www.tdtchannels." + "com/"
 
 FONTES = [
     ("PT", GH + "LITUATUI/M3UPT/main/M3U/M3UPT.m3u"),
+    ("Kids", IO + "categories/kids.m3u"),
+    ("Movies", IO + "categories/movies.m3u"),
+    ("Movies", IO + "categories/documentary.m3u"),
     ("Music", IO + "categories/music.m3u"),
     ("Sports", IO + "categories/sports.m3u"),
-    ("Education", IO + "categories/education.m3u"),
-    ("Education", IO + "categories/documentary.m3u"),
-    ("Education", IO + "categories/science.m3u"),
-    ("Education", IO + "categories/culture.m3u"),
-    ("Education", IO + "categories/travel.m3u"),
+    ("Sports", IO + "categories/auto.m3u"),
     ("AUTO", GH + "Free-TV/IPTV/master/playlist.m3u8"),
     ("AUTO", IO + "index.country.m3u"),
     ("Spain", TD + "lists/tv.m3u"),
@@ -65,11 +64,7 @@ PAISES = {
 
 NORM = {"Cape Verde":"Angola","Cabo Verde":"Angola","Czech Republic":"Czechia","South Korea":"Japan","North Korea":"Japan","Puerto Rico":"Cuba","Kosovo":"Albania","Hong Kong":"China","Macao":"China","Portugal":"Portugal - DRM test"}
 DRM = ["fora tedio", "fora tédio", "shemaroo bollywood", "4fun.tv", "red bull tv"]
-TEMAS = ["Music", "Sports", "Education"]    
-    ("Sports", IO + "categories/auto.m3u"),
-    ("Sports", IO + "categories/sports.m3u"),
-    ("Sports", IO + "categories/auto.m3u"),
-
+TEMAS = ["Kids", "Movies", "Music", "Sports"]
 
 urls, canais, ordem = set(), [], 0
 cab = f'#EXTM3U url-tvg="{GH}LITUATUI/M3UPT/main/EPG/epg-m3upt.xml.xz,{GH}LITUATUI/M3UPT/main/EPG/epg-locomotion.xml.xz"'
