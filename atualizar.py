@@ -8,6 +8,8 @@ RB = "https://api.radio-browser." + "info/m3u/stations/bycountry/"
 
 FONTES = [
     ("PT", GH + "LITUATUI/M3UPT/main/M3U/M3UPT.m3u"),
+    ("Portugal - Radios", GH + "AlonDrilich/radio-playlists/main/countries/pt.m3u"),
+    ("Portugal - Radios", GH + "junguler/m3u-radio-music-playlists/main/---county---/Portugal.m3u"),
     ("Portugal - Radios", RB + "portugal"),
     ("Kids", IO + "categories/kids.m3u"),
     ("Movies", IO + "categories/movies.m3u"),
