@@ -4,9 +4,11 @@ GH = "https://raw.githubusercontent." + "com/"
 IO = "https://iptv-org.github." + "io/iptv/"
 AP = "https://www.apsattv." + "com/"
 TD = "https://www.tdtchannels." + "com/"
+RB = "https://api.radio-browser." + "info/m3u/stations/bycountry/"
 
 FONTES = [
     ("PT", GH + "LITUATUI/M3UPT/main/M3U/M3UPT.m3u"),
+    ("Portugal - Radios", RB + "portugal"),
     ("Kids", IO + "categories/kids.m3u"),
     ("Movies", IO + "categories/movies.m3u"),
     ("Movies", IO + "categories/documentary.m3u"),
@@ -27,7 +29,6 @@ FONTES = [
     ("United Kingdom", IO + "countries/uk.m3u"),
     ("📺 Rakuten TV", AP + "rakuten_uk.m3u"),
     ("United States", IO + "countries/us.m3u"),
-    ("📺 Canela.TV", GH + "HelmerLuzo/CanelaTV_HL/refs/heads/main/tv/m3u/CanelaTV_tv.m3u"),
     ("📺 Xumo", GH + "BuddyChewChew/xumo-playlist-generator/refs/heads/main/playlists/xumo_playlist.m3u"),
     ("📺 Roku", GH + "BuddyChewChew/app-m3u-generator/refs/heads/main/playlists/roku_all.m3u"),
     ("📺 Tubi", GH + "BuddyChewChew/app-m3u-generator/refs/heads/main/playlists/tubi_all.m3u"),
@@ -66,7 +67,7 @@ NORM = {"Cape Verde":"Angola","Cabo Verde":"Angola","Czech Republic":"Czechia","
 DRM = ["fora tedio", "fora tédio", "shemaroo bollywood", "4fun.tv", "red bull tv"]
 TEMAS = ["Kids", "Movies", "Music", "Sports"]
 
-urls, canais, ordem = set(), [], 0
+urls, nomes_radio_pt, canais, ordem = set(), set(), [], 0
 cab = f'#EXTM3U url-tvg="{GH}LITUATUI/M3UPT/main/EPG/epg-m3upt.xml.xz,{GH}LITUATUI/M3UPT/main/EPG/epg-locomotion.xml.xz"'
 
 for tag, url in FONTES:
@@ -96,9 +97,16 @@ for tag, url in FONTES:
                 ep = bool(re.search(r'\b(s\d+e\d+|t\d+e\d+|ep\.?\s*\d+)\b', nc)) or any(k in go.lower() for k in ["programas","séries","series"])
                 if "drm test" in go.lower() or "fallback" in go.lower(): grp = "Portugal - TV" if "rai news 24" in nc else "Portugal - DRM test"
                 elif any(x in nc for x in DRM) or "rai news 24" in nc: grp = "Portugal - DRM test"
-                elif "rádio" in go.lower() or "radio" in go.lower() or 'radio="true"' in l.lower(): grp = "Portugal - Radios"
+                elif "rádio" in go.lower() or "radio" in go.lower() or 'radio="true"' in l.lower():
+                    grp = "Portugal - Radios"
+                    nomes_radio_pt.add(re.sub(r'[^a-z0-9]', '', nc))
                 elif "beachcam" in go.lower(): grp = "Portugal - Beachcam"
                 else: grp = "Portugal" if ep else "Portugal - TV"
+            elif tag == "Portugal - Radios":
+                chave_r = re.sub(r'[^a-z0-9]', '', nc)
+                if not chave_r or chave_r in nomes_radio_pt: continue
+                nomes_radio_pt.add(chave_r)
+                grp = "Portugal - Radios"
             else:
                 if "[geo-blocked]" in l.lower(): continue
                 mp = re.search(r'\.([a-z]{2})(?:@|$)', tid)
