@@ -8,7 +8,7 @@ TD = "https://www.tdtchannels." + "com/"
 RB = "https://api.radio-browser." + "info/m3u/stations/bycountry/"
 MJ = "https://i.mjh." + "nz/"
 ES = "https://epgshare01." + "online/epgshare01/epg_ripper_"
-OE = "https://www.open-epg." + "com/files/"
+OE = "https://" + ".".join(["www", "open-epg", "com"]) + "/files/"
 MEU_GH = GH + "Oense/minha-tv/main/"
 
 FONTES = [
@@ -77,9 +77,8 @@ DRM = ["fora tedio", "fora tédio", "shemaroo bollywood", "4fun.tv", "red bull t
 TEMAS = ["Kids", "Movies", "Music", "Sports"]
 
 OPEN_EPGS = [
-    "portugal.xml.gz", "brazil.xml.gz", "spain.xml.gz", "argentina.xml.gz",
-    "mexico.xml.gz", "italy.xml.gz", "unitedkingdom.xml.gz", "unitedstates.xml.gz",
-    "france.xml.gz"
+    "portugal.xml.gz", "spain.xml.gz", "italy.xml.gz",
+    "unitedkingdom.xml.gz", "unitedstates.xml.gz", "france.xml.gz"
 ]
 
 EPGS = [
@@ -180,3 +179,4 @@ canais.sort(key=lambda x: (ord_p(x[0]), x[1]))
 totais = Counter(g for g, _, _, _, _ in canais)
 contadores = Counter()
 
+with open("ListaCompletaFinal.m3u", "w", encoding="utf-8") as f:
