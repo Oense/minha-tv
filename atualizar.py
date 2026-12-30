@@ -41,6 +41,7 @@ FONTES = [
     ("📺 TCL", AP + "tcl.m3u"), ("📺 LG Channels", AP + "lg.m3u"),
     ("📺 Vizio", AP + "vizio.m3u"), ("📺 Xiaomi TV+", AP + "xiaomi.m3u"),
     ("📺 DistroTV", AP + "distro.m3u"), ("📺 Redbox", AP + "redbox.m3u"),
+    ("🌍 Webcams", IO + "categories/travel.m3u"),
     ("🌍 Webcams", IO + "categories/outdoor.m3u")
 ]
 
@@ -71,7 +72,7 @@ NORM = {"Cape Verde":"Angola","Cabo Verde":"Angola","Czech Republic":"Czechia","
 DRM = ["fora tedio", "fora tédio", "shemaroo bollywood", "4fun.tv", "red bull tv"]
 TEMAS = ["Kids", "Movies", "Music", "Sports"]
 
-urls, nomes_radio_pt, canais, ordem = set(), set(), [], 0
+urls, urls_webcams, nomes_radio_pt, canais, ordem = set(), set(), set(), [], 0
 cab = f'#EXTM3U url-tvg="{GH}LITUATUI/M3UPT/main/EPG/epg-m3upt.xml.xz,{GH}LITUATUI/M3UPT/main/EPG/epg-locomotion.xml.xz"'
 
 for tag, url in FONTES:
@@ -91,7 +92,12 @@ for tag, url in FONTES:
                 elif ln: s_url = ln; j += 1; break
                 j += 1
             i = j
-            if not s_url or s_url in urls: continue
+            if not s_url: continue
+            if tag == "🌍 Webcams":
+                if s_url in urls_webcams: continue
+                urls_webcams.add(s_url)
+            else:
+                if s_url in urls: continue
             mg = re.search(r'group-title="([^"]*)"', l)
             go = mg.group(1).strip() if mg else ""
             nc = l.split(",")[-1].strip().lower()
@@ -117,12 +123,13 @@ for tag, url in FONTES:
                 pd = PAISES[mp.group(1)] if mp and mp.group(1) in PAISES else None
                 if ("eurosport 1" in nc or "eurosport 2" in nc) and (".pt" in tid or "portugal" in nc or "pt" in nc.split()): grp = "Portugal - TV"
                 elif "hype radio tv" in nc: grp = "Music"
-                elif tag == "🌍 Webcams": grp = tag
+                elif tag == "🌍 Webcams": grp = "🌍 Webcams"
                 elif tag.startswith("📺") or tag in TEMAS: grp = tag
                 elif tag == "AUTO": grp = pd or NORM.get(go) or (go if go in PAISES.values() else None)
                 else: grp = pd or tag
                 if not grp: continue
-            urls.add(s_url)
+            if tag != "🌍 Webcams":
+                urls.add(s_url)
             nl = re.sub(r'group-title="[^"]*"', f'group-title="{grp}"', l) if 'group-title="' in l else l.replace("#EXTINF:-1", f'#EXTINF:-1 group-title="{grp}"', 1)
             so = 21.1 if (grp=="Portugal - TV" and "canal 11" in nc) else (21.2 if (grp=="Portugal - TV" and "eurosport 1" in nc) else (21.3 if (grp=="Portugal - TV" and "eurosport 2" in nc) else ordem))
             canais.append((grp, so, nl, ex, s_url)); ordem += 1
