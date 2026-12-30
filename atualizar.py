@@ -8,6 +8,8 @@ TD = "https://www.tdtchannels." + "com/"
 RB = "https://api.radio-browser." + "info/m3u/stations/bycountry/"
 MJ = "https://i.mjh." + "nz/"
 ES = "https://epgshare01." + "online/epgshare01/epg_ripper_"
+OE = "https://www.open-epg." + "com/files/"
+MEU_GH = GH + "Oense/minha-tv/main/"
 
 FONTES = [
     ("PT", GH + "LITUATUI/M3UPT/main/M3U/M3UPT.m3u"),
@@ -74,24 +76,30 @@ NORM = {"Cape Verde":"Angola","Cabo Verde":"Angola","Czech Republic":"Czechia","
 DRM = ["fora tedio", "fora tédio", "shemaroo bollywood", "4fun.tv", "red bull tv"]
 TEMAS = ["Kids", "Movies", "Music", "Sports"]
 
+OPEN_EPGS = [
+    "portugal.xml.gz", "brazil.xml.gz", "spain.xml.gz", "argentina.xml.gz",
+    "mexico.xml.gz", "italy.xml.gz", "unitedkingdom.xml.gz", "unitedstates.xml.gz",
+    "france.xml.gz"
+]
+
 EPGS = [
     GH + "LITUATUI/M3UPT/main/EPG/epg-m3upt.xml.xz",
     TD + "epg/TV.xml.gz",
     MJ + "PlutoTV/all.xml.gz",
     MJ + "SamsungTVPlus/all.xml.gz",
     MJ + "Plex/all.xml.gz",
-    MJ + "Roku/all.xml.gz",
-    GH + "acidjesuz/EPGTalk/master/FreeTV_guide.xml.gz",
-    ES + "PT1.xml.gz",
-    ES + "BR1.xml.gz",
-    ES + "ES1.xml.gz",
-    ES + "IT1.xml.gz",
-    ES + "UK1.xml.gz",
-    ES + "US2.xml.gz",
-    ES + "FR1.xml.gz",
-    ES + "RAKUTEN1.xml.gz",
-    ES + "DISTROTV1.xml.gz"
+    ES + "RAKUTEN1.xml.gz"
 ]
+
+for nome_ficheiro in OPEN_EPGS:
+    local_name = "epg_" + nome_ficheiro
+    try:
+        req = urllib.request.Request(OE + nome_ficheiro, headers={'User-Agent': 'Mozilla/5.0'})
+        with urllib.request.urlopen(req, timeout=30) as r, open(local_name, "wb") as out_f:
+            out_f.write(r.read())
+    except Exception:
+        pass
+    EPGS.append(MEU_GH + local_name)
 
 urls, urls_webcams, nomes_radio_pt, canais, ordem = set(), set(), set(), [], 0
 cab = f'#EXTM3U url-tvg="{",".join(EPGS)}"'
@@ -172,11 +180,3 @@ canais.sort(key=lambda x: (ord_p(x[0]), x[1]))
 totais = Counter(g for g, _, _, _, _ in canais)
 contadores = Counter()
 
-with open("ListaCompletaFinal.m3u", "w", encoding="utf-8") as f:
-    f.write(cab + "\n")
-    for g, _, ext, ex, u in canais:
-        contadores[g] += 1
-        if "," in ext:
-            head, name = ext.rsplit(",", 1)
-            ext = f"{head},{contadores[g]}/{totais[g]} - {name.strip()}"
-        f.write(ext + "\n" + "".join(x + "\n" for x in ex) + u + "\n")
