@@ -40,7 +40,8 @@ FONTES = [
     ("📺 Plex", GH + "BuddyChewChew/app-m3u-generator/refs/heads/main/playlists/plex_all.m3u"),
     ("📺 TCL", AP + "tcl.m3u"), ("📺 LG Channels", AP + "lg.m3u"),
     ("📺 Vizio", AP + "vizio.m3u"), ("📺 Xiaomi TV+", AP + "xiaomi.m3u"),
-    ("📺 DistroTV", AP + "distro.m3u"), ("📺 Redbox", AP + "redbox.m3u")
+    ("📺 DistroTV", AP + "distro.m3u"), ("📺 Redbox", AP + "redbox.m3u"),
+    ("🌍 Webcams", IO + "categories/outdoor.m3u")
 ]
 
 PAISES = {
@@ -116,6 +117,7 @@ for tag, url in FONTES:
                 pd = PAISES[mp.group(1)] if mp and mp.group(1) in PAISES else None
                 if ("eurosport 1" in nc or "eurosport 2" in nc) and (".pt" in tid or "portugal" in nc or "pt" in nc.split()): grp = "Portugal - TV"
                 elif "hype radio tv" in nc: grp = "Music"
+                elif tag == "🌍 Webcams": grp = tag
                 elif tag.startswith("📺") or tag in TEMAS: grp = tag
                 elif tag == "AUTO": grp = pd or NORM.get(go) or (go if go in PAISES.values() else None)
                 else: grp = pd or tag
@@ -132,9 +134,10 @@ def ord_p(g):
     if g == "Portugal - Beachcam": return (2, g)
     if g == "Portugal - DRM test": return (3, g)
     if g == "Portugal": return (4, g)
-    if not g.startswith("📺") and g not in TEMAS: return (5, g.lower())
+    if not g.startswith("📺") and g not in TEMAS and g != "🌍 Webcams": return (5, g.lower())
     if g in TEMAS: return (6, g)
-    return (7, g)
+    if g.startswith("📺"): return (7, g)
+    return (8, g)
 
 canais.sort(key=lambda x: (ord_p(x[0]), x[1]))
 
