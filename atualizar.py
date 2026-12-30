@@ -85,13 +85,7 @@ EPGS = [
     ES + "IT1.xml.gz",
     ES + "UK1.xml.gz",
     ES + "US1.xml.gz",
-    ES + "FR1.xml.gz",
-    ES + "RAKUTEN1.xml.gz",
-    ES + "DISTROTV1.xml.gz",
-    ES + "LG1.xml.gz",
-    ES + "TCL1.xml.gz",
-    ES + "VIZIO1.xml.gz",
-    ES + "TUBI1.xml.gz"
+    ES + "FR1.xml.gz"
 ]
 
 urls, urls_webcams, nomes_radio_pt, canais, ordem = set(), set(), set(), [], 0
