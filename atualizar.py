@@ -1,4 +1,5 @@
 import re, urllib.request
+from collections import Counter
 
 GH = "https://raw.githubusercontent." + "com/"
 IO = "https://iptv-org.github." + "io/iptv/"
@@ -136,7 +137,15 @@ def ord_p(g):
     return (7, g)
 
 canais.sort(key=lambda x: (ord_p(x[0]), x[1]))
+
+totais = Counter(g for g, _, _, _, _ in canais)
+contadores = Counter()
+
 with open("ListaCompletaFinal.m3u", "w", encoding="utf-8") as f:
     f.write(cab + "\n")
-    for _, _, ext, ex, u in canais:
+    for g, _, ext, ex, u in canais:
+        contadores[g] += 1
+        if "," in ext:
+            head, name = ext.rsplit(",", 1)
+            ext = f"{head},{contadores[g]}/{totais[g]} - {name.strip()}"
         f.write(ext + "\n" + "".join(x + "\n" for x in ex) + u + "\n")
