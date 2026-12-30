@@ -35,13 +35,13 @@ PAISES={"af":"Afghanistan","al":"Albania","dz":"Algeria","ad":"Andorra","ao":"An
 NORM={"Cape Verde":"Angola","Cabo Verde":"Angola","Czech Republic":"Czechia","South Korea":"Japan","North Korea":"Japan","Puerto Rico":"Cuba","Kosovo":"Albania","Hong Kong":"China","Macao":"China","Portugal":"Portugal - DRM test"}
 DRM=["fora tedio","fora tédio","shemaroo bollywood","4fun.tv","red bull tv"]
 TEMAS=["Kids","Movies","Music","Sports"]
-OPEN_EPGS=["portugal.xml.gz","spain.xml.gz","italy.xml.gz","unitedkingdom.xml.gz","unitedstates.xml.gz","france.xml.gz"]
+OPEN_EPGS=["portugal.xml.gz","spain.xml.gz","france.xml.gz"]
 
 EPGS=[
-GH+"LITUATUI/M3UPT/main/EPG/epg-m3upt.xml.xz",TD+"epg/TV.xml.gz",MJ+"PlutoTV/all.xml.gz",MJ+"SamsungTVPlus/all.xml.gz",
-MJ+"Plex/all.xml.gz",MJ+"Roku/all.xml.gz",GH+"BuddyChewChew/tubi-scraper/refs/heads/main/tubi_epg.xml",
+GH+"LITUATUI/M3UPT/main/EPG/epg-m3upt.xml.xz",TD+"epg/TV.xml.gz",MJ+"PlutoTV/all.xml.gz",MJ+"Roku/all.xml.gz",
+GH+"BuddyChewChew/tubi-scraper/refs/heads/main/tubi_epg.xml",
 GH+"BuddyChewChew/xumo-playlist-generator/refs/heads/main/playlists/xumo_epg.xml.gz",ES+"RAKUTEN1.xml.gz",
-ES+"PLEX1.xml.gz",ES+"DISTROTV1.xml.gz",ES+"PT1.xml.gz",ES+"BR1.xml.gz",ES+"ES1.xml.gz",ES+"AR1.xml.gz",
+ES+"PLEX1.xml.gz",ES+"PT1.xml.gz",ES+"BR1.xml.gz",ES+"ES1.xml.gz",ES+"AR1.xml.gz",
 ES+"MX1.xml.gz",ES+"UK1.xml.gz",ES+"US2.xml.gz",ES+"US_LOCALS1.xml.gz",ES+"IT1.xml.gz",ES+"FR1.xml.gz"
 ]
 
