@@ -6,7 +6,10 @@ IO="https://iptv-org.github."+"io/iptv/"
 AP="https://www.apsattv."+"com/"
 TD="https://www.tdtchannels."+"com/"
 RB="https://api.radio-browser."+"info/m3u/stations/bycountry/"
+MJ="https://i.mjh."+"nz/"
 ES="https://epgshare01."+"online/epgshare01/epg_ripper_"
+OE="https://"+".".join(["www","open-epg","com"])+"/files/"
+MEU_GH=GH+"Oense/minha-tv/main/"
 
 FONTES=[
 ("PT",GH+"LITUATUI/M3UPT/main/M3U/M3UPT.m3u"),("Portugal - Radios",GH+"AlonDrilich/radio-playlists/main/countries/pt.m3u"),
@@ -32,12 +35,19 @@ PAISES={"af":"Afghanistan","al":"Albania","dz":"Algeria","ad":"Andorra","ao":"An
 NORM={"Cape Verde":"Angola","Cabo Verde":"Angola","Czech Republic":"Czechia","South Korea":"Japan","North Korea":"Japan","Puerto Rico":"Cuba","Kosovo":"Albania","Hong Kong":"China","Macao":"China","Portugal":"Portugal - DRM test"}
 DRM=["fora tedio","fora tédio","shemaroo bollywood","4fun.tv","red bull tv"]
 TEMAS=["Kids","Movies","Music","Sports"]
+OPEN_EPGS=["italy.xml.gz","unitedkingdom.xml.gz","unitedstates.xml.gz","france.xml.gz"]
 
 EPGS=[
 GH+"LITUATUI/M3UPT/main/EPG/epg-m3upt.xml.xz",TD+"epg/TV.xml.gz",
-ES+"RAKUTEN1.xml.gz",ES+"CO1.xml.gz",ES+"CL1.xml.gz",
-ES+"US1.xml.gz",ES+"US2.xml.gz",ES+"CA2.xml.gz",ES+"AU1.xml.gz",ES+"NZ1.xml.gz",ES+"IT1.xml.gz"
+MJ+"PlutoTV/all.xml.gz",MJ+"SamsungTVPlus/all.xml.gz",MJ+"Plex/all.xml.gz",ES+"RAKUTEN1.xml.gz"
 ]
+
+for f in OPEN_EPGS:
+    ln="epg_"+f
+    try:
+        with urllib.request.urlopen(urllib.request.Request(OE+f,headers={'User-Agent':'Mozilla/5.0'}),timeout=30) as r,open(ln,"wb") as o:o.write(r.read())
+    except Exception:pass
+    EPGS.append(MEU_GH+ln)
 
 urls,urls_webcams,nomes_radio_pt,canais,ordem=set(),set(),set(),[],0
 cab=f'#EXTM3U url-tvg="{",".join(EPGS)}"'
