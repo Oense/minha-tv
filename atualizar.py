@@ -6,6 +6,7 @@ IO = "https://iptv-org.github." + "io/iptv/"
 AP = "https://www.apsattv." + "com/"
 TD = "https://www.tdtchannels." + "com/"
 RB = "https://api.radio-browser." + "info/m3u/stations/bycountry/"
+MJ = "https://i.mjh." + "nz/"
 
 FONTES = [
     ("PT", GH + "LITUATUI/M3UPT/main/M3U/M3UPT.m3u"),
@@ -72,8 +73,19 @@ NORM = {"Cape Verde":"Angola","Cabo Verde":"Angola","Czech Republic":"Czechia","
 DRM = ["fora tedio", "fora tédio", "shemaroo bollywood", "4fun.tv", "red bull tv"]
 TEMAS = ["Kids", "Movies", "Music", "Sports"]
 
+EPGS = [
+    GH + "LITUATUI/M3UPT/main/EPG/epg-m3upt.xml.xz",
+    GH + "LITUATUI/M3UPT/main/EPG/epg-locomotion.xml.xz",
+    TD + "epg/TV.xml.gz",
+    MJ + "PlutoTV/all.xml.gz",
+    MJ + "SamsungTVPlus/all.xml.gz",
+    MJ + "Plex/all.xml.gz",
+    MJ + "Roku/all.xml.gz",
+    GH + "BuddyChewChew/xumo-playlist-generator/main/playlists/xumo_epg.xml.gz"
+]
+
 urls, urls_webcams, nomes_radio_pt, canais, ordem = set(), set(), set(), [], 0
-cab = f'#EXTM3U url-tvg="{GH}LITUATUI/M3UPT/main/EPG/epg-m3upt.xml.xz,{GH}LITUATUI/M3UPT/main/EPG/epg-locomotion.xml.xz"'
+cab = f'#EXTM3U url-tvg="{",".join(EPGS)}"'
 
 for tag, url in FONTES:
     try:
