@@ -34,9 +34,8 @@ DRM=["fora tedio","fora tédio","shemaroo bollywood","4fun.tv","red bull tv"]
 TEMAS=["Kids","Movies","Music","Sports"]
 
 EPGS=[
-ES+"PT1.xml.gz",TD+"epg/TV.xml.gz",
-GH+"BuddyChewChew/xumo-playlist-generator/refs/heads/main/playlists/xumo_epg.xml.gz",
-ES+"RAKUTEN1.xml.gz",ES+"CO1.xml.gz",ES+"CL1.xml.gz",ES+"VE1.xml.gz",
+GH+"LITUATUI/M3UPT/main/EPG/epg-m3upt.xml.xz",TD+"epg/TV.xml.gz",
+ES+"RAKUTEN1.xml.gz",ES+"CO1.xml.gz",ES+"CL1.xml.gz",
 ES+"US1.xml.gz",ES+"US2.xml.gz",ES+"CA2.xml.gz",ES+"AU1.xml.gz",ES+"NZ1.xml.gz",ES+"IT1.xml.gz"
 ]
 
