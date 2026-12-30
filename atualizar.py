@@ -76,10 +76,7 @@ NORM = {"Cape Verde":"Angola","Cabo Verde":"Angola","Czech Republic":"Czechia","
 DRM = ["fora tedio", "fora tédio", "shemaroo bollywood", "4fun.tv", "red bull tv"]
 TEMAS = ["Kids", "Movies", "Music", "Sports"]
 
-OPEN_EPGS = [
-    OPEN_EPGS = [
-    "italy.xml.gz", "unitedkingdom.xml.gz", "unitedstates.xml.gz", "france.xml.gz"
-]
+OPEN_EPGS = ["italy.xml.gz", "unitedkingdom.xml.gz", "unitedstates.xml.gz", "france.xml.gz"]
 
 EPGS = [
     GH + "LITUATUI/M3UPT/main/EPG/epg-m3upt.xml.xz",
@@ -175,8 +172,7 @@ def ord_p(g):
     return (8, g)
 
 canais.sort(key=lambda x: (ord_p(x[0]), x[1]))
-
 totais = Counter(g for g, _, _, _, _ in canais)
 contadores = Counter()
-
 open("ListaCompletaFinal.m3u", "w", encoding="utf-8").write(cab + "\n" + "".join((f'{ext.rsplit(",", 1)[0]},{contadores.update([g]) or contadores[g]}/{totais[g]} - {ext.rsplit(",", 1)[1].strip()}' if "," in ext else ext) + "\n" + "".join(x + "\n" for x in ex) + u + "\n" for g, _, ext, ex, u in canais))
+
