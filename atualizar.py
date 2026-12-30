@@ -7,7 +7,7 @@ AP = "https://www.apsattv." + "com/"
 TD = "https://www.tdtchannels." + "com/"
 RB = "https://api.radio-browser." + "info/m3u/stations/bycountry/"
 MJ = "https://i.mjh." + "nz/"
-ES = GH + "epgshare01/share01/master/epg_ripper_"
+ES = "https://epgshare01." + "online/epgshare01/epg_ripper_"
 
 FONTES = [
     ("PT", GH + "LITUATUI/M3UPT/main/M3U/M3UPT.m3u"),
@@ -81,11 +81,16 @@ EPGS = [
     MJ + "SamsungTVPlus/all.xml.gz",
     MJ + "Plex/all.xml.gz",
     MJ + "Roku/all.xml.gz",
-    GH + "BuddyChewChew/xumo-playlist-generator/main/playlists/xumo_epg.xml.gz",
+    GH + "acidjesuz/EPGTalk/master/FreeTV_guide.xml.gz",
+    ES + "PT1.xml.gz",
+    ES + "BR1.xml.gz",
+    ES + "ES1.xml.gz",
     ES + "IT1.xml.gz",
     ES + "UK1.xml.gz",
-    ES + "US1.xml.gz",
-    ES + "FR1.xml.gz"
+    ES + "US2.xml.gz",
+    ES + "FR1.xml.gz",
+    ES + "RAKUTEN1.xml.gz",
+    ES + "DISTROTV1.xml.gz"
 ]
 
 urls, urls_webcams, nomes_radio_pt, canais, ordem = set(), set(), set(), [], 0
