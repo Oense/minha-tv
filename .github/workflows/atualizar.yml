@@ -17,10 +17,10 @@ jobs:
       - name: Correr script atualizar.py
         run: python3 atualizar.py
 
-      - name: Guardar ListaCompletaFinal.m3u atualizada
+      - name: Guardar ListaCompletaFinal.m3u e EPGs atualizados
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@https://github.com"
-          git add ListaCompletaFinal.m3u
-          git commit -m "Atualizacao automatica da lista de TV" || exit 0
+          git add ListaCompletaFinal.m3u *.xml.gz
+          git commit -m "Atualizacao automatica da lista de TV e EPG" || exit 0
           git push
