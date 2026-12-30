@@ -1,4 +1,4 @@
-import re, urllib.request
+import os, re, urllib.request
 from collections import Counter
 
 GH="https://raw.githubusercontent."+"com/"
@@ -35,20 +35,22 @@ PAISES={"af":"Afghanistan","al":"Albania","dz":"Algeria","ad":"Andorra","ao":"An
 NORM={"Cape Verde":"Angola","Cabo Verde":"Angola","Czech Republic":"Czechia","South Korea":"Japan","North Korea":"Japan","Puerto Rico":"Cuba","Kosovo":"Albania","Hong Kong":"China","Macao":"China","Portugal":"Portugal - DRM test"}
 DRM=["fora tedio","fora tédio","shemaroo bollywood","4fun.tv","red bull tv"]
 TEMAS=["Kids","Movies","Music","Sports"]
-OPEN_EPGS=["spain.xml.gz","italy.xml.gz","unitedkingdom.xml.gz","unitedstates.xml.gz","france.xml.gz"]
+OPEN_EPGS=["spain.xml.gz","italy.xml.gz","unitedkingdom.xml.gz","unitedstates.xml.gz","france.xml.gz","canada.xml.gz","australia.xml.gz"]
 
 EPGS=[
 GH+"LITUATUI/M3UPT/main/EPG/epg-m3upt.xml.xz",TD+"epg/TV.xml.gz",MJ+"PlutoTV/all.xml.gz",
-MJ+"Plex/all.xml.gz",ES+"RAKUTEN1.xml.gz",ES+"BR1.xml.gz",ES+"ES1.xml.gz",
-ES+"UK1.xml.gz",ES+"US2.xml.gz",ES+"US_LOCALS1.xml.gz"
+MJ+"SamsungTVPlus/all.xml.gz",MJ+"Plex/all.xml.gz",ES+"RAKUTEN1.xml.gz",ES+"PLEX1.xml.gz",ES+"DISTROTV1.xml.gz",
+ES+"BR1.xml.gz",ES+"ES1.xml.gz",ES+"CO1.xml.gz",ES+"CL1.xml.gz",ES+"PE1.xml.gz",ES+"VE1.xml.gz",ES+"EC1.xml.gz",
+ES+"UK1.xml.gz",ES+"US2.xml.gz",ES+"US_LOCALS1.xml.gz",ES+"CA1.xml.gz",ES+"AU1.xml.gz",ES+"NZ1.xml.gz",ES+"IE1.xml.gz"
 ]
 
 for f in OPEN_EPGS:
     ln="epg_"+f
     try:
-        with urllib.request.urlopen(urllib.request.Request(OE+f,headers={'User-Agent':'Mozilla/5.0'}),timeout=30) as r,open(ln,"wb") as o:o.write(r.read())
+        dados=urllib.request.urlopen(urllib.request.Request(OE+f,headers={'User-Agent':'Mozilla/5.0'}),timeout=30).read()
+        if len(dados)>5000:open(ln,"wb").write(dados)
     except Exception:pass
-    EPGS.append(MEU_GH+ln)
+    if os.path.exists(ln) and os.path.getsize(ln)>5000:EPGS.append(MEU_GH+ln)
 
 urls,urls_webcams,nomes_radio_pt,canais,ordem=set(),set(),set(),[],0
 cab=f'#EXTM3U url-tvg="{",".join(EPGS)}"'
