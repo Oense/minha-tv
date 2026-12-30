@@ -179,12 +179,4 @@ canais.sort(key=lambda x: (ord_p(x[0]), x[1]))
 totais = Counter(g for g, _, _, _, _ in canais)
 contadores = Counter()
 
-with open("ListaCompletaFinal.m3u", "w", encoding="utf-8") as f:
-with open("ListaCompletaFinal.m3u", "w", encoding="utf-8") as f:
-    f.write(cab + "\n")
-    for g, _, ext, ex, u in canais:
-        contadores[g] += 1
-        if "," in ext:
-            head, name = ext.rsplit(",", 1)
-            ext = f"{head},{contadores[g]}/{totais[g]} - {name.strip()}"
-        f.write(ext + "\n" + "".join(x + "\n" for x in ex) + u + "\n")
+open("ListaCompletaFinal.m3u", "w", encoding="utf-8").write(cab + "\n" + "".join((f'{ext.rsplit(",", 1)[0]},{contadores.update([g]) or contadores[g]}/{totais[g]} - {ext.rsplit(",", 1)[1].strip()}' if "," in ext else ext) + "\n" + "".join(x + "\n" for x in ex) + u + "\n" for g, _, ext, ex, u in canais))
