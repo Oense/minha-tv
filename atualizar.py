@@ -37,10 +37,10 @@ TEMAS=["Kids","Movies","Music","Sports"]
 EPGS=[
 GH+"LITUATUI/M3UPT/main/EPG/epg-m3upt.xml.xz",TD+"epg/TV.xml.gz",
 MJ+"SamsungTVPlus/all.xml.gz",MJ+"Plex/all.xml.gz",
-ES+"DISTROTV1.xml.gz",ES+"PLUTOTV1.xml.gz",ES+"ROKU1.xml.gz",ES+"TUBI1.xml.gz",ES+"XUMO1.xml.gz",
-ES+"ES1.xml.gz",ES+"CO1.xml.gz",ES+"CL1.xml.gz",ES+"PE1.xml.gz",ES+"VE1.xml.gz",ES+"EC1.xml.gz",
-ES+"UK1.xml.gz",ES+"US1.xml.gz",ES+"CA2.xml.gz",ES+"AU1.xml.gz",ES+"NZ1.xml.gz",
-ES+"IT1.xml.gz",ES+"DE1.xml.gz",ES+"NL1.xml.gz"
+GH+"BuddyChewChew/xumo-playlist-generator/refs/heads/main/playlists/xumo_epg.xml.gz",
+ES+"RAKUTEN1.xml.gz",ES+"DISTROTV1.xml.gz",ES+"ES1.xml.gz",
+ES+"CO1.xml.gz",ES+"CL1.xml.gz",ES+"VE1.xml.gz",ES+"EC1.xml.gz",
+ES+"UK1.xml.gz",ES+"CA2.xml.gz",ES+"AU1.xml.gz",ES+"NZ1.xml.gz",ES+"IT1.xml.gz"
 ]
 
 urls,urls_webcams,nomes_radio_pt,canais,ordem=set(),set(),set(),[],0
