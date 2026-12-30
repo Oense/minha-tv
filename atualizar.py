@@ -77,8 +77,8 @@ DRM = ["fora tedio", "fora tédio", "shemaroo bollywood", "4fun.tv", "red bull t
 TEMAS = ["Kids", "Movies", "Music", "Sports"]
 
 OPEN_EPGS = [
-    "portugal.xml.gz", "spain.xml.gz", "italy.xml.gz",
-    "unitedkingdom.xml.gz", "unitedstates.xml.gz", "france.xml.gz"
+    OPEN_EPGS = [
+    "italy.xml.gz", "unitedkingdom.xml.gz", "unitedstates.xml.gz", "france.xml.gz"
 ]
 
 EPGS = [
