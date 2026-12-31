@@ -1,6 +1,5 @@
-import os, re, urllib.request
+import os,re,urllib.request
 from collections import Counter
-
 GH="https://raw.githubusercontent."+"com/"
 IO="https://iptv-org.github."+"io/iptv/"
 AP="https://www.apsattv."+"com/"
@@ -10,44 +9,13 @@ MJ="https://i.mjh."+"nz/"
 ES="https://epgshare01."+"online/epgshare01/epg_ripper_"
 OE="https://"+".".join(["www","open-epg","com"])+"/files/"
 MEU_GH=GH+"Oense/minha-tv/main/"
-
-FONTES=[
-("PT",GH+"LITUATUI/M3UPT/main/M3U/M3UPT.m3u"),("Portugal - Radios",GH+"AlonDrilich/radio-playlists/main/countries/pt.m3u"),
-("Portugal - Radios",GH+"junguler/m3u-radio-music-playlists/main/---county---/Portugal.m3u"),("Portugal - Radios",RB+"portugal"),
-("Kids",IO+"categories/kids.m3u"),("Movies",IO+"categories/movies.m3u"),("Movies",IO+"categories/documentary.m3u"),
-("Music",IO+"categories/music.m3u"),("Sports",IO+"categories/sports.m3u"),("Sports",IO+"categories/auto.m3u"),
-("AUTO",GH+"Free-TV/IPTV/master/playlist.m3u8"),("AUTO",IO+"index.country.m3u"),("Spain",TD+"lists/tv.m3u"),
-("📺 Rakuten TV",AP+"rakuten_es.m3u"),("Italy",IO+"languages/ita.m3u"),("📺 Rakuten TV",AP+"rakuten_it.m3u"),
-("AUTO",IO+"regions/eur.m3u"),("Brazil",IO+"countries/br.m3u"),("AUTO",IO+"regions/hispam.m3u"),
-("AUTO",IO+"languages/spa.m3u"),("Peru",IO+"countries/pe.m3u"),("United Kingdom",IO+"countries/uk.m3u"),
-("📺 Rakuten TV",AP+"rakuten_uk.m3u"),("United States",IO+"countries/us.m3u"),
-("📺 Xumo",GH+"BuddyChewChew/xumo-playlist-generator/refs/heads/main/playlists/xumo_playlist.m3u"),
-("📺 Roku",GH+"BuddyChewChew/app-m3u-generator/refs/heads/main/playlists/roku_all.m3u"),
-("📺 Tubi",GH+"BuddyChewChew/app-m3u-generator/refs/heads/main/playlists/tubi_all.m3u"),
-("📺 Pluto TV",GH+"BuddyChewChew/pluto/refs/heads/main/pluto_all.m3u"),
-("📺 Samsung TV Plus",GH+"BuddyChewChew/app-m3u-generator/refs/heads/main/playlists/samsungtvplus_all.m3u"),
-("📺 Plex",GH+"BuddyChewChew/app-m3u-generator/refs/heads/main/playlists/plex_all.m3u"),
-("📺 TCL",AP+"tcl.m3u"),("📺 LG Channels",AP+"lg.m3u"),("📺 Vizio",AP+"vizio.m3u"),("📺 Xiaomi TV+",AP+"xiaomi.m3u"),
-("📺 DistroTV",AP+"distro.m3u"),("📺 Redbox",AP+"redbox.m3u"),("🌍 Webcams",IO+"categories/travel.m3u"),("🌍 Webcams",IO+"categories/outdoor.m3u")
-]
-
+FONTES=[("PT",GH+"LITUATUI/M3UPT/main/M3U/M3UPT.m3u"),("Portugal - Radios",GH+"AlonDrilich/radio-playlists/main/countries/pt.m3u"),("Portugal - Radios",GH+"junguler/m3u-radio-music-playlists/main/---county---/Portugal.m3u"),("Portugal - Radios",RB+"portugal"),("Kids",IO+"categories/kids.m3u"),("Movies",IO+"categories/movies.m3u"),("Movies",IO+"categories/documentary.m3u"),("Music",IO+"categories/music.m3u"),("Sports",IO+"categories/sports.m3u"),("Sports",IO+"categories/auto.m3u"),("AUTO",GH+"Free-TV/IPTV/master/playlist.m3u8"),("AUTO",IO+"index.country.m3u"),("Spain",TD+"lists/tv.m3u"),("📺 Rakuten TV",AP+"rakuten_es.m3u"),("Italy",IO+"languages/ita.m3u"),("📺 Rakuten TV",AP+"rakuten_it.m3u"),("France",IO+"languages/fra.m3u"),("📺 Rakuten TV",AP+"rakuten_fr.m3u"),("AUTO",IO+"regions/eur.m3u"),("Brazil",IO+"countries/br.m3u"),("AUTO",IO+"regions/hispam.m3u"),("AUTO",IO+"languages/spa.m3u"),("Peru",IO+"countries/pe.m3u"),("Chile",IO+"countries/cl.m3u"),("United Kingdom",IO+"countries/uk.m3u"),("📺 Rakuten TV",AP+"rakuten_uk.m3u"),("United States",IO+"countries/us.m3u"),("📺 Xumo",GH+"BuddyChewChew/xumo-playlist-generator/refs/heads/main/playlists/xumo_playlist.m3u"),("📺 Roku",GH+"BuddyChewChew/app-m3u-generator/refs/heads/main/playlists/roku_all.m3u"),("📺 Tubi",GH+"BuddyChewChew/app-m3u-generator/refs/heads/main/playlists/tubi_all.m3u"),("📺 Pluto TV",GH+"BuddyChewChew/pluto/refs/heads/main/pluto_all.m3u"),("📺 Samsung TV Plus",GH+"BuddyChewChew/app-m3u-generator/refs/heads/main/playlists/samsungtvplus_all.m3u"),("📺 Plex",GH+"BuddyChewChew/app-m3u-generator/refs/heads/main/playlists/plex_all.m3u"),("📺 TCL",AP+"tcl.m3u"),("📺 LG Channels",AP+"lg.m3u"),("📺 Vizio",AP+"vizio.m3u"),("📺 Xiaomi TV+",AP+"xiaomi.m3u"),("📺 DistroTV",AP+"distro.m3u"),("📺 Redbox",AP+"redbox.m3u"),("🌍 Webcams",IO+"categories/travel.m3u"),("🌍 Webcams",IO+"categories/outdoor.m3u")]
 PAISES={"af":"Afghanistan","al":"Albania","dz":"Algeria","ad":"Andorra","ao":"Angola","ar":"Argentina","am":"Armenia","au":"Australia","at":"Austria","az":"Azerbaijan","bh":"Bahrain","bd":"Bangladesh","by":"Belarus","be":"Belgium","bo":"Bolivia","ba":"Bosnia and Herzegovina","br":"Brazil","bg":"Bulgaria","kh":"Cambodia","cm":"Cameroon","ca":"Canada","cv":"Angola","cl":"Chile","cn":"China","co":"Colombia","cr":"Costa Rica","hr":"Croatia","cu":"Cuba","cy":"Cyprus","cz":"Czechia","dk":"Denmark","do":"Dominican Republic","ec":"Ecuador","eg":"Egypt","sv":"El Salvador","ee":"Estonia","et":"Ethiopia","fi":"Finland","fr":"France","ge":"Georgia","de":"Germany","gh":"Ghana","gr":"Greece","gt":"Guatemala","hn":"Honduras","hk":"China","hu":"Hungary","is":"Iceland","in":"India","id":"Indonesia","ir":"Iran","iq":"Iraq","ie":"Ireland","il":"Israel","it":"Italy","jm":"Jamaica","jp":"Japan","jo":"Jordan","kz":"Kazakhstan","ke":"Kenya","xk":"Albania","kw":"Kuwait","kg":"Kyrgyzstan","la":"Laos","lv":"Latvia","lb":"Lebanon","ly":"Libya","lt":"Lithuania","lu":"Luxembourg","mo":"China","my":"Malaysia","mt":"Malta","mx":"Mexico","md":"Moldova","mc":"Monaco","mn":"Mongolia","me":"Montenegro","ma":"Morocco","mz":"Mozambique","mm":"Myanmar","np":"Nepal","nl":"Netherlands","nz":"New Zealand","ni":"Nicaragua","ng":"Nigeria","kp":"Japan","mk":"North Macedonia","no":"Norway","om":"Oman","pk":"Pakistan","ps":"Palestine","pa":"Panama","py":"Paraguay","pe":"Peru","ph":"Philippines","pl":"Poland","pt":"Portugal - DRM test","pr":"Cuba","qa":"Qatar","ro":"Romania","ru":"Russia","sa":"Saudi Arabia","sn":"Senegal","rs":"Serbia","sg":"Singapore","sk":"Slovakia","si":"Slovenia","za":"South Africa","kr":"Japan","es":"Spain","lk":"Sri Lanka","se":"Sweden","ch":"Switzerland","sy":"Syria","tw":"Taiwan","th":"Thailand","tn":"Tunisia","tr":"Turkey","ua":"Ukraine","ae":"United Arab Emirates","uk":"United Kingdom","gb":"United Kingdom","us":"United States","uy":"Uruguay","uz":"Uzbekistan","ve":"Venezuela","vn":"Vietnam"}
 NORM={"Cape Verde":"Angola","Cabo Verde":"Angola","Czech Republic":"Czechia","South Korea":"Japan","North Korea":"Japan","Puerto Rico":"Cuba","Kosovo":"Albania","Hong Kong":"China","Macao":"China","Portugal":"Portugal - DRM test"}
 DRM=["fora tedio","fora tédio","shemaroo bollywood","4fun.tv","red bull tv"]
 TEMAS=["Kids","Movies","Music","Sports"]
-
-ESPELHOS_TOPO={
-"epg_cl1.xml.gz":ES+"CL1.xml.gz","epg_nz1.xml.gz":ES+"NZ1.xml.gz","epg_au1.xml.gz":ES+"AU1.xml.gz",
-"epg_ca2.xml.gz":ES+"CA2.xml.gz","epg_xumo.xml.gz":MJ+"Xumo/all.xml.gz","epg_rakuten.xml.gz":ES+"RAKUTEN1.xml.gz",
-"epg_lg.xml.gz":ES+"LG1.xml.gz"
-}
-
-ESPELHOS_GRANDES={
-"epg_tdt.xml.gz":TD+"epg/TV.xml.gz","epg_pluto.xml.gz":MJ+"PlutoTV/all.xml.gz","epg_samsung.xml.gz":MJ+"SamsungTVPlus/all.xml.gz",
-"epg_plex.xml.gz":MJ+"Plex/all.xml.gz","epg_distro.xml.gz":MJ+"DistroTV/all.xml.gz","epg_italy.xml.gz":OE+"italy.xml.gz",
-"epg_unitedkingdom.xml.gz":OE+"unitedkingdom.xml.gz","epg_unitedstates.xml.gz":OE+"unitedstates.xml.gz","epg_france.xml.gz":OE+"france.xml.gz"
-}
-
+ESPELHOS_TOPO={"epg_cl1.xml.gz":ES+"CL1.xml.gz","epg_nz1.xml.gz":ES+"NZ1.xml.gz","epg_au1.xml.gz":ES+"AU1.xml.gz","epg_ca2.xml.gz":ES+"CA2.xml.gz","epg_xumo.xml.gz":MJ+"Xumo/all.xml.gz","epg_rakuten.xml.gz":ES+"RAKUTEN1.xml.gz","epg_lg.xml.gz":ES+"LG1.xml.gz"}
+ESPELHOS_GRANDES={"epg_tdt.xml.gz":TD+"epg/TV.xml.gz","epg_pluto.xml.gz":MJ+"PlutoTV/all.xml.gz","epg_samsung.xml.gz":MJ+"SamsungTVPlus/all.xml.gz","epg_plex.xml.gz":MJ+"Plex/all.xml.gz","epg_distro.xml.gz":MJ+"DistroTV/all.xml.gz","epg_italy.xml.gz":OE+"italy.xml.gz","epg_unitedkingdom.xml.gz":OE+"unitedkingdom.xml.gz","epg_unitedstates.xml.gz":OE+"unitedstates.xml.gz","epg_france.xml.gz":OE+"france.xml.gz"}
 EPGS=[]
 for dic in (ESPELHOS_TOPO,ESPELHOS_GRANDES):
     for ln,u_epg in dic.items():
@@ -57,10 +25,8 @@ for dic in (ESPELHOS_TOPO,ESPELHOS_GRANDES):
         except Exception:pass
         if os.path.exists(ln) and os.path.getsize(ln)>5000:EPGS.append(MEU_GH+ln)
     if dic is ESPELHOS_TOPO:EPGS.append(GH+"LITUATUI/M3UPT/main/EPG/epg-m3upt.xml.xz")
-
 urls,urls_webcams,nomes_radio_pt,canais,ordem=set(),set(),set(),[],0
 cab=f'#EXTM3U url-tvg="{",".join(EPGS)}"'
-
 for tag,url in FONTES:
     try:linhas=urllib.request.urlopen(urllib.request.Request(url,headers={'User-Agent':'Mozilla/5.0'}),timeout=25).read().decode('utf-8',errors='ignore').splitlines()
     except Exception:continue
@@ -114,7 +80,6 @@ for tag,url in FONTES:
             so=21.1 if (grp=="Portugal - TV" and "canal 11" in nc) else (21.2 if (grp=="Portugal - TV" and "eurosport 1" in nc) else (21.3 if (grp=="Portugal - TV" and "eurosport 2" in nc) else ordem))
             canais.append((grp,so,nl,ex,s_url));ordem+=1
         else:i+=1
-
 ORD_PT={"Portugal - TV":0,"Portugal - Radios":1,"Portugal - Beachcam":2,"Portugal - DRM test":3,"Portugal":4}
 def ord_p(g):
     if g in ORD_PT:return (ORD_PT[g],g)
@@ -122,15 +87,17 @@ def ord_p(g):
     if g.startswith("📺"):return (7,g)
     if g=="🌍 Webcams":return (8,g)
     return (5,g.lower())
-
 canais.sort(key=lambda item:(ord_p(item[0]),item[1]))
 totais=Counter(g for g,_,_,_,_ in canais)
 contadores=Counter()
-linhas_finais=[cab+"\n"]
-for g,_,ext,ex,u in canais:
-    contadores[g]+=1
-    if "," in ext:
-        p1,p2=ext.rsplit(",",1)
-        ext=f"{p1},{contadores[g]}/{totais[g]} - {p2.strip()}"
-    linhas_finais.append(ext+"\n"+"".join(x+"\n" for x in ex)+u+"\n")
-open("ListaCompletaFinal.m3u","w",encoding="utf-8").write("".join(linhas_finais))
+with open("ListaCompletaFinal.m3u","w",encoding="utf-8") as out:
+    out.write(cab+"\n")
+    for g,_,ext,ex,u in canais:
+        contadores[g]+=1
+        if "," in ext:
+            p1,p2=ext.rsplit(",",1)
+            ext=f"{p1},{contadores[g]}/{totais[g]} - {p2.strip()}"
+        out.write(ext+"\n")
+        for x in ex:
+            out.write(x+"\n")
+        out.write(u+"\n")
