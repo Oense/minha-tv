@@ -1,8 +1,6 @@
 import gzip, lzma, re, urllib.request
 
 GH = "https://raw.githubusercontent." + "com/"
-TD = "https://www.tdtchannels." + "com/"
-MJ = "https://i.mjh." + "nz/"
 ES = "https://epgshare01." + "online/epgshare01/epg_ripper_"
 OE = "https://" + ".".join(["www", "open-epg", "com"]) + "/files/"
 
@@ -10,28 +8,51 @@ with open("ListaCompletaFinal.m3u", encoding="utf-8") as f:
     ids_lista = set(re.findall(r'tvg-id="([^"]+)"', f.read(), re.I))
 
 CANDIDATOS = [
-    ("M3UPT", GH + "LITUATUI/M3UPT/main/EPG/epg-m3upt.xml.xz"),
-    ("TDT Spain", TD + "epg/TV.xml.gz"),
-    ("PlutoTV i.mjh", MJ + "PlutoTV/all.xml.gz"),
-    ("Samsung i.mjh", MJ + "SamsungTVPlus/all.xml.gz"),
-    ("Plex i.mjh", MJ + "Plex/all.xml.gz"),
-    ("DistroTV i.mjh", MJ + "DistroTV/all.xml.gz"),
-    ("Xumo i.mjh", MJ + "Xumo/all.xml.gz"),
-    ("PLUTO1", ES + "PLUTO1.xml.gz"),
-    ("DISTROTV1", ES + "DISTROTV1.xml.gz"),
-    ("RAKUTEN1", ES + "RAKUTEN1.xml.gz"),
-    ("PLEX1", ES + "PLEX1.xml.gz"),
-    ("LG1", ES + "LG1.xml.gz"),
-    ("UK1", ES + "UK1.xml.gz"),
-    ("US2", ES + "US2.xml.gz"),
-    ("CA2", ES + "CA2.xml.gz"),
-    ("AU1", ES + "AU1.xml.gz"),
-    ("IT1", ES + "IT1.xml.gz"),
-    ("ES1", ES + "ES1.xml.gz"),
-    ("OpenEPG IT", OE + "italy.xml.gz"),
-    ("OpenEPG UK", OE + "unitedkingdom.xml.gz"),
-    ("OpenEPG US", OE + "unitedstates.xml.gz"),
-    ("OpenEPG FR", OE + "france.xml.gz"),
+    ("US1", ES + "US1.xml.gz"),
+    ("US_LOCALS1", ES + "US_LOCALS1.xml.gz"),
+    ("US_SPORTS1", ES + "US_SPORTS1.xml.gz"),
+    ("FANDUEL1", ES + "FANDUEL1.xml.gz"),
+    ("DIRTV1", ES + "DIRTV1.xml.gz"),
+    ("ROKU1", ES + "ROKU1.xml.gz"),
+    ("ROKU2", ES + "ROKU2.xml.gz"),
+    ("TUBI1", ES + "TUBI1.xml.gz"),
+    ("TUBI2", ES + "TUBI2.xml.gz"),
+    ("XUMO1", ES + "XUMO1.xml.gz"),
+    ("Xumo Buddy", GH + "BuddyChewChew/xumo-playlist-generator/refs/heads/main/playlists/xumo_epg.xml.gz"),
+    ("Roku Buddy", GH + "BuddyChewChew/app-m3u-generator/refs/heads/main/playlists/roku_epg.xml.gz"),
+    ("Tubi Buddy", GH + "BuddyChewChew/app-m3u-generator/refs/heads/main/playlists/tubi_epg.xml.gz"),
+    ("Pluto Buddy", GH + "BuddyChewChew/pluto/refs/heads/main/pluto_epg.xml.gz"),
+    ("Samsung Buddy", GH + "BuddyChewChew/app-m3u-generator/refs/heads/main/playlists/samsungtvplus_epg.xml.gz"),
+    ("Plex Buddy", GH + "BuddyChewChew/app-m3u-generator/refs/heads/main/playlists/plex_epg.xml.gz"),
+    ("PT1", ES + "PT1.xml.gz"),
+    ("BR1", ES + "BR1.xml.gz"),
+    ("BR2", ES + "BR2.xml.gz"),
+    ("MX1", ES + "MX1.xml.gz"),
+    ("AR1", ES + "AR1.xml.gz"),
+    ("CO1", ES + "CO1.xml.gz"),
+    ("CL1", ES + "CL1.xml.gz"),
+    ("PE1", ES + "PE1.xml.gz"),
+    ("VE1", ES + "VE1.xml.gz"),
+    ("EC1", ES + "EC1.xml.gz"),
+    ("FR1", ES + "FR1.xml.gz"),
+    ("DE1", ES + "DE1.xml.gz"),
+    ("NL1", ES + "NL1.xml.gz"),
+    ("BE1", ES + "BE1.xml.gz"),
+    ("CH1", ES + "CH1.xml.gz"),
+    ("AT1", ES + "AT1.xml.gz"),
+    ("PL1", ES + "PL1.xml.gz"),
+    ("SE1", ES + "SE1.xml.gz"),
+    ("NO1", ES + "NO1.xml.gz"),
+    ("DK1", ES + "DK1.xml.gz"),
+    ("FI1", ES + "FI1.xml.gz"),
+    ("GR1", ES + "GR1.xml.gz"),
+    ("TR1", ES + "TR1.xml.gz"),
+    ("OpenEPG PT", OE + "portugal.xml.gz"),
+    ("OpenEPG ES", OE + "spain.xml.gz"),
+    ("OpenEPG BR", OE + "brazil.xml.gz"),
+    ("OpenEPG CA", OE + "canada.xml.gz"),
+    ("OpenEPG AU", OE + "australia.xml.gz"),
+    ("OpenEPG DE", OE + "germany.xml.gz"),
 ]
 
 for nome, url in CANDIDATOS:
@@ -49,6 +70,7 @@ for nome, url in CANDIDATOS:
         iguais = len(ids_lista & ids_epg)
         datas = re.findall(r'start="(\d{8})', texto)
         ultima_data = max(datas) if datas else "Sem data"
-        print(f"OK | {nome:<15} | Canais na tua lista: {iguais:<5} | Data: {ultima_data}")
-    except Exception as e:
-        print(f"ERRO | {nome:<15} | {e}")
+        if iguais > 0:
+            print(f"VENCEDOR | {nome:<15} | Canais: {iguais:<5} | Data: {ultima_data}")
+    except Exception:
+        pass
