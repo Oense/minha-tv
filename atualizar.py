@@ -14,8 +14,8 @@ PAISES={"af":"Afghanistan","al":"Albania","dz":"Algeria","ad":"Andorra","ao":"An
 NORM={"Cape Verde":"Angola","Cabo Verde":"Angola","Czech Republic":"Czechia","South Korea":"Japan","North Korea":"Japan","Puerto Rico":"Cuba","Kosovo":"Albania","Hong Kong":"China","Macao":"China","Portugal":"Portugal - DRM test"}
 DRM=["fora tedio","fora tédio","shemaroo bollywood","4fun.tv","red bull tv"]
 TEMAS=["Kids","Movies","Music","Sports"]
-ESPELHOS_TOPO={"epg_au1.xml.gz":ES+"AU1.xml.gz","epg_ca2.xml.gz":ES+"CA2.xml.gz","epg_tdt.xml.gz":TD+"epg/TV.xml.gz","epg_rakuten.xml.gz":ES+"RAKUTEN1.xml.gz","epg_lg.xml.gz":ES+"LG1.xml.gz","epg_plex1.xml.gz":ES+"PLEX1.xml.gz"}
-ESPELHOS_GRANDES={"epg_pluto1.xml.gz":ES+"PLUTO1.xml.gz","epg_distrotv1.xml.gz":ES+"DISTROTV1.xml.gz","epg_distro.xml.gz":MJ+"DistroTV/all.xml.gz","epg_xumo.xml.gz":MJ+"Xumo/all.xml.gz","epg_uk1.xml.gz":ES+"UK1.xml.gz","epg_us2.xml.gz":ES+"US2.xml.gz","epg_italy.xml.gz":OE+"italy.xml.gz","epg_unitedkingdom.xml.gz":OE+"unitedkingdom.xml.gz","epg_unitedstates.xml.gz":OE+"unitedstates.xml.gz"}
+ESPELHOS_TOPO={"epg_xumo.xml.gz":GH+"BuddyChewChew/xumo-playlist-generator/refs/heads/main/playlists/xumo_epg.xml.gz","epg_tdt.xml.gz":TD+"epg/TV.xml.gz","epg_allsources.xml.gz":ES+"ALL_SOURCES1.xml.gz","epg_pt.xml.gz":OE+"portugal.xml.gz","epg_es.xml.gz":OE+"spain.xml.gz","epg_de.xml.gz":OE+"germany.xml.gz","epg_italy.xml.gz":OE+"italy.xml.gz","epg_unitedkingdom.xml.gz":OE+"unitedkingdom.xml.gz","epg_unitedstates.xml.gz":OE+"unitedstates.xml.gz","epg_france.xml.gz":OE+"france.xml.gz"}
+ESPELHOS_GRANDES={"epg_pluto.xml.gz":MJ+"PlutoTV/all.xml.gz","epg_plex.xml.gz":MJ+"Plex/all.xml.gz","epg_samsung.xml.gz":MJ+"SamsungTVPlus/all.xml.gz"}
 EPGS=[]
 for dic in (ESPELHOS_TOPO,ESPELHOS_GRANDES):
     for ln,u_epg in dic.items():
