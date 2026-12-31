@@ -27,6 +27,26 @@ for dic in (ESPELHOS_TOPO,ESPELHOS_GRANDES):
     if dic is ESPELHOS_TOPO:EPGS.append(GH+"LITUATUI/M3UPT/main/EPG/epg-m3upt.xml.xz")
 
 EPGS=[]
+EPGS=[
+GH+"LITUATUI/M3UPT/main/EPG/epg-m3upt.xml.xz",
+TD+"epg/TV.xml.gz",
+MJ+"DistroTV/all.xml.gz",
+MJ+"Xumo/all.xml.gz",
+MJ+"SamsungTVPlus/all.xml.gz",
+MJ+"Plex/all.xml.gz",
+ES+"RAKUTEN1.xml.gz",
+ES+"PLUTO1.xml.gz",
+ES+"DISTROTV1.xml.gz",
+ES+"PLEX1.xml.gz",
+ES+"LG1.xml.gz",
+ES+"CA2.xml.gz",
+ES+"AU1.xml.gz",
+MEU_GH+"epg_italy.xml.gz",
+MEU_GH+"epg_unitedkingdom.xml.gz",
+MEU_GH+"epg_unitedstates.xml.gz",
+MEU_GH+"epg_france.xml.gz"
+]
+
 for dic in (ESPELHOS_TOPO,ESPELHOS_GRANDES):
     for ln,u_epg in dic.items():
         try:
