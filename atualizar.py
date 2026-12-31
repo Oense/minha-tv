@@ -34,21 +34,18 @@ DRM=["fora tedio","fora tédio","shemaroo bollywood","4fun.tv","red bull tv"]
 TEMAS=["Kids","Movies","Music","Sports"]
 
 EPGS=[
-ES+"US1.xml.gz",
-ES+"US2.xml.gz",
-ES+"UK1.xml.gz",
-ES+"CA2.xml.gz",
-ES+"AU1.xml.gz",
-ES+"NZ1.xml.gz",
-ES+"IT1.xml.gz",
-ES+"ES1.xml.gz",
-ES+"BR1.xml.gz",
-ES+"CO1.xml.gz",
-ES+"CL1.xml.gz",
-ES+"MX1.xml.gz",
-ES+"AR1.xml.gz",
-ES+"DISTROTV1.xml.gz",
-GH+"BuddyChewChew/xumo-playlist-generator/refs/heads/main/playlists/xumo_epg.xml.gz"
+ES+"PLUTO1.xml.gz",
+ES+"SAMSUNG1.xml.gz",
+ES+"PLEX1.xml.gz",
+ES+"LG1.xml.gz",
+ES+"TUBI1.xml.gz",
+ES+"ROKU1.xml.gz",
+ES+"VIZIO1.xml.gz",
+ES+"PE1.xml.gz",
+ES+"VE1.xml.gz",
+ES+"PT1.xml.gz",
+ES+"FR1.xml.gz",
+GH+"BuddyChewChew/tubi-scraper/refs/heads/main/tubi_epg.xml"
 ]
 
 urls,urls_webcams,nomes_radio_pt,canais,ordem=set(),set(),set(),[],0
