@@ -6,6 +6,7 @@ IO="https://iptv-org.github."+"io/iptv/"
 AP="https://www.apsattv."+"com/"
 TD="https://www.tdtchannels."+"com/"
 RB="https://api.radio-browser."+"info/m3u/stations/bycountry/"
+MJ="https://i.mjh."+"nz/"
 ES="https://epgshare01."+"online/epgshare01/epg_ripper_"
 
 FONTES=[
@@ -34,18 +35,16 @@ DRM=["fora tedio","fora tédio","shemaroo bollywood","4fun.tv","red bull tv"]
 TEMAS=["Kids","Movies","Music","Sports"]
 
 EPGS=[
-ES+"PLUTO1.xml.gz",
-ES+"SAMSUNG1.xml.gz",
-ES+"PLEX1.xml.gz",
-ES+"LG1.xml.gz",
-ES+"TUBI1.xml.gz",
-ES+"ROKU1.xml.gz",
-ES+"VIZIO1.xml.gz",
-ES+"PE1.xml.gz",
-ES+"VE1.xml.gz",
-ES+"PT1.xml.gz",
-ES+"FR1.xml.gz",
-GH+"BuddyChewChew/tubi-scraper/refs/heads/main/tubi_epg.xml"
+MJ+"Roku/all.xml.gz",
+MJ+"Tubi/all.xml.gz",
+MJ+"Xumo/all.xml.gz",
+MJ+"DistroTV/all.xml.gz",
+ES+"ROKU2.xml.gz",
+ES+"TUBI2.xml.gz",
+ES+"CH1.xml.gz",
+ES+"BE1.xml.gz",
+ES+"UY1.xml.gz",
+ES+"CR1.xml.gz"
 ]
 
 urls,urls_webcams,nomes_radio_pt,canais,ordem=set(),set(),set(),[],0
