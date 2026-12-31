@@ -35,19 +35,30 @@ PAISES={"af":"Afghanistan","al":"Albania","dz":"Algeria","ad":"Andorra","ao":"An
 NORM={"Cape Verde":"Angola","Cabo Verde":"Angola","Czech Republic":"Czechia","South Korea":"Japan","North Korea":"Japan","Puerto Rico":"Cuba","Kosovo":"Albania","Hong Kong":"China","Macao":"China","Portugal":"Portugal - DRM test"}
 DRM=["fora tedio","fora tédio","shemaroo bollywood","4fun.tv","red bull tv"]
 TEMAS=["Kids","Movies","Music","Sports"]
-OPEN_EPGS=["italy.xml.gz","unitedstates.xml.gz","france.xml.gz"]
 
-EPGS=[
-GH+"LITUATUI/M3UPT/main/EPG/epg-m3upt.xml.xz",TD+"epg/TV.xml.gz",
-MJ+"PlutoTV/all.xml.gz",MJ+"SamsungTVPlus/all.xml.gz",MJ+"Plex/all.xml.gz",
-MJ+"DistroTV/all.xml.gz",MJ+"Xumo/all.xml.gz",
-ES+"RAKUTEN1.xml.gz",ES+"LG1.xml.gz",ES+"AU1.xml.gz",ES+"NZ1.xml.gz",ES+"CL1.xml.gz"
-]
+ESPELHOS={
+"epg_tdt.xml.gz":TD+"epg/TV.xml.gz",
+"epg_pluto.xml.gz":MJ+"PlutoTV/all.xml.gz",
+"epg_samsung.xml.gz":MJ+"SamsungTVPlus/all.xml.gz",
+"epg_plex.xml.gz":MJ+"Plex/all.xml.gz",
+"epg_distro.xml.gz":MJ+"DistroTV/all.xml.gz",
+"epg_xumo.xml.gz":MJ+"Xumo/all.xml.gz",
+"epg_rakuten.xml.gz":ES+"RAKUTEN1.xml.gz",
+"epg_lg.xml.gz":ES+"LG1.xml.gz",
+"epg_ca2.xml.gz":ES+"CA2.xml.gz",
+"epg_au1.xml.gz":ES+"AU1.xml.gz",
+"epg_nz1.xml.gz":ES+"NZ1.xml.gz",
+"epg_cl1.xml.gz":ES+"CL1.xml.gz",
+"epg_italy.xml.gz":OE+"italy.xml.gz",
+"epg_unitedstates.xml.gz":OE+"unitedstates.xml.gz",
+"epg_france.xml.gz":OE+"france.xml.gz"
+}
 
-for f in OPEN_EPGS:
-    ln="epg_"+f
+EPGS=[GH+"LITUATUI/M3UPT/main/EPG/epg-m3upt.xml.xz"]
+
+for ln,u_epg in ESPELHOS.items():
     try:
-        dados=urllib.request.urlopen(urllib.request.Request(OE+f,headers={'User-Agent':'Mozilla/5.0'}),timeout=30).read()
+        dados=urllib.request.urlopen(urllib.request.Request(u_epg,headers={'User-Agent':'Mozilla/5.0'}),timeout=35).read()
         if len(dados)>5000:open(ln,"wb").write(dados)
     except Exception:pass
     if os.path.exists(ln) and os.path.getsize(ln)>5000:EPGS.append(MEU_GH+ln)
