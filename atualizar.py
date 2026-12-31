@@ -41,8 +41,7 @@ EPGS=[
 GH+"LITUATUI/M3UPT/main/EPG/epg-m3upt.xml.xz",TD+"epg/TV.xml.gz",
 MJ+"PlutoTV/all.xml.gz",MJ+"SamsungTVPlus/all.xml.gz",MJ+"Plex/all.xml.gz",
 MJ+"DistroTV/all.xml.gz",MJ+"Xumo/all.xml.gz",
-ES+"RAKUTEN1.xml.gz",ES+"DISTROTV1.xml.gz",ES+"PLUTO1.xml.gz",ES+"PLEX1.xml.gz",ES+"LG1.xml.gz",
-ES+"US2.xml.gz",ES+"CA2.xml.gz",ES+"AU1.xml.gz",ES+"NZ1.xml.gz",ES+"IT1.xml.gz",ES+"ES1.xml.gz",ES+"CL1.xml.gz"
+ES+"RAKUTEN1.xml.gz",ES+"LG1.xml.gz",ES+"AU1.xml.gz",ES+"NZ1.xml.gz",ES+"CL1.xml.gz"
 ]
 
 for f in OPEN_EPGS:
