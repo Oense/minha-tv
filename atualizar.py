@@ -36,33 +36,27 @@ NORM={"Cape Verde":"Angola","Cabo Verde":"Angola","Czech Republic":"Czechia","So
 DRM=["fora tedio","fora tédio","shemaroo bollywood","4fun.tv","red bull tv"]
 TEMAS=["Kids","Movies","Music","Sports"]
 
-ESPELHOS={
-"epg_lg.xml.gz":ES+"LG1.xml.gz",
-"epg_nz1.xml.gz":ES+"NZ1.xml.gz",
-"epg_cl1.xml.gz":ES+"CL1.xml.gz",
-"epg_au1.xml.gz":ES+"AU1.xml.gz",
-"epg_ca2.xml.gz":ES+"CA2.xml.gz",
-"epg_xumo.xml.gz":MJ+"Xumo/all.xml.gz",
-"epg_rakuten.xml.gz":ES+"RAKUTEN1.xml.gz",
-"epg_tdt.xml.gz":TD+"epg/TV.xml.gz",
-"epg_pluto.xml.gz":MJ+"PlutoTV/all.xml.gz",
-"epg_samsung.xml.gz":MJ+"SamsungTVPlus/all.xml.gz",
-"epg_plex.xml.gz":MJ+"Plex/all.xml.gz",
-"epg_distro.xml.gz":MJ+"DistroTV/all.xml.gz",
-"epg_italy.xml.gz":OE+"italy.xml.gz",
-"epg_unitedkingdom.xml.gz":OE+"unitedkingdom.xml.gz",
-"epg_unitedstates.xml.gz":OE+"unitedstates.xml.gz",
-"epg_france.xml.gz":OE+"france.xml.gz"
+ESPELHOS_TOPO={
+"epg_cl1.xml.gz":ES+"CL1.xml.gz","epg_nz1.xml.gz":ES+"NZ1.xml.gz","epg_au1.xml.gz":ES+"AU1.xml.gz",
+"epg_ca2.xml.gz":ES+"CA2.xml.gz","epg_xumo.xml.gz":MJ+"Xumo/all.xml.gz","epg_rakuten.xml.gz":ES+"RAKUTEN1.xml.gz",
+"epg_lg.xml.gz":ES+"LG1.xml.gz"
 }
 
-EPGS=[GH+"LITUATUI/M3UPT/main/EPG/epg-m3upt.xml.xz"]
+ESPELHOS_GRANDES={
+"epg_tdt.xml.gz":TD+"epg/TV.xml.gz","epg_pluto.xml.gz":MJ+"PlutoTV/all.xml.gz","epg_samsung.xml.gz":MJ+"SamsungTVPlus/all.xml.gz",
+"epg_plex.xml.gz":MJ+"Plex/all.xml.gz","epg_distro.xml.gz":MJ+"DistroTV/all.xml.gz","epg_italy.xml.gz":OE+"italy.xml.gz",
+"epg_unitedkingdom.xml.gz":OE+"unitedkingdom.xml.gz","epg_unitedstates.xml.gz":OE+"unitedstates.xml.gz","epg_france.xml.gz":OE+"france.xml.gz"
+}
 
-for ln,u_epg in ESPELHOS.items():
-    try:
-        dados=urllib.request.urlopen(urllib.request.Request(u_epg,headers={'User-Agent':'Mozilla/5.0'}),timeout=35).read()
-        if len(dados)>5000:open(ln,"wb").write(dados)
-    except Exception:pass
-    if os.path.exists(ln) and os.path.getsize(ln)>5000:EPGS.append(MEU_GH+ln)
+EPGS=[]
+for dic in (ESPELHOS_TOPO,ESPELHOS_GRANDES):
+    for ln,u_epg in dic.items():
+        try:
+            dados=urllib.request.urlopen(urllib.request.Request(u_epg,headers={'User-Agent':'Mozilla/5.0'}),timeout=35).read()
+            if len(dados)>5000:open(ln,"wb").write(dados)
+        except Exception:pass
+        if os.path.exists(ln) and os.path.getsize(ln)>5000:EPGS.append(MEU_GH+ln)
+    if dic is ESPELHOS_TOPO:EPGS.append(GH+"LITUATUI/M3UPT/main/EPG/epg-m3upt.xml.xz")
 
 urls,urls_webcams,nomes_radio_pt,canais,ordem=set(),set(),set(),[],0
 cab=f'#EXTM3U url-tvg="{",".join(EPGS)}"'
