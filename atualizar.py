@@ -26,6 +26,7 @@ for dic in (ESPELHOS_TOPO,ESPELHOS_GRANDES):
         EPGS.append(MEU_GH+ln if (os.path.exists(ln) and os.path.getsize(ln)>5000) else u_epg)
     if dic is ESPELHOS_TOPO:EPGS.append(GH+"LITUATUI/M3UPT/main/EPG/epg-m3upt.xml.xz")
 
+
 EPGS=[]
 
 for dic in (ESPELHOS_TOPO,ESPELHOS_GRANDES):
