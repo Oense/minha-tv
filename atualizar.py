@@ -90,7 +90,7 @@ FONTES = [
     ("🌍 Webcams", IO + "categories/travel.m3u"),
     ("🌍 Webcams", IO + "categories/outdoor.m3u"),
 ]
-BLOCOS = {"mz": ("Angola", "PT", 11), "cv": ("Angola", "PT", 11), "gw": ("Angola", "PT", 11), "st": ("Angola", "PT", 11), "tl": ("Angola", "PT", 11), "ao": ("Angola", "PT", 11), "br": ("Brazil", "PT", 10), "es": ("Spain", "ES", 20), "ar": ("Argentina", "ES", 21), "cl": ("Chile", "ES", 22), "co": ("Colombia", "ES", 23), "mx": ("Mexico", "ES", 24), "pe": ("Peru", "ES", 25), "ve": ("Venezuela", "ES", 26), "uy": ("Uruguay", "ES", 27), "ec": ("Ecuador", "ES", 28), "cr": ("Costa Rica", "ES", 29), "do": ("Dominican Republic", "ES", 30), "pa": ("Panama", "ES", 31), "py": ("Paraguay", "ES", 32), "bo": ("Bolivia", "ES", 33), "gt": ("Guatemala", "ES", 34), "hn": ("Honduras", "ES", 35), "sv": ("El Salvador", "ES", 36), "ni": ("Nicaragua", "ES", 37), "cu": ("Cuba", "ES", 38), "it": ("Italy", "IT", 40), "sm": ("San Marino", "IT", 41), "va": ("Vatican City", "IT", 42), "fr": ("France", "FR", 50), "be": ("Belgium", "FR", 51), "ch": ("Switzerland", "FR", 52), "us": ("United States", "US", 60), "pr": ("Puerto Rico", "US", 61), "gu": ("Guam", "US", 62), "vi": ("US Virgin Islands", "US", 63), "uk": ("United Kingdom", "UK", 70), "gb": ("United Kingdom", "UK", 71), "ca": ("Canada", "UK", 72), "au": ("Australia", "UK", 73), "nz": ("New Zealand", "UK", 74), "ie": ("Ireland", "UK", 75), "za": ("South Africa", "UK", 76), "in": ("India", "UK", 77), "sg": ("Singapore", "UK", 78), "kr": ("KR", "KR", 90)}
+BLOCOS = {"mz": ("Angola", "PT", 11), "cv": ("Angola", "PT", 11), "gw": ("Angola", "PT", 11), "st": ("Angola", "PT", 11), "tl": ("Angola", "PT", 11), "ao": ("Angola", "PT", 11), "br": ("Brazil", "PT", 10), "es": ("Spain", "ES", 20), "ar": ("Argentina", "ES", 21), "cl": ("Chile", "ES", 22), "co": ("Colombia", "ES", 23), "mx": ("Mexico", "ES", 24), "pe": ("Peru", "ES", 25), "ve": ("Venezuela", "ES", 26), "uy": ("Uruguay", "ES", 27), "ec": ("Ecuador", "ES", 28), "cr": ("Costa Rica", "ES", 29), "do": ("Dominican Republic", "ES", 30), "pa": ("Panama", "ES", 31), "py": ("Paraguay", "ES", 32), "bo": ("Bolivia", "ES", 33), "gt": ("Guatemala", "ES", 34), "hn": ("Honduras", "ES", 35), "sv": ("El Salvador", "ES", 36), "ni": ("Nicaragua", "ES", 37), "cu": ("Cuba", "ES", 38), "it": ("Italy", "IT", 40), "sm": ("San Marino", "IT", 41), "va": ("Vatican City", "IT", 42), "fr": ("France", "FR", 50), "be": ("Belgium", "FR", 51), "ch": ("Switzerland", "FR", 52), "us": ("United States", "US", 60), "pr": ("Puerto Rico", "US", 61), "gu": ("Guam", "US", 62), "vi": ("US Virgin Islands", "US", 63), "uk": ("United Kingdom", "UK", 70), "gb": ("United Kingdom", "UK", 71), "ca": ("Canada", "UK", 72), "nz": ("Australia", "UK", 73), "ie": ("Australia", "UK", 73), "au": ("Australia", "UK", 73), "za": ("South Africa", "UK", 76), "in": ("India", "UK", 77), "sg": ("Singapore", "UK", 78), "kr": ("KR", "KR", 90)}
 NOME_PARA_COD = {v[0].lower(): k for k, v in BLOCOS.items()}
 LANG_PARA_SUF = {"por": "PT", "pt": "PT", "spa": "ES", "es": "ES", "ita": "IT", "it": "IT", "fra": "FR", "fre": "FR", "fr": "FR", "eng": "UK", "en": "UK", "kor": "KR", "ko": "KR"}
 FUSAO_TEMAS = {"kids": "Kids", "animation": "Kids", "family": "Kids", "movies": "Movies", "comedy": "Movies", "series": "Movies", "classic": "Movies", "documentary": "Movies", "music": "Music", "sports": "Sports", "sport": "Sports", "auto": "Sports"}
@@ -154,7 +154,7 @@ for tag, u_lista in FONTES:
                     if tema and suf:
                         grp = tema + " (" + suf + ")"
                     elif tema:
-                        grp = tema + " (UK)"
+                        grp = tema
                     elif cod in BLOCOS:
                         grp = BLOCOS[cod][0]
                     else:
@@ -174,6 +174,7 @@ def chave_ordem(item):
     m = re.match(r'^(Kids|Movies|Music|Sports) \((PT|ES|IT|FR|US|UK|KR)\)$', grp)
     if m: return (1, ORD_SUF[m.group(2)], str(ORD_TEMA[m.group(1)]))
     if grp == "TV": return (2, 0, "")
+    if grp in ORD_TEMA: return (2, 1, str(ORD_TEMA[grp]))
     if grp.startswith("📺"): return (3, 0, grp.lower())
     return (4, 0, grp.lower())
 
@@ -184,6 +185,15 @@ especiais = [c for c in pt_tv if any(k in c[1] for k in ["canal 11", "eurosport 
 pt_tv_base = [c for c in pt_tv if c not in especiais]
 idx_porto = next((i + 1 for i, c in enumerate(pt_tv_base) if "porto canal" in c[1]), len(pt_tv_base))
 pt_tv_final = pt_tv_base[:idx_porto] + especiais + pt_tv_base[idx_porto:]
+
+canais_finais = pt_tv_final + [c for c in canais if c[0] != "Portugal - TV"]
+
+with open("ListaCompletaFinal.m3u", "w", encoding="utf-8") as out:
+    out.write('#EXTM3U url-tvg="' + ",".join(EPGS) + '"\n')
+    for _, _, l_nova, extras, s_url in canais_finais:
+        out.write(l_nova + "\n")
+        for ex in extras: out.write(ex + "\n")
+        out.write(s_url + "\n")
 
 canais_finais = pt_tv_final + [c for c in canais if c[0] != "Portugal - TV"]
 
