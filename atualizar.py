@@ -56,10 +56,12 @@ for tag, u_lista in FONTES:
             nc = l.rsplit(",", 1)[1].strip().lower() if "," in l else ""
             mg = re.search(r'group-title="([^"]*)"', l)
             go = mg.group(1).strip() if mg else ""
+            g0 = go.split(";")[0].strip().lower() if go else ""
             mc = re.search(r'tvg-country="([^"]*)"', l, re.I)
             cod = mc.group(1).split(";")[0].strip().lower() if mc else ""
             ml = re.search(r'tvg-language="([^"]*)"', l, re.I)
             lng = ml.group(1).split(";")[0].strip().lower() if ml else ""
+
             if tag == "PT":
                 ep = bool(re.search(r'\b([st]\d+\s*e\d+|ep\.?\s*\d+|epis[oó]dio\s*\d+)\b', nc)) or any(k in go.lower() for k in ["programas", "séries", "series", "vod", "filme", "filmes"])
                 if "drm test" in go.lower() or "fallback" in go.lower(): grp = "Portugal - TV" if "rai news 24" in nc else "Portugal - DRM test"
@@ -70,21 +72,28 @@ for tag, u_lista in FONTES:
             elif tag == "Portugal - Radios":
                 if re.sub(r'[^a-z0-9]', '', nc) in nomes_radio_pt: continue
                 grp = "Portugal - Radios"
-            elif tag.startswith("📺") or tag == "🌍 Webcams": grp = tag
+            elif tag.startswith("📺") or tag == "🌍 Webcams":
+                grp = tag
             else:
-                if cod == "pt" or go.split(";")[0].strip().lower() == "portugal": grp = "Portugal - DRM test"
+                if not cod:
+                    if tag.lower() in NOME_PARA_COD: cod = NOME_PARA_COD[tag.lower()]
+                    elif g0 in NOME_PARA_COD: cod = NOME_PARA_COD[g0]
+                if cod == "pt" or g0 == "portugal":
+                    grp = "Portugal - DRM test"
                 else:
-                    if not cod and tag.lower() in NOME_PARA_COD: cod = NOME_PARA_COD[tag.lower()]
-                    elif not cod and go.split(";")[0].strip().lower() in NOME_PARA_COD: cod = NOME_PARA_COD[go.split(";")[0].strip().lower()]
-                    tema = FUSAO_TEMAS.get(tag.lower()) or FUSAO_TEMAS.get(go.split(";")[0].strip().lower())
+                    tema = FUSAO_TEMAS.get(tag.lower()) or FUSAO_TEMAS.get(g0)
                     suf = BLOCOS[cod][1] if cod in BLOCOS else LANG_PARA_SUF.get(lng)
-                    if "kpop" in nc or "k-pop" in nc: tema, suf = "Music", "KR"
-                    if tema and suf: grp = f"{tema} ({suf})"
-                    elif cod in BLOCOS: grp = BLOCOS[cod][0]
+                    if "kpop" in nc or "k-pop" in nc:
+                        tema, suf = "Music", "KR"
+                    if tema and suf:
+                        grp = tema + " (" + suf + ")"
+                    elif cod in BLOCOS:
+                        grp = BLOCOS[cod][0]
                     else:
                         if "[offline]" in nc or "[not 24/7]" in nc: continue
                         grp = "TV"
-            l_nova = re.sub(r'group-title="[^"]*"', f'group-title="{grp}"', l, count=1) if mg else (l.replace("#EXTINF:", f'#EXTINF:-1 group-title="{grp}" ', 1) if l.startswith("#EXTINF:") else l)
+
+            l_nova = re.sub(r'group-title="[^"]*"', 'group-title="' + grp + '"', l, count=1) if mg else (l.replace("#EXTINF:", '#EXTINF:-1 group-title="' + grp + '" ', 1) if l.startswith("#EXTINF:") else l)
             canais.append((grp, nc, l_nova, extras, s_url))
         i += 1
 
