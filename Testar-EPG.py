@@ -47,7 +47,6 @@ CANDIDATOS = [
     ("SG1", ES + "SG1.xml.gz"),
     ("OpenEPG SG", OE + "singapore.xml.gz"),
     ("PL1", ES + "PL1.xml.gz"),
-    ("RO1", ES + "RO1.xml.gz"),
     ("US2", ES + "US2.xml.gz"),
 ]
 
