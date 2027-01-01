@@ -1,7 +1,6 @@
 import gzip, lzma, re, urllib.request
 
 GH = "https://raw.githubusercontent." + "com/"
-IO = "https://iptv-org.github." + "io/"
 TD = "https://www.tdtchannels." + "com/"
 MJ = "https://i.mjh." + "nz/"
 ES = "https://epgshare01." + "online/epgshare01/epg_ripper_"
@@ -11,36 +10,46 @@ with open("ListaCompletaFinal.m3u", encoding="utf-8") as f:
     ids_lista = set(re.findall(r'tvg-id="([^"]+)"', f.read(), re.I))
 
 CANDIDATOS = [
-    ("OpenEPG AR", OE + "argentina.xml.gz"),
-    ("OpenEPG AU", OE + "australia.xml.gz"),
-    ("OpenEPG BR", OE + "brazil.xml.gz"),
-    ("OpenEPG CA", OE + "canada.xml.gz"),
-    ("OpenEPG MX", OE + "mexico.xml.gz"),
-    ("OpenEPG CL", OE + "chile.xml.gz"),
-    ("OpenEPG CO", OE + "colombia.xml.gz"),
-    ("OpenEPG PE", OE + "peru.xml.gz"),
-    ("OpenEPG NL", OE + "netherlands.xml.gz"),
-    ("OpenEPG BE", OE + "belgium.xml.gz"),
-    ("OpenEPG CH", OE + "switzerland.xml.gz"),
+    ("Xumo Buddy", GH + "BuddyChewChew/xumo-playlist-generator/refs/heads/main/playlists/xumo_epg.xml.gz"),
+    ("TDT Spain", TD + "epg/TV.xml.gz"),
+    ("IT1", ES + "IT1.xml.gz"),
+    ("ES1", ES + "ES1.xml.gz"),
+    ("HU1", ES + "HU1.xml.gz"),
+    ("OpenEPG PT", OE + "portugal.xml.gz"),
+    ("OpenEPG ES", OE + "spain.xml.gz"),
+    ("OpenEPG DE", OE + "germany.xml.gz"),
     ("OpenEPG PL", OE + "poland.xml.gz"),
     ("OpenEPG RO", OE + "romania.xml.gz"),
-    ("OpenEPG GR", OE + "greece.xml.gz"),
-    ("OpenEPG TR", OE + "turkey.xml.gz"),
     ("OpenEPG IN", OE + "india.xml.gz"),
-    ("UK2", ES + "UK2.xml.gz"),
-    ("CA1", ES + "CA1.xml.gz"),
-    ("AU2", ES + "AU2.xml.gz"),
-    ("NZ1", ES + "NZ1.xml.gz"),
-    ("NZ2", ES + "NZ2.xml.gz"),
-    ("IT2", ES + "IT2.xml.gz"),
-    ("ES2", ES + "ES2.xml.gz"),
-    ("FR2", ES + "FR2.xml.gz"),
-    ("DE2", ES + "DE2.xml.gz"),
-    ("PT2", ES + "PT2.xml.gz"),
-    ("LATAM1", ES + "LATAM1.xml.gz"),
-    ("MOVISTAR1", ES + "MOVISTAR1.xml.gz"),
-    ("SKY1", ES + "SKY1.xml.gz"),
-    ("DIRECTV1", ES + "DIRECTV1.xml.gz"),
+    ("OpenEPG AR", OE + "argentina.xml.gz"),
+    ("OpenEPG TR", OE + "turkey.xml.gz"),
+    ("OpenEPG IT", OE + "italy.xml.gz"),
+    ("OpenEPG UK", OE + "unitedkingdom.xml.gz"),
+    ("OpenEPG US", OE + "unitedstates.xml.gz"),
+    ("OpenEPG FR", OE + "france.xml.gz"),
+    ("M3UPT", GH + "LITUATUI/M3UPT/main/EPG/epg-m3upt.xml.xz"),
+    ("PlutoTV i.mjh", MJ + "PlutoTV/all.xml.gz"),
+    ("Plex i.mjh", MJ + "Plex/all.xml.gz"),
+    ("Samsung i.mjh", MJ + "SamsungTVPlus/all.xml.gz"),
+    # --- Novos países ProtonVPN ---
+    ("CH1", ES + "CH1.xml.gz"),
+    ("OpenEPG CH", OE + "switzerland.xml.gz"),
+    ("NO1", ES + "NO1.xml.gz"),
+    ("OpenEPG NO", OE + "norway.xml.gz"),
+    ("NL1", ES + "NL1.xml.gz"),
+    ("OpenEPG NL", OE + "netherlands.xml.gz"),
+    ("CA2", ES + "CA2.xml.gz"),
+    ("OpenEPG CA", OE + "canada.xml.gz"),
+    ("MX1", ES + "MX1.xml.gz"),
+    ("OpenEPG MX", OE + "mexico.xml.gz"),
+    ("JP1", ES + "JP1.xml.gz"),
+    ("OpenEPG JP", OE + "japan.xml.gz"),
+    ("SG1", ES + "SG1.xml.gz"),
+    ("OpenEPG SG", OE + "singapore.xml.gz"),
+    ("PL1", ES + "PL1.xml.gz"),
+    ("RO1", ES + "RO1.xml.gz"),
+    ("US1", ES + "US1.xml.gz"),
+    ("US2", ES + "US2.xml.gz"),
 ]
 
 for nome, url in CANDIDATOS:
@@ -58,7 +67,6 @@ for nome, url in CANDIDATOS:
         iguais = len(ids_lista & ids_epg)
         datas = re.findall(r'start="(\d{8})', texto)
         ultima_data = max(datas) if datas else "Sem data"
-        if iguais > 0:
-            print(f"VENCEDOR | {nome:<15} | Canais: {iguais:<5} | Data: {ultima_data}")
-    except Exception:
-        pass
+        print(f"OK   | {nome:<15} | Canais: {iguais:<5} | Data: {ultima_data}")
+    except Exception as e:
+        print(f"ERRO | {nome:<15} | {e}")
