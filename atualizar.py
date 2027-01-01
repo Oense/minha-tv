@@ -28,7 +28,7 @@ FONTES = [
     ("Portugal - Radios", GH + "AlonDrilich/radio-playlists/main/countries/pt.m3u"),
     ("Portugal - Radios", GH + "junguler/m3u-radio-music-playlists/main/---county---/Portugal.m3u"),
     ("Portugal - Radios", RB + "portugal"),
-    (    ("Brazil", IO + "countries/br.m3u"),
+    ("Brazil", IO + "countries/br.m3u"),
     ("Angola", IO + "countries/ao.m3u"),
     ("Angola", IO + "countries/mz.m3u"),
     ("Angola", IO + "countries/cv.m3u"),
@@ -56,7 +56,7 @@ FONTES = [
     ("Australia", IO + "countries/au.m3u"),
     ("New Zealand", IO + "countries/nz.m3u"),
     ("Ireland", IO + "countries/ie.m3u"),
-    ("KR", IO + "countries/kr.m3u"),    
+    ("KR", IO + "countries/kr.m3u"),
     ("Kids", IO + "categories/kids.m3u"),
     ("Movies", IO + "categories/movies.m3u"),
     ("Movies", IO + "categories/documentary.m3u"),
@@ -90,7 +90,7 @@ FONTES = [
     ("🌍 Webcams", IO + "categories/travel.m3u"),
     ("🌍 Webcams", IO + "categories/outdoor.m3u"),
 ]
-BLOCOS = {"mz": ("Angola", "PT", 11), "cv": ("Angola", "PT", 11), "gw": ("Angola", "PT", 11), "st": ("Angola", "PT", 11), "tl": ("Angola", "PT", 11), "ao": ("Angola", "PT", 11), "br": ("Brazil", "PT", 10), "es": ("Spain", "ES", 20), "ar": ("Argentina", "ES", 21), "cl": ("Chile", "ES", 22), "co": ("Colombia", "ES", 23), "mx": ("Mexico", "ES", 24), "pe": ("Peru", "ES", 25), "ve": ("Venezuela", "ES", 26), "uy": ("Uruguay", "ES", 27), "ec": ("Ecuador", "ES", 28), "cr": ("Costa Rica", "ES", 29), "do": ("Dominican Republic", "ES", 30), "pa": ("Panama", "ES", 31), "py": ("Paraguay", "ES", 32), "bo": ("Bolivia", "ES", 33), "gt": ("Guatemala", "ES", 34), "hn": ("Honduras", "ES", 35), "sv": ("El Salvador", "ES", 36), "ni": ("Nicaragua", "ES", 37), "cu": ("Cuba", "ES", 38), "it": ("Italy", "IT", 40), "sm": ("San Marino", "IT", 41), "va": ("Vatican City", "IT", 42), "fr": ("France", "FR", 50), "be": ("Belgium", "FR", 51), "ch": ("Switzerland", "FR", 52), "us": ("United States", "US", 60), "pr": ("Puerto Rico", "US", 61), "gu": ("Guam", "US", 62), "vi": ("US Virgin Islands", "US", 63), "uk": ("United Kingdom", "UK", 70), "gb": ("United Kingdom", "UK", 71), "ca": ("Canada", "UK", 72), "au": ("Australia", "UK", 73), "nz": ("New Zealand", "UK", 74), "ie": ("Ireland", "UK", 75), "za": ("South Africa", "UK", 76), "in": ("India", "UK", 77), "sg": ("Singapore", "UK", 78), "kr": ("Korea", "KR", 90)}
+BLOCOS = {"mz": ("Angola", "PT", 11), "cv": ("Angola", "PT", 11), "gw": ("Angola", "PT", 11), "st": ("Angola", "PT", 11), "tl": ("Angola", "PT", 11), "ao": ("Angola", "PT", 11), "br": ("Brazil", "PT", 10), "es": ("Spain", "ES", 20), "ar": ("Argentina", "ES", 21), "cl": ("Chile", "ES", 22), "co": ("Colombia", "ES", 23), "mx": ("Mexico", "ES", 24), "pe": ("Peru", "ES", 25), "ve": ("Venezuela", "ES", 26), "uy": ("Uruguay", "ES", 27), "ec": ("Ecuador", "ES", 28), "cr": ("Costa Rica", "ES", 29), "do": ("Dominican Republic", "ES", 30), "pa": ("Panama", "ES", 31), "py": ("Paraguay", "ES", 32), "bo": ("Bolivia", "ES", 33), "gt": ("Guatemala", "ES", 34), "hn": ("Honduras", "ES", 35), "sv": ("El Salvador", "ES", 36), "ni": ("Nicaragua", "ES", 37), "cu": ("Cuba", "ES", 38), "it": ("Italy", "IT", 40), "sm": ("San Marino", "IT", 41), "va": ("Vatican City", "IT", 42), "fr": ("France", "FR", 50), "be": ("Belgium", "FR", 51), "ch": ("Switzerland", "FR", 52), "us": ("United States", "US", 60), "pr": ("Puerto Rico", "US", 61), "gu": ("Guam", "US", 62), "vi": ("US Virgin Islands", "US", 63), "uk": ("United Kingdom", "UK", 70), "gb": ("United Kingdom", "UK", 71), "ca": ("Canada", "UK", 72), "au": ("Australia", "UK", 73), "nz": ("New Zealand", "UK", 74), "ie": ("Ireland", "UK", 75), "za": ("South Africa", "UK", 76), "in": ("India", "UK", 77), "sg": ("Singapore", "UK", 78), "kr": ("KR", "KR", 90)}
 NOME_PARA_COD = {v[0].lower(): k for k, v in BLOCOS.items()}
 LANG_PARA_SUF = {"por": "PT", "pt": "PT", "spa": "ES", "es": "ES", "ita": "IT", "it": "IT", "fra": "FR", "fre": "FR", "fr": "FR", "eng": "UK", "en": "UK", "kor": "KR", "ko": "KR"}
 FUSAO_TEMAS = {"kids": "Kids", "animation": "Kids", "family": "Kids", "movies": "Movies", "comedy": "Movies", "series": "Movies", "classic": "Movies", "documentary": "Movies", "music": "Music", "sports": "Sports", "sport": "Sports", "auto": "Sports"}
