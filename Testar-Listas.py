@@ -1,35 +1,24 @@
 import re, urllib.request
 
 GH = "https://raw.githubusercontent." + "com/"
-AP = "https://www.apsattv." + "com/"
 IO = "https://iptv-org.github." + "io/iptv/"
 
 with open("ListaCompletaFinal.m3u", encoding="utf-8") as f:
     urls_atuais = set(l.strip() for l in f if l.strip().startswith("http"))
 
 CANDIDATOS = [
-    ("APSATT Pluto All", AP + "pluto.m3u"),
-    ("APSATT Samsung All", AP + "samsung.m3u"),
-    ("APSATT Plex All", AP + "plex.m3u"),
-    ("APSATT Xumo All", AP + "xumo.m3u"),
-    ("APSATT Roku All", AP + "roku.m3u"),
-    ("APSATT Tubi All", AP + "tubi.m3u"),
-    ("APSATT Stirr", AP + "stirr.m3u"),
-    ("APSATT LocalNow", AP + "localnow.m3u"),
-    ("APSATT PBS", AP + "pbs.m3u"),
-    ("APSATT Sportstribal", AP + "sportstribal.m3u"),
-    ("Buddy Pluto All", GH + "BuddyChewChew/app-m3u-generator/refs/heads/main/playlists/plutotv_all.m3u"),
-    ("Buddy Stirr", GH + "BuddyChewChew/app-m3u-generator/refs/heads/main/playlists/stirr_all.m3u"),
-    ("Buddy LocalNow", GH + "BuddyChewChew/app-m3u-generator/refs/heads/main/playlists/localnow_all.m3u"),
-    ("Buddy DistroTV", GH + "BuddyChewChew/app-m3u-generator/refs/heads/main/playlists/distrotv_all.m3u"),
-    ("IPTV-ORG All", IO + "index.m3u"),
-    ("IPTV-ORG Category", IO + "index.category.m3u"),
-    ("IPTV-ORG Language", IO + "index.language.m3u"),
-    ("Freetv-br Portugal", GH + "victorhugolgr/iptv-brasil/main/portugal.m3u"),
-    ("Freetv-br Brasil", GH + "victorhugolgr/iptv-brasil/main/brasil.m3u"),
-    ("IPTV-Brasil", GH + "RamiresOliv/IPTV-Brasil/main/lista.m3u"),
-    ("World-IPTV", GH + "jnk22/kodinerds-iptv/master/iptv/kodi/kodi_tv_main.m3u"),
-    ("Samsung All GitHub", GH + "dtankdast/samsung-tv-plus-m3u/main/samsung_tv_plus.m3u"),
+    ("IPTV-ORG Portugal", IO + "countries/pt.m3u"),
+    ("IPTV-ORG Angola", IO + "countries/ao.m3u"),
+    ("IPTV-ORG Mocambique", IO + "countries/mz.m3u"),
+    ("IPTV-ORG Cabo Verde", IO + "countries/cv.m3u"),
+    ("IPTV-ORG Macau", IO + "countries/mo.m3u"),
+    ("IPTV-ORG Portugues", IO + "languages/por.m3u"),
+    ("Free-TV Portugal", GH + "Free-TV/IPTV/master/playlists/playlist_portugal.m3u8"),
+    ("Free-TV Brasil", GH + "Free-TV/IPTV/master/playlists/playlist_brazil.m3u8"),
+    ("Tuga-IPTV", GH + "Bruno2109/IPTV-Portugal/main/iptv.m3u"),
+    ("PT-Channels", GH + "marcio-bastos/iptv-portugal/main/portugal.m3u"),
+    ("Lusofonia IPTV", GH + "jonatas-dias/iptv-lusofonia/main/lista.m3u"),
+    ("BR-Channels", GH + "Helder-M/iptv-brasil/main/brasil.m3u"),
 ]
 
 for nome, url in CANDIDATOS:
