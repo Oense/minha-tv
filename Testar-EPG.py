@@ -68,9 +68,8 @@ for nome, url in CANDIDATOS:
         print(f"OK   | {nome:<15} | Canais: {iguais:<5} | Data: {ultima_data}")
     except Exception as e:
         print(f"ERRO | {nome:<15} | {e}")
-
-
 pass
+
 
 import gzip, lzma, re, urllib.request
 
