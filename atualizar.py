@@ -27,7 +27,7 @@ FONTES = [("PT", GH + "LITUATUI/M3UPT/main/M3U/M3UPT.m3u"), ("Portugal - Radios"
 
 PAISES = {"pt": "Portugal - TV", "es": "Spain", "fr": "France", "it": "Italy", "de": "Germany", "uk": "United Kingdom", "gb": "United Kingdom", "us": "United States", "br": "Brazil", "ca": "Canada", "au": "Australia", "nz": "New Zealand", "mx": "Mexico", "ar": "Argentina", "cl": "Chile", "co": "Colombia", "pe": "Peru", "ve": "Venezuela", "uy": "Uruguay", "py": "Paraguay", "bo": "Bolivia", "ec": "Ecuador", "cr": "Costa Rica", "pa": "Panama", "do": "Dominican Republic", "cu": "Cuba", "gt": "Guatemala", "hn": "Honduras", "sv": "El Salvador", "ni": "Nicaragua", "pr": "Puerto Rico", "nl": "Netherlands", "be": "Belgium", "ch": "Switzerland", "at": "Austria", "pl": "Poland", "ro": "Romania", "gr": "Greece", "tr": "Turkey", "ru": "Russia", "ua": "Ukraine", "se": "Sweden", "no": "Norway", "dk": "Denmark", "fi": "Finland", "ie": "Ireland", "cz": "Czech Republic", "hu": "Hungary", "bg": "Bulgaria", "hr": "Croatia", "rs": "Serbia", "sk": "Slovakia", "si": "Slovenia", "al": "Albania", "ad": "Andorra", "af": "Afghanistan", "dz": "Algeria", "ao": "Angola", "mz": "Mozambique", "cv": "Cabo Verde", "jp": "Japan", "kr": "South Korea", "cn": "China", "in": "India", "sg": "Singapore", "za": "South Africa", "eg": "Egypt", "ma": "Morocco", "ae": "United Arab Emirates", "sa": "Saudi Arabia", "il": "Israel"}
 TEMAS = {"Kids", "Movies", "Music", "Sports", "🌍 Webcams"}
-DRM = ["sport tv", "eleven", "dazn", "btv", "benfica tv", "sporting tv", "porto canal", "tvi ficção", "tvi reality", "cnn portugal", "sic notícias", "sic radical", "sic mulher", "sic caras", "sic k", "globo", "axn", "fox", "star channel", "syfy", "amc", "hollywood", "cinemundo", "tvcine", "discovery", "national geographic", "nat geo", "odisseia", "história", "history", "disney", "cartoon", "nickelodeon", "panda", "biggs", "eurosport", "canal 11", "cmtv", "now"]
+DRM = []
 ORD_PT = {"Portugal - TV": 0, "Portugal - Radios": 1, "Portugal - Beachcam": 2, "Portugal - DRM test": 3, "Portugal": 4}
 
 canais, urls, nomes_radio_pt = [], set(), set()
@@ -85,11 +85,18 @@ def chave_ordem(item):
 
 canais.sort(key=chave_ordem)
 
+pt_tv = [c for c in canais if c[0] == "Portugal - TV"]
+especiais = [c for c in pt_tv if any(k in c[1] for k in ["canal 11", "eurosport 1", "eurosport 2"])]
+pt_tv_base = [c for c in pt_tv if c not in especiais]
+idx_porto = next((i + 1 for i, c in enumerate(pt_tv_base) if "porto canal" in c[1]), len(pt_tv_base))
+pt_tv_final = pt_tv_base[:idx_porto] + especiais + pt_tv_base[idx_porto:]
+
+canais_finais = pt_tv_final + [c for c in canais if c[0] != "Portugal - TV"]
+
 with open("ListaCompletaFinal.m3u", "w", encoding="utf-8") as out:
     out.write('#EXTM3U url-tvg="' + ",".join(EPGS) + '"\n')
-    for _, _, l_nova, extras, s_url in canais:
+    for _, _, l_nova, extras, s_url in canais_finais:
         out.write(l_nova + "\n")
         for ex in extras: out.write(ex + "\n")
         out.write(s_url + "\n")
 
-print(f"Concluido! Total de canais gravados: {len(canais)}")
