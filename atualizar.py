@@ -65,7 +65,7 @@ for tag,url in FONTES:
             tid=mt.group(1).strip().lower() if mt else ""
             nc=l.rsplit(",",1)[1].strip().lower() if "," in l else ""
             if tag=="PT":
-                ep=bool(re.search(r'\b(t\d+\s*e\d+|ep\.?\s*\d+|epis[oó]dio\s*\d+)\b',nc)) or any(k in go.lower() for k in ["programas","séries","series"])
+                                ep=bool(re.search(r'\b([st]\d+\s*e\d+|ep\.?\s*\d+|epis[oó]dio\s*\d+)\b',nc)) or any(k in go.lower() for k in ["programas","séries","series","vod","filme","filmes"])
                 if "drm test" in go.lower() or "fallback" in go.lower():grp="Portugal - TV" if "rai news 24" in nc else "Portugal - DRM test"
                 elif any(x in nc for x in DRM) or "rai news 24" in nc:grp="Portugal - DRM test"
                 elif "rádio" in go.lower() or "radio" in go.lower() or 'radio="true"' in l.lower():
