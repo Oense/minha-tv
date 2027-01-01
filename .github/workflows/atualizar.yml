@@ -17,7 +17,7 @@ jobs:
       - name: Correr script atualizar.py
         run: |
           python3 atualizar.py
-          #python3 Testar-EPG.py
+          python3 Testar-EPG.py
 
       - name: Guardar ListaCompletaFinal.m3u e EPGs atualizados
         run: |
