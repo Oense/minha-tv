@@ -70,6 +70,7 @@ CANDIDATOS = [
     ("AP Tubi All", AP + "tubi.xml.gz"),
     ("Free-TV EPG", GH + "Free-TV/IPTV/master/epg.xml.gz"),
     ("M3UPT Alt", GH + "LITUATUI/M3UPT/main/EPG/epg-m3upt.xml.gz"),
+    
 ]
 
 for nome, url in CANDIDATOS:
