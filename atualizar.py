@@ -87,6 +87,8 @@ for tag, u_lista in FONTES:
                         tema, suf = "Music", "KR"
                     if tema and suf:
                         grp = tema + " (" + suf + ")"
+                    elif tema:
+                        grp = tema + " (UK)"
                     elif cod in BLOCOS:
                         grp = BLOCOS[cod][0]
                     else:
@@ -123,5 +125,8 @@ with open("ListaCompletaFinal.m3u", "w", encoding="utf-8") as out:
     out.write('#EXTM3U url-tvg="' + ",".join(EPGS) + '"\n')
     for _, _, l_nova, extras, s_url in canais_finais:
         out.write(l_nova + "\n")
+        for ex in extras: out.write(ex + "\n")
+        out.write(s_url + "\n")
+
         for ex in extras: out.write(ex + "\n")
         out.write(s_url + "\n")
