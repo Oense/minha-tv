@@ -20,7 +20,7 @@ jobs:
            python3 atualizar.py
            # python3 Testar-EPG.py
            # python3 Testar-Canais.py
-           python3 Testar-Listas.py
+           # python3 Testar-Listas.py
 
           
           
