@@ -200,6 +200,16 @@ canais_finais = pt_tv_final + [c for c in canais if c[0] != "Movies - TV"]
 
 with open("ListaCompletaFinal.m3u", "w", encoding="utf-8") as out:
     out.write('#EXTM3U url-tvg="' + ",".join(EPGS) + '"\n')
+    for idx, (_, _, l_nova, extras, s_url) in enumerate(canais_finais, 1):
+        if 'tvg-chno="' not in l_nova:
+            l_nova = l_nova.replace("#EXTINF:-1", f'#EXTINF:-1 tvg-chno="{idx}"', 1)
+        out.write(l_nova + "\n")
+        for ex in extras: out.write(ex + "\n")
+        out.write(s_url + "\n")
+ + [c for c in canais if c[0] != "Movies - TV"]
+
+with open("ListaCompletaFinal.m3u", "w", encoding="utf-8") as out:
+    out.write('#EXTM3U url-tvg="' + ",".join(EPGS) + '"\n')
     for _, _, l_nova, extras, s_url in canais_finais:
         out.write(l_nova + "\n")
         for ex in extras: out.write(ex + "\n")
