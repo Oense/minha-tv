@@ -63,6 +63,7 @@ FONTES = [
     ("Music", IO + "categories/music.m3u"),
     ("Sports", IO + "categories/sports.m3u"),
     ("Sports", IO + "categories/auto.m3u"),
+    ("News", IO + "categories/news.m3u"),
     ("AUTO", GH + "Free-TV/IPTV/master/playlist.m3u8"),
     ("AUTO", IO + "index.country.m3u"),
     ("📺 Rakuten TV", AP + "rakuten_es.m3u"),
@@ -93,10 +94,10 @@ FONTES = [
 BLOCOS = {"mz": ("Angola", "PT", 11), "cv": ("Angola", "PT", 11), "gw": ("Angola", "PT", 11), "st": ("Angola", "PT", 11), "tl": ("Angola", "PT", 11), "ao": ("Angola", "PT", 11), "br": ("Brazil", "PT", 10), "es": ("Spain", "ES", 20), "ar": ("Argentina", "ES", 21), "cl": ("Chile", "ES", 22), "co": ("Colombia", "ES", 23), "mx": ("Mexico", "ES", 24), "pe": ("Peru", "ES", 25), "ve": ("Venezuela", "ES", 26), "uy": ("Uruguay", "ES", 27), "ec": ("Ecuador", "ES", 28), "cr": ("Costa Rica", "ES", 29), "do": ("Dominican Republic", "ES", 30), "pa": ("Panama", "ES", 31), "py": ("Paraguay", "ES", 32), "bo": ("Bolivia", "ES", 33), "gt": ("Guatemala", "ES", 34), "hn": ("Honduras", "ES", 35), "sv": ("El Salvador", "ES", 36), "ni": ("Nicaragua", "ES", 37), "cu": ("Cuba", "ES", 38), "it": ("Italy", "IT", 40), "sm": ("San Marino", "IT", 41), "va": ("Vatican City", "IT", 42), "fr": ("France", "FR", 50), "be": ("Belgium", "FR", 51), "ch": ("Switzerland", "FR", 52), "us": ("United States", "US", 60), "pr": ("Puerto Rico", "US", 61), "gu": ("Guam", "US", 62), "vi": ("US Virgin Islands", "US", 63), "uk": ("United Kingdom", "UK", 70), "gb": ("United Kingdom", "UK", 71), "ca": ("Canada", "UK", 72), "nz": ("Australia", "UK", 73), "ie": ("Australia", "UK", 73), "au": ("Australia", "UK", 73), "za": ("South Africa", "UK", 76), "in": ("India", "UK", 77), "sg": ("Singapore", "UK", 78), "kr": ("KR", "KR", 90)}
 NOME_PARA_COD = {v[0].lower(): k for k, v in BLOCOS.items()}
 LANG_PARA_SUF = {"por": "PT", "pt": "PT", "spa": "ES", "es": "ES", "ita": "IT", "it": "IT", "fra": "FR", "fre": "FR", "fr": "FR", "eng": "UK", "en": "UK", "kor": "KR", "ko": "KR"}
-FUSAO_TEMAS = {"kids": "Kids", "animation": "Kids", "family": "Kids", "movies": "Movies", "comedy": "Movies", "series": "Movies", "classic": "Movies", "documentary": "Movies", "music": "Music", "sports": "Sports", "sport": "Sports", "auto": "Sports"}
-ORD_PT = {"Portugal - TV": 0, "Portugal - Radios": 1, "Portugal - Beachcam": 2, "Portugal - DRM test": 3, "Portugal": 4}
+FUSAO_TEMAS = {"kids": "Kids", "animation": "Kids", "family": "Kids", "movies": "Movies", "comedy": "Movies", "series": "Movies", "classic": "Movies", "documentary": "Movies", "music": "Music", "sports": "Sports", "sport": "Sports", "auto": "Sports", "news": "News"}
+ORD_PT = {"TV (Movies)": 0, "Radios (Music)": 1, "Beachcam (Sports)": 2, "DRM test (News)": 3, "Portugal": 4}
 ORD_SUF = {"PT": 15, "ES": 39, "IT": 45, "FR": 55, "US": 65, "UK": 80, "KR": 95}
-ORD_TEMA = {"Kids": 0, "Movies": 1, "Music": 2, "Sports": 3}
+ORD_TEMA = {"Kids": 0, "Movies": 1, "Music": 2, "Sports": 3, "News": 4}
 
 canais, urls, nomes_radio_pt = [], set(), set()
 
@@ -130,22 +131,19 @@ for tag, u_lista in FONTES:
 
             if tag == "PT":
                 ep = bool(re.search(r'\b([st]\d+\s*e\d+|ep\.?\s*\d+|epis[oó]dio\s*\d+)\b', nc)) or any(k in go.lower() for k in ["programas", "séries", "series", "vod", "filme", "filmes"])
-                if "drm test" in go.lower() or "fallback" in go.lower(): grp = "Portugal - TV" if "rai news 24" in nc else "Portugal - DRM test"
-                elif "rai news 24" in nc: grp = "Portugal - DRM test"
-                elif "rádio" in go.lower() or "radio" in go.lower() or 'radio="true"' in l.lower(): grp = "Portugal - Radios"; nomes_radio_pt.add(re.sub(r'[^a-z0-9]', '', nc))
-                elif "beachcam" in go.lower(): grp = "Portugal - Beachcam"
-                else: grp = "Portugal" if ep else "Portugal - TV"
+                if "drm test" in go.lower() or "fallback" in go.lower(): grp = "TV (Movies)" if "rai news 24" in nc else "DRM test (News)"
+                elif "rai news 24" in nc: grp = "DRM test (News)"
+                elif "rádio" in go.lower() or "radio" in go.lower() or 'radio="true"' in l.lower(): grp = "Radios (Music)"; nomes_radio_pt.add(re.sub(r'[^a-z0-9]', '', nc))
+                elif "beachcam" in go.lower(): grp = "Beachcam (Sports)"
+                else: grp = "Portugal" if ep else "TV (Movies)"
             elif tag == "Portugal - Radios":
                 if re.sub(r'[^a-z0-9]', '', nc) in nomes_radio_pt: continue
-                grp = "Portugal - Radios"
+                grp = "Radios (Music)"
             elif tag.startswith("📺") or tag == "🌍 Webcams":
                 grp = tag
             else:
-                if not cod:
-                    if tag.lower() in NOME_PARA_COD: cod = NOME_PARA_COD[tag.lower()]
-                    elif g0 in NOME_PARA_COD: cod = NOME_PARA_COD[g0]
                 if cod == "pt" or g0 == "portugal":
-                    grp = "Portugal - DRM test"
+                    grp = "DRM test (News)"
                 else:
                     tema = FUSAO_TEMAS.get(tag.lower()) or FUSAO_TEMAS.get(g0)
                     suf = BLOCOS[cod][1] if cod in BLOCOS else LANG_PARA_SUF.get(lng)
@@ -171,7 +169,7 @@ def chave_ordem(item):
     grp = item[0]
     if grp in ORD_PT: return (0, ORD_PT[grp], "")
     if grp in PAIS_PARA_ORD: return (1, PAIS_PARA_ORD[grp], grp)
-    m = re.match(r'^(Kids|Movies|Music|Sports) \((PT|ES|IT|FR|US|UK|KR)\)$', grp)
+    m = re.match(r'^(Kids|Movies|Music|Sports|News) \((PT|ES|IT|FR|US|UK|KR)\)$', grp)
     if m: return (1, ORD_SUF[m.group(2)], str(ORD_TEMA[m.group(1)]))
     if grp == "TV": return (2, 0, "")
     if grp in ORD_TEMA: return (2, 1, str(ORD_TEMA[grp]))
@@ -180,13 +178,13 @@ def chave_ordem(item):
 
 canais.sort(key=chave_ordem)
 
-pt_tv = [c for c in canais if c[0] == "Portugal - TV"]
+pt_tv = [c for c in canais if c[0] == "TV (Movies)"]
 especiais = [c for c in pt_tv if any(k in c[1] for k in ["canal 11", "eurosport 1", "eurosport 2"])]
 pt_tv_base = [c for c in pt_tv if c not in especiais]
 idx_porto = next((i + 1 for i, c in enumerate(pt_tv_base) if "porto canal" in c[1]), len(pt_tv_base))
 pt_tv_final = pt_tv_base[:idx_porto] + especiais + pt_tv_base[idx_porto:]
 
-canais_finais = pt_tv_final + [c for c in canais if c[0] != "Portugal - TV"]
+canais_finais = pt_tv_final + [c for c in canais if c[0] != "TV (Movies)"]
 
 with open("ListaCompletaFinal.m3u", "w", encoding="utf-8") as out:
     out.write('#EXTM3U url-tvg="' + ",".join(EPGS) + '"\n')
@@ -195,11 +193,3 @@ with open("ListaCompletaFinal.m3u", "w", encoding="utf-8") as out:
         for ex in extras: out.write(ex + "\n")
         out.write(s_url + "\n")
 
-canais_finais = pt_tv_final + [c for c in canais if c[0] != "Portugal - TV"]
-
-with open("ListaCompletaFinal.m3u", "w", encoding="utf-8") as out:
-    out.write('#EXTM3U url-tvg="' + ",".join(EPGS) + '"\n')
-    for _, _, l_nova, extras, s_url in canais_finais:
-        out.write(l_nova + "\n")
-        for ex in extras: out.write(ex + "\n")
-        out.write(s_url + "\n")
